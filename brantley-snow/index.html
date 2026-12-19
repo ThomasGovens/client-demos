@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brantley Snow Removal &amp; Lawn Care | Kirkland, IL — Est. 1999</title>
+  <meta name="description" content="Brantley Snow Removal &amp; Lawn Care in Kirkland, IL. Family owned since 1999 by Chris Brantley. Snow plowing, salting, spring lawn care, gutter cleaning, and brush clearing on DeKalb &amp; Kane County rural routes. Free estimates: (815) 739-4373.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://thomasgovens.github.io/client-demos/brantley-snow/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Brantley Snow Removal &amp; Lawn Care — Kirkland, IL">
+  <meta property="og:description" content="Your yard, our priority all year round. Family owned since 1999 serving Kirkland, Hampshire, and rural DeKalb &amp; Kane County routes.">
+  <meta property="og:url" content="https://thomasgovens.github.io/client-demos/brantley-snow/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Brantley Snow Removal &amp; Lawn Care | Kirkland, IL">
+  <meta name="twitter:description" content="Rural route snow plowing, salting &amp; spring lawn care since 1999. Call (815) 739-4373.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Brantley Snow Removal & Lawn Care",
+    "description": "Family owned snow removal and lawn care business created in 1999 by Chris Brantley, serving Kirkland, Hampshire, and rural DeKalb and Kane County routes.",
+    "url": "https://thomasgovens.github.io/client-demos/brantley-snow/",
+    "telephone": "+1-815-739-4373",
+    "foundingDate": "1999",
+    "founder": {
+      "@type": "Person",
+      "name": "Chris Brantley"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "30491 Pearl St",
+      "addressLocality": "Kirkland",
+      "addressRegion": "IL",
+      "postalCode": "60146",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      "Kirkland, IL",
+      "Hampshire, IL",
+      "DeKalb County, IL",
+      "Kane County, IL"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Snow & Lawn Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Snow Removal & Plowing"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Salting & Ice Control"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Spring & Seasonal Lawn Care"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gutter Cleaning"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Brush Clearing"}}
+      ]
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --pine: #1A362B;
+      --pine-deep: #10231B;
+      --slate: #3C505E;
+      --slate-deep: #24333D;
+      --cream: #F6F3EC;
+      --paper: #ECE7DC;
+      --orange: #D95D1E;
+      --orange-dark: #B34812;
+      --ink: #18201C;
+      --muted: #4D5953;
+      --rule: #B9BDB4;
+      --font-display: "Arial Narrow", "Roboto Condensed", "Oswald", Impact, sans-serif;
+      --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .skip-link {
+      position: absolute; left: -999px; top: 0;
+      background: var(--orange); color: #fff; padding: 0.7rem 1rem; z-index: 100; text-decoration: none; font-weight: 700;
+    }
+    .skip-link:focus { left: 0.5rem; top: 0.5rem; }
+    .container { width: min(1160px, 94%); margin: 0 auto; }
+
+    /* Diagonal hazard-inspired thin utility rule */
+    .hazard-rule {
+      height: 6px;
+      background: repeating-linear-gradient(
+        -45deg,
+        var(--orange) 0px,
+        var(--orange) 12px,
+        var(--pine-deep) 12px,
+        var(--pine-deep) 24px
+      );
+    }
+
+    /* Left-aligned bold utility nav */
+    header {
+      background: var(--pine-deep);
+      color: var(--cream);
+      border-bottom: 2px solid var(--orange);
+    }
+    .util-nav {
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+    }
+    .nav-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.5rem;
+      padding: 0.75rem 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: #FFFFFF;
+      padding-right: 1.25rem;
+      border-right: 1px solid rgba(255,255,255,0.2);
+    }
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .brand-sub {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      color: #B9C8BF;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a {
+      color: #DCE5DF;
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .nav-links a:hover { color: var(--orange); }
+    .nav-phone-block {
+      display: flex;
+      align-items: center;
+      background: var(--orange);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 0.75rem 1.25rem;
+      letter-spacing: 0.03em;
+    }
+    .nav-phone-block:hover { background: var(--orange-dark); }
+
+    /* Dark Split-Screen Hero with Interactive Winter / Spring Mode Switcher */
+    .split-hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      background: var(--slate-deep);
+      color: #FFFFFF;
+      border-bottom: 3px solid var(--pine-deep);
+    }
+    .hero-left {
+      padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1.5rem, 5vw, 3.75rem);
+      background: linear-gradient(155deg, var(--slate-deep) 0%, #1F2E36 100%);
+      border-right: 1px solid rgba(255,255,255,0.14);
+    }
+    .kicker-mono {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #FFC6A8;
+      margin-bottom: 0.85rem;
+      display: block;
+    }
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5.2vw, 4rem);
+      line-height: 0.98;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      margin: 0 0 1.1rem;
+    }
+    .hero-desc {
+      font-size: 1.04rem;
+      color: #D7E2E8;
+      max-width: 50ch;
+      margin: 0 0 1.75rem;
+    }
+
+    /* Square industrial buttons (0-2px corners) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.82rem 1.35rem;
+      border-radius: 2px;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+    .btn-orange { background: var(--orange); color: #FFFFFF; }
+    .btn-orange:hover { background: var(--orange-dark); }
+    .btn-ghost { border-color: #FFFFFF; color: #FFFFFF; background: transparent; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.1); }
+    .btn-pine { background: var(--pine); color: #FFFFFF; }
+    .btn-pine:hover { background: var(--pine-deep); }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+    /* Right panel: Interactive Season Mode Switcher */
+    .hero-right {
+      background: var(--pine);
+      padding: clamp(2rem, 5vw, 3.5rem) clamp(1.5rem, 4vw, 2.75rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .mode-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 2px solid rgba(255,255,255,0.28);
+      margin-bottom: 1.5rem;
+    }
+    .mode-btn {
+      background: transparent;
+      color: #D2DDD6;
+      border: none;
+      padding: 0.72rem 0.6rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+      border-radius: 0;
+    }
+    .mode-btn.active {
+      background: var(--orange);
+      color: #FFFFFF;
+    }
+    .mode-panel { display: none; }
+    .mode-panel.active { display: block; }
+    .mode-panel h2 {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin: 0 0 0.65rem;
+      color: #FFFFFF;
+      line-height: 1.05;
+    }
+    .mode-panel p {
+      color: #D5E2DA;
+      font-size: 0.96rem;
+      margin: 0 0 1.15rem;
+    }
+    .mode-specs {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.22);
+    }
+    .mode-specs li {
+      padding: 0.55rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.16);
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .mode-specs span:last-child { color: #FFC6A8; font-weight: 700; }
+
+    /* County Route Strip */
+    .county-strip {
+      background: var(--paper);
+      border-bottom: 2px solid var(--pine-deep);
+      padding: 1rem 0;
+    }
+    .county-flex {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .route-codes { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .route-code {
+      border: 1px solid var(--pine);
+      background: var(--cream);
+      color: var(--pine-deep);
+      padding: 0.25rem 0.65rem;
+      border-radius: 1px;
+    }
+
+    /* Spec-Sheet Service Rows */
+    section { padding: clamp(2.75rem, 5vw, 4.25rem) 0; }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid var(--pine-deep);
+      padding-bottom: 0.75rem;
+    }
+    .sec-head h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+      text-transform: uppercase;
+      line-height: 1;
+      margin: 0;
+      color: var(--pine-deep);
+    }
+    .sec-head span {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--orange-dark);
+      font-weight: 800;
+    }
+    .spec-sheet {
+      border-top: 1px solid var(--rule);
+      background: #FFFFFF;
+    }
+    .spec-row {
+      display: grid;
+      grid-template-columns: 70px 230px 1fr 120px;
+      gap: 1rem;
+      align-items: center;
+      padding: 1.15rem 1.25rem;
+      border-bottom: 1px solid var(--rule);
+      border-left: 4px solid var(--pine);
+    }
+    .spec-row.winter-row { border-left-color: var(--slate); }
+    .spec-row.util-row { border-left-color: var(--orange); }
+    .spec-code {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--slate);
+    }
+    .spec-name {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--pine-deep);
+      margin: 0;
+    }
+    .spec-desc {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    .spec-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 0.25rem 0.45rem;
+      border: 1px solid var(--pine);
+      color: var(--pine);
+      border-radius: 1px;
+    }
+    .spec-row.winter-row .spec-tag { border-color: var(--slate); color: var(--slate-deep); }
+    .spec-row.util-row .spec-tag { border-color: var(--orange-dark); color: var(--orange-dark); }
+
+    /* Operations & Legacy Strip */
+    .ops-band {
+      background: var(--paper);
+      border-top: 2px solid var(--pine-deep);
+      border-bottom: 2px solid var(--pine-deep);
+    }
+    .ops-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--rule);
+      background: #FFFFFF;
+    }
+    .ops-cell {
+      padding: 1.5rem 1.25rem;
+      border-right: 1px solid var(--rule);
+    }
+    .ops-cell:last-child { border-right: none; }
+    .ops-val {
+      font-family: var(--font-display);
+      font-size: 2.15rem;
+      color: var(--pine-deep);
+      line-height: 1;
+      text-transform: uppercase;
+    }
+    .ops-lbl {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-top: 0.45rem;
+    }
+    .listing-note {
+      margin-top: 1.25rem;
+      padding: 0.9rem 1.15rem;
+      background: var(--cream);
+      border-left: 4px solid var(--orange);
+      font-size: 0.9rem;
+    }
+
+    /* Estimate Dispatch Block */
+    .dispatch-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      border: 2px solid var(--pine-deep);
+      background: #FFFFFF;
+    }
+    .dispatch-info {
+      background: var(--pine-deep);
+      color: var(--cream);
+      padding: 2rem;
+    }
+    .dispatch-info h3 {
+      font-family: var(--font-display);
+      font-size: 1.9rem;
+      text-transform: uppercase;
+      margin: 0 0 0.65rem;
+    }
+    .dispatch-phone {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      text-decoration: none;
+      border-bottom: 3px solid var(--orange);
+      margin-bottom: 1.25rem;
+    }
+    .dispatch-meta {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      display: grid;
+      gap: 0.6rem;
+      color: #CEDAD2;
+    }
+    .dispatch-form { padding: 2rem; }
+    .form-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; }
+    .field { margin-bottom: 0.9rem; }
+    label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--pine-deep);
+      margin-bottom: 0.3rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.68rem 0.75rem;
+      border: 1.5px solid var(--rule);
+      border-radius: 1px;
+      font: inherit;
+      background: var(--cream);
+      color: var(--ink);
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid var(--orange);
+      background: #FFFFFF;
+    }
+    .status {
+      display: none;
+      margin-top: 0.9rem;
+      padding: 0.8rem 1rem;
+      border: 1.5px solid var(--pine);
+      background: #E8F2EC;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+    }
+    .status.show { display: block; }
+    .demo-foot { font-size: 0.8rem; color: var(--muted); margin: 0.6rem 0 0; }
+
+    footer {
+      background: var(--pine-deep);
+      color: #C7D4CC;
+      padding: 1.75rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+    }
+    .foot-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem 1.25rem;
+    }
+    .foot-flex a { color: #FFFFFF; }
+    .foot-note {
+      width: 100%;
+      border-top: 1px solid rgba(255,255,255,0.16);
+      padding-top: 0.8rem;
+      margin-top: 0.45rem;
+      color: #9FB0A5;
+    }
+
+    @media (max-width: 880px) {
+      .split-hero,
+      .dispatch-grid { grid-template-columns: 1fr; }
+      .hero-left { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.16); }
+      .spec-row { grid-template-columns: 1fr; gap: 0.35rem; }
+      .ops-grid { grid-template-columns: repeat(2, 1fr); }
+      .ops-cell:nth-child(2) { border-right: none; }
+      .ops-cell:nth-child(1), .ops-cell:nth-child(2) { border-bottom: 1px solid var(--rule); }
+      .brand { border-right: none; }
+      .form-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="hazard-rule" aria-hidden="true"></div>
+
+  <header>
+    <div class="container util-nav">
+      <div class="nav-left">
+        <a class="brand" href="#top">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none" role="img" aria-label="Brantley pine blade emblem">
+            <rect width="34" height="34" fill="#1A362B" stroke="#D95D1E" stroke-width="2"/>
+            <path d="M17 6l-7 10h4.5L9 23h16l-5.5-7H24L17 6z" fill="#F6F3EC"/>
+            <rect x="15" y="23" width="4" height="5" fill="#D95D1E"/>
+          </svg>
+          <span>
+            <span class="brand-title">Brantley Snow &amp; Lawn</span>
+            <span class="brand-sub">Kirkland, IL &middot; Est. 1999</span>
+          </span>
+        </a>
+        <ul class="nav-links" aria-label="Primary navigation">
+          <li><a href="#services">Spec Sheet</a></li>
+          <li><a href="#routes">Routes</a></li>
+          <li><a href="#estimate">Estimates</a></li>
+        </ul>
+      </div>
+      <a class="nav-phone-block" href="tel:+18157394373">CALL (815) 739-4373</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="split-hero" id="top">
+      <div class="hero-left">
+        <span class="kicker-mono">DeKalb &amp; Kane County &middot; Family Owned Since 1999</span>
+        <h1>Your yard, our priority all year round.</h1>
+        <p class="hero-desc">Built for long country drives, open-field drifts, and changing northern Illinois seasons. Founded in 1999 by Chris Brantley — steady equipment, clear communication, and free estimates.</p>
+        <div class="btn-row">
+          <a class="btn btn-orange" href="tel:+18157394373">Call (815) 739-4373</a>
+          <a class="btn btn-ghost" href="#estimate">Request Estimate</a>
+        </div>
+      </div>
+
+      <aside class="hero-right" aria-label="Interactive season mode switcher">
+        <div>
+          <div class="mode-switch" role="tablist" aria-label="Season mode">
+            <button class="mode-btn active" role="tab" aria-selected="true" aria-controls="mode-winter" id="btn-winter" type="button">Winter Snow Mode</button>
+            <button class="mode-btn" role="tab" aria-selected="false" aria-controls="mode-spring" id="btn-spring" type="button">Spring Lawn Mode</button>
+          </div>
+
+          <div class="mode-panel active" id="mode-winter" role="tabpanel" aria-labelledby="btn-winter">
+            <h2>In-Season: Plowing &amp; Ice Control</h2>
+            <p>Dependable winter clearing for residential driveways, commercial lots, and rural county routes across Kirkland and Hampshire.</p>
+            <ul class="mode-specs">
+              <li><span>SNOW PLOWING</span><span>RES / COM / RURAL</span></li>
+              <li><span>SALTING &amp; ICE</span><span>POST-STORM</span></li>
+              <li><span>ROUTE PRIORITY</span><span>DEKALB &amp; KANE</span></li>
+              <li><span>ESTIMATES</span><span>FREE</span></li>
+            </ul>
+          </div>
+
+          <div class="mode-panel" id="mode-spring" role="tabpanel" aria-labelledby="btn-spring">
+            <h2>Next Up: Spring Lawn &amp; Lot Work</h2>
+            <p>When the frost clears, the same dependable crew shifts straight into lawn upkeep, gutter clearing, and rural brush lines.</p>
+            <ul class="mode-specs">
+              <li><span>LAWN CARE</span><span>SEASONAL</span></li>
+              <li><span>GUTTER CLEANING</span><span>SPRING DRAINAGE</span></li>
+              <li><span>BRUSH CLEARING</span><span>FENCE / ACREAGE</span></li>
+              <li><span>ESTIMATES</span><span>FREE</span></li>
+            </ul>
+          </div>
+        </div>
+        <a class="btn btn-orange" id="modeCta" href="#services">View Winter &amp; Year-Round Specs</a>
+      </aside>
+    </div>
+
+    <div class="county-strip" id="routes">
+      <div class="container county-flex">
+        <span>Active Service Territory</span>
+        <div class="route-codes">
+          <span class="route-code">Kirkland 60146</span>
+          <span class="route-code">Hampshire</span>
+          <span class="route-code">Rural DeKalb County</span>
+          <span class="route-code">Rural Kane County</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Service Spec Sheet</h2>
+          <span>Verified Scope Only &middot; Free Estimates</span>
+        </div>
+
+        <div class="spec-sheet">
+          <div class="spec-row winter-row">
+            <span class="spec-code">01 / W</span>
+            <h3 class="spec-name">Snow Removal &amp; Plowing</h3>
+            <p class="spec-desc">Clearing for residential driveways, commercial lots, and long rural county routes around Kirkland and Hampshire.</p>
+            <span class="spec-tag">In Season</span>
+          </div>
+          <div class="spec-row winter-row">
+            <span class="spec-code">02 / W</span>
+            <h3 class="spec-name">Salting &amp; Ice Control</h3>
+            <p class="spec-desc">Targeted driveway and parking-lot salting to cut down on ice build-up and refreeze between storms.</p>
+            <span class="spec-tag">Winter</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-code">03 / S</span>
+            <h3 class="spec-name">Spring &amp; Seasonal Lawn Care</h3>
+            <p class="spec-desc">Practical mowing and yard maintenance keeping rural and in-town properties neat through the growing season.</p>
+            <span class="spec-tag">Spring+</span>
+          </div>
+          <div class="spec-row util-row">
+            <span class="spec-code">04 / U</span>
+            <h3 class="spec-name">Gutter Cleaning</h3>
+            <p class="spec-desc">Debris clearing so spring meltwater and heavy rains move cleanly away from roofs and foundations.</p>
+            <span class="spec-tag">Utility</span>
+          </div>
+          <div class="spec-row util-row">
+            <span class="spec-code">05 / U</span>
+            <h3 class="spec-name">Brush Clearing</h3>
+            <p class="spec-desc">Clearing overgrown edges, fence lines, and brush along acreage and long rural driveways.</p>
+            <span class="spec-tag">Utility</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ops-band">
+      <div class="container">
+        <div class="ops-grid">
+          <div class="ops-cell">
+            <div class="ops-val">1999</div>
+            <div class="ops-lbl">Founded by Chris Brantley</div>
+          </div>
+          <div class="ops-cell">
+            <div class="ops-val">2 Counties</div>
+            <div class="ops-lbl">DeKalb &amp; Kane Rural Routes</div>
+          </div>
+          <div class="ops-cell">
+            <div class="ops-val">Free</div>
+            <div class="ops-lbl">No-Obligation Estimates</div>
+          </div>
+          <div class="ops-cell">
+            <div class="ops-val">All-Season</div>
+            <div class="ops-lbl">Snow &amp; Lawn Under One Crew</div>
+          </div>
+        </div>
+        <div class="listing-note">
+          <strong>Public directory snapshot:</strong> HomeAdvisor 4.2/5 (5 reviews) and Google figure republished as 5.0 (2 reviews). Call directly to confirm current route openings.
+        </div>
+      </div>
+    </section>
+
+    <section id="estimate">
+      <div class="container dispatch-grid">
+        <div class="dispatch-info">
+          <h3>Route &amp; Estimate Desk</h3>
+          <a class="dispatch-phone" href="tel:+18157394373">(815) 739-4373</a>
+          <ul class="dispatch-meta">
+            <li><strong>BASE:</strong> 30491 Pearl St, Kirkland, IL 60146</li>
+            <li><strong>OWNER:</strong> Chris Brantley (Since 1999)</li>
+            <li><strong>SCOPE:</strong> Residential, Commercial, County Routes</li>
+          </ul>
+        </div>
+        <form class="dispatch-form" id="brantleyForm" novalidate>
+          <div class="form-2">
+            <div class="field">
+              <label for="b-name">Name</label>
+              <input id="b-name" type="text" required placeholder="Full name">
+            </div>
+            <div class="field">
+              <label for="b-phone">Phone</label>
+              <input id="b-phone" type="tel" required placeholder="(815) 555-0100">
+            </div>
+          </div>
+          <div class="form-2">
+            <div class="field">
+              <label for="b-service">Service</label>
+              <select id="b-service">
+                <option>Snow Removal / Plowing</option>
+                <option>Salting &amp; Ice Control</option>
+                <option>Spring Lawn Care</option>
+                <option>Gutter Cleaning</option>
+                <option>Brush Clearing</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-town">Town / Road</label>
+              <input id="b-town" type="text" placeholder="Kirkland, Hampshire...">
+            </div>
+          </div>
+          <div class="field">
+            <label for="b-notes">Property Notes</label>
+            <textarea id="b-notes" rows="3" placeholder="Driveway length, commercial lot, or acreage details..."></textarea>
+          </div>
+          <button class="btn btn-pine" type="submit">Preview Estimate Request</button>
+          <p class="demo-foot">Sample preview form only — no data is sent. Call <a href="tel:+18157394373">(815) 739-4373</a> directly.</p>
+          <div class="status" id="b-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="hazard-rule" aria-hidden="true"></div>
+  <footer>
+    <div class="container foot-flex">
+      <span><strong>Brantley Snow Removal &amp; Lawn Care</strong> &middot; 30491 Pearl St, Kirkland, IL 60146</span>
+      <a href="tel:+18157394373">(815) 739-4373</a>
+      <span class="foot-note">Sample homepage concept built from public info — details can be updated anytime. Preview prepared by Thomas Govens.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('.mode-btn');
+      var panels = document.querySelectorAll('.mode-panel');
+      var cta = document.getElementById('modeCta');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          btns.forEach(function (b) {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          panels.forEach(function (p) { p.classList.remove('active'); });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          var target = document.getElementById(btn.getAttribute('aria-controls'));
+          if (target) target.classList.add('active');
+          if (cta) {
+            cta.textContent = btn.id === 'btn-spring'
+              ? 'View Spring Lawn & Utility Specs'
+              : 'View Winter & Year-Round Specs';
+          }
+        });
+      });
+
+      var form = document.getElementById('brantleyForm');
+      var status = document.getElementById('b-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = (document.getElementById('b-name').value || 'there').trim();
+          var svc = document.getElementById('b-service').value;
+          status.textContent = 'PREVIEW ONLY: Thanks, ' + name + '. Sample request for ' + svc + ' was not transmitted. Call (815) 739-4373.';
+          status.classList.add('show');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

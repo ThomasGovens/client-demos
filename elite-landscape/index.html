@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Landscape Services | Sycamore &amp; Hampshire, IL — Est. 1985</title>
+  <meta name="description" content="Elite Landscape Services in Sycamore, IL — established 1985. Father-and-son local crew led by Mike. Designed Hampshire Fire Station 2 and maintains 3 Hampshire Township cemeteries (11+ acres). Landscape, hardscape, lawn maintenance, snow removal &amp; pressure washing. Call (847) 344-4977.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://thomasgovens.github.io/client-demos/elite-landscape/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Elite Landscape Services — Established 1985">
+  <meta property="og:description" content="Over 40 years serving Hampshire, Sycamore, and Huntley. Trusted with residential yards, Hampshire Fire Station 2, and 3 Hampshire Township cemeteries.">
+  <meta property="og:url" content="https://thomasgovens.github.io/client-demos/elite-landscape/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Elite Landscape Services | Est. 1985">
+  <meta name="twitter:description" content="Father-and-son local landscape &amp; hardscape crew in Sycamore &amp; Hampshire, IL. Mon–Fri 7:30 AM–5 PM.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Elite Landscape Services",
+    "description": "Established 1985. Father-and-son landscape, hardscape, lawn maintenance, snow removal, and pressure washing company serving Hampshire, Sycamore, and Huntley, IL.",
+    "url": "https://thomasgovens.github.io/client-demos/elite-landscape/",
+    "telephone": "+1-847-344-4977",
+    "foundingDate": "1985",
+    "founder": {
+      "@type": "Person",
+      "name": "Mike"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14N300 Factly Rd",
+      "addressLocality": "Sycamore",
+      "addressRegion": "IL",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "07:30",
+      "closes": "17:00"
+    },
+    "areaServed": [
+      "Hampshire, IL",
+      "Sycamore, IL",
+      "Huntley, IL"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Landscape & Property Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Landscape Design & Installation"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Hardscape Design & Installation"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lawn Maintenance"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Snow Removal"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Pressure Washing"}}
+      ]
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --forest: #143326;
+      --forest-ink: #0E241B;
+      --brass: #A6842E;
+      --brass-line: #C7B27A;
+      --ivory: #F8F7F2;
+      --parchment: #F1EFE6;
+      --white: #FFFFFF;
+      --rule: #CBC7B8;
+      --muted: #4E564F;
+      --serif: "Times New Roman", Georgia, Baskerville, "Palatino Linotype", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--serif);
+      background: var(--ivory);
+      color: var(--forest-ink);
+      line-height: 1.65;
+    }
+    .skip-link {
+      position: absolute; left: -999px; top: 0;
+      background: var(--forest); color: var(--ivory); padding: 0.7rem 1rem; z-index: 100; text-decoration: none;
+    }
+    .skip-link:focus { left: 0.5rem; top: 0.5rem; }
+    .container { width: min(980px, 90%); margin: 0 auto; }
+
+    /* Non-sticky Classic Double-Rule Centered Masthead */
+    header {
+      background: var(--ivory);
+      padding: 2rem 0 1.25rem;
+      text-align: center;
+      border-bottom: 4px double var(--forest);
+    }
+    .est-line {
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--brass);
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+    }
+    .masthead-title {
+      display: block;
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4.4vw, 3.15rem);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--forest);
+      text-decoration: none;
+      line-height: 1.08;
+    }
+    .masthead-sub {
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--muted);
+      margin-top: 0.35rem;
+    }
+    .double-nav {
+      margin-top: 1.35rem;
+      padding: 0.65rem 0;
+      border-top: 1px solid var(--brass-line);
+      border-bottom: 1px solid var(--brass-line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem 2.25rem;
+    }
+    .double-nav a {
+      text-decoration: none;
+      color: var(--forest);
+      font-family: var(--serif);
+      font-variant: small-caps;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+    }
+    .double-nav a:hover { color: var(--brass); text-decoration: underline; text-underline-offset: 4px; }
+
+    /* Archival Ivory Hero */
+    .hero {
+      padding: clamp(3rem, 6vw, 4.75rem) 0;
+      text-align: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .hero-emblem {
+      margin: 0 auto 1.25rem;
+      display: block;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(2.15rem, 4.2vw, 3.25rem);
+      line-height: 1.15;
+      max-width: 19ch;
+      margin: 0 auto 1.1rem;
+      color: var(--forest);
+    }
+    .hero-lead {
+      max-width: 58ch;
+      margin: 0 auto 2rem;
+      font-size: 1.12rem;
+      color: var(--muted);
+    }
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .sc-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.72rem 1.65rem;
+      border-radius: 0;
+      font-family: var(--serif);
+      font-variant: small-caps;
+      letter-spacing: 0.1em;
+      font-size: 0.98rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid var(--forest);
+      cursor: pointer;
+    }
+    .sc-btn-primary {
+      background: var(--forest);
+      color: var(--ivory);
+    }
+    .sc-btn-primary:hover { background: var(--forest-ink); }
+    .sc-btn-brass {
+      background: transparent;
+      border-color: var(--brass);
+      color: var(--forest);
+    }
+    .sc-btn-brass:hover { background: var(--parchment); }
+
+    /* Formal Civic-Project Ledger */
+    section { padding: clamp(2.75rem, 5vw, 4.25rem) 0; }
+    .ledger-head {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .sc-kicker {
+      font-variant: small-caps;
+      letter-spacing: 0.16em;
+      color: var(--brass);
+      font-size: 0.92rem;
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+      margin: 0;
+      color: var(--forest);
+    }
+    .ledger {
+      width: 100%;
+      border-collapse: collapse;
+      border-top: 2px solid var(--forest);
+      border-bottom: 2px solid var(--forest);
+      background: var(--white);
+    }
+    .ledger th {
+      text-align: left;
+      font-variant: small-caps;
+      letter-spacing: 0.1em;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--brass);
+      padding: 0.85rem 1.15rem;
+      border-bottom: 1px solid var(--forest);
+      background: var(--parchment);
+    }
+    .ledger td {
+      padding: 1.2rem 1.15rem;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+      font-size: 1rem;
+    }
+    .ledger tr:last-child td { border-bottom: none; }
+    .ledger-site {
+      font-weight: 700;
+      color: var(--forest);
+      font-size: 1.08rem;
+    }
+    .ledger-metric {
+      font-variant: small-caps;
+      font-weight: 700;
+      color: var(--brass);
+      white-space: nowrap;
+    }
+
+    /* Archival Two-Column Disciplines & Details */
+    .archive-split {
+      background: var(--parchment);
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .discipline-list {
+      list-style: none;
+      margin: 1rem 0 0;
+      padding: 0;
+      border-top: 1px solid var(--rule);
+    }
+    .discipline-list li {
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 1.02rem;
+    }
+    .discipline-list span:first-child { font-weight: 700; color: var(--forest); }
+    .discipline-list span:last-child { color: var(--muted); font-style: italic; font-size: 0.94rem; }
+
+    .registry-card {
+      background: var(--ivory);
+      border: 1px solid var(--brass-line);
+      padding: 1.75rem;
+    }
+    .registry-card h3 {
+      font-variant: small-caps;
+      letter-spacing: 0.1em;
+      font-size: 1.12rem;
+      margin: 0 0 1rem;
+      color: var(--forest);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 0.5rem;
+    }
+    .registry-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.65rem;
+      font-size: 0.98rem;
+    }
+    .registry-list a { color: var(--forest); font-weight: 700; }
+
+    /* Expandable Historical Note */
+    .note-toggle {
+      margin-top: 1.25rem;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--brass);
+      padding: 0.25rem 0;
+      font-family: var(--serif);
+      font-variant: small-caps;
+      letter-spacing: 0.08em;
+      color: var(--forest);
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .note-body {
+      display: none;
+      margin-top: 0.85rem;
+      padding: 1rem 1.25rem;
+      background: var(--white);
+      border-left: 3px solid var(--brass);
+      font-size: 0.96rem;
+      color: var(--muted);
+    }
+    .note-body.open { display: block; }
+
+    /* Inquiry */
+    .inquiry-box {
+      max-width: 720px;
+      margin: 0 auto;
+      border: 4px double var(--forest);
+      background: var(--white);
+      padding: clamp(1.75rem, 4vw, 2.75rem);
+    }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .field { margin-bottom: 1rem; }
+    label {
+      display: block;
+      font-variant: small-caps;
+      letter-spacing: 0.08em;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--forest);
+      margin-bottom: 0.25rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.68rem 0.75rem;
+      border: 1px solid var(--rule);
+      border-radius: 0;
+      font-family: var(--sans);
+      font-size: 0.95rem;
+      background: var(--ivory);
+      color: var(--forest-ink);
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid var(--brass);
+      background: var(--white);
+    }
+    .reply-box {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border: 1px solid var(--forest);
+      background: var(--parchment);
+      font-size: 0.95rem;
+    }
+    .reply-box.show { display: block; }
+    .tiny { font-family: var(--sans); font-size: 0.82rem; color: var(--muted); margin: 0.7rem 0 0; }
+
+    footer {
+      border-top: 4px double var(--forest);
+      background: var(--ivory);
+      text-align: center;
+      padding: 2rem 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--forest); }
+    .foot-note {
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      margin-top: 0.65rem;
+      color: #636B64;
+    }
+
+    @media (max-width: 780px) {
+      .two-col, .row-2 { grid-template-columns: 1fr; }
+      .ledger, .ledger thead, .ledger tbody, .ledger th, .ledger td, .ledger tr { display: block; width: 100%; }
+      .ledger thead { display: none; }
+      .ledger td { border-bottom: none; padding: 0.35rem 1rem; }
+      .ledger tr { border-bottom: 1px solid var(--rule); padding: 0.85rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <div class="container">
+      <div class="est-line">Established 1985 &middot; Sycamore &amp; Hampshire, Illinois</div>
+      <a class="masthead-title" href="#top">Elite Landscape Services</a>
+      <div class="masthead-sub">Father-and-Son Local Crew &middot; Civic &amp; Residential Groundskeeping</div>
+      <nav class="double-nav" aria-label="Primary navigation">
+        <a href="#ledger">Civic Ledger</a>
+        <a href="#disciplines">Services</a>
+        <a href="#inquiry">Consultations</a>
+        <a href="tel:+18473444977">(847) 344-4977</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container">
+        <svg class="hero-emblem" width="46" height="46" viewBox="0 0 46 46" fill="none" role="img" aria-label="Crest established 1985">
+          <path d="M23 3L7 9v13c0 10 7 17.5 16 20.5 9-3 16-10.5 16-20.5V9L23 3z" fill="#143326" stroke="#A6842E" stroke-width="2"/>
+          <path d="M23 12l-6 12h4l-3 8h10l-3-8h4l-6-12z" fill="#F8F7F2"/>
+        </svg>
+        <h1>Four decades tending the places our community remembers.</h1>
+        <p class="hero-lead">Led by owner Mike alongside a father-and-son local crew since 1985, Elite Landscape Services brings disciplined care to residential estates, civic buildings, and township cemeteries across Hampshire, Sycamore, and Huntley.</p>
+        <div class="action-row">
+          <a class="sc-btn sc-btn-primary" href="tel:+18473444977">Call (847) 344-4977</a>
+          <a class="sc-btn sc-btn-brass" href="#ledger">Review Civic Ledger</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="ledger">
+      <div class="container">
+        <div class="ledger-head">
+          <span class="sc-kicker">Documented Stewardship</span>
+          <h2>Civic &amp; Signature Project Ledger</h2>
+        </div>
+
+        <table class="ledger">
+          <thead>
+            <tr>
+              <th>Property / Project</th>
+              <th>Scope of Care</th>
+              <th>Scale &amp; Record</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="ledger-site">Hampshire Fire Station 2</span><br>Hampshire, IL</td>
+              <td>Full landscape design and installation for a working municipal fire station requiring crisp, year-round curb appeal.</td>
+              <td class="ledger-metric">Designed &amp; Landscaped</td>
+            </tr>
+            <tr>
+              <td><span class="ledger-site">3 Hampshire Township Cemeteries</span><br>Hampshire Township, IL</td>
+              <td>Ongoing turf maintenance and careful trimming around every individual headstone across township grounds.</td>
+              <td class="ledger-metric">11+ Acres Maintained</td>
+            </tr>
+            <tr>
+              <td><span class="ledger-site">Residential Backyard Transformation</span><br>Local Service Area</td>
+              <td>Large-scale planting installation documented in public Google reviews, reflecting attention to layout and lasting plant health.</td>
+              <td class="ledger-metric">150+ Plantings</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="archive-split" id="disciplines">
+      <div class="container two-col">
+        <div>
+          <span class="sc-kicker">Disciplines</span>
+          <h2>Residential &amp; Municipal Services</h2>
+          <ul class="discipline-list">
+            <li><span>Landscape Design &amp; Installation</span><span>Plantings &amp; beds</span></li>
+            <li><span>Hardscape Design &amp; Installation</span><span>Walkways &amp; stonework</span></li>
+            <li><span>Lawn Maintenance</span><span>Mowing &amp; detailed edging</span></li>
+            <li><span>Snow Removal</span><span>Winter access &amp; clearing</span></li>
+            <li><span>Pressure Washing</span><span>Spring surface restoration</span></li>
+          </ul>
+          <button class="note-toggle" type="button" id="noteToggle" aria-expanded="false" aria-controls="noteBody">+ View Public Review Snapshot</button>
+          <div class="note-body" id="noteBody">
+            Public listing snapshot: approximately 4.5 stars across 8 Google reviews (republished figure). Review themes consistently highlight meticulous care at the three Hampshire Township cemeteries and residential planting projects.
+          </div>
+        </div>
+
+        <aside class="registry-card">
+          <h3>Office &amp; Hours</h3>
+          <ul class="registry-list">
+            <li><strong>Phone:</strong> <a href="tel:+18473444977">(847) 344-4977</a></li>
+            <li><strong>Address:</strong> 14N300 Factly Rd, Sycamore, IL</li>
+            <li><strong>Hours:</strong> Mon–Fri, 7:30 AM – 5:00 PM</li>
+            <li><strong>Founded:</strong> 1985 (Owner: Mike)</li>
+            <li><strong>Towns:</strong> Hampshire, Sycamore, Huntley</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="inquiry">
+      <div class="container">
+        <div class="inquiry-box">
+          <div class="ledger-head" style="margin-bottom:1.5rem;">
+            <span class="sc-kicker">Direct Correspondence</span>
+            <h2>Schedule a Consultation</h2>
+          </div>
+          <form id="eliteForm" novalidate>
+            <div class="row-2">
+              <div class="field">
+                <label for="e-name">Name</label>
+                <input id="e-name" type="text" required placeholder="Your full name">
+              </div>
+              <div class="field">
+                <label for="e-phone">Telephone</label>
+                <input id="e-phone" type="tel" required placeholder="(847) 555-0100">
+              </div>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label for="e-service">Discipline</label>
+                <select id="e-service">
+                  <option>Landscape Design &amp; Installation</option>
+                  <option>Hardscape Design &amp; Installation</option>
+                  <option>Lawn Maintenance</option>
+                  <option>Pressure Washing</option>
+                  <option>Snow Removal</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="e-town">Community</label>
+                <input id="e-town" type="text" placeholder="Hampshire, Sycamore, Huntley">
+              </div>
+            </div>
+            <div class="field">
+              <label for="e-notes">Property Notes</label>
+              <textarea id="e-notes" rows="3" placeholder="Residential yard, hardscape, or municipal grounds..."></textarea>
+            </div>
+            <button class="sc-btn sc-btn-primary" type="submit">Preview Inquiry</button>
+            <p class="tiny">Sample preview form only — nothing is sent. Call <a href="tel:+18473444977">(847) 344-4977</a> Mon–Fri, 7:30 AM–5:00 PM.</p>
+            <div class="reply-box" id="e-reply" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div><strong>Elite Landscape Services</strong> &middot; 14N300 Factly Rd, Sycamore, IL &middot; <a href="tel:+18473444977">(847) 344-4977</a></div>
+      <div class="foot-note">Sample homepage concept built from public info — details can be updated anytime. Preview prepared by Thomas Govens.</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('noteToggle');
+      var body = document.getElementById('noteBody');
+      if (toggle && body) {
+        toggle.addEventListener('click', function () {
+          var isOpen = body.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(isOpen));
+          toggle.textContent = isOpen ? '− Hide Public Review Snapshot' : '+ View Public Review Snapshot';
+        });
+      }
+      var form = document.getElementById('eliteForm');
+      var reply = document.getElementById('e-reply');
+      if (form && reply) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = (document.getElementById('e-name').value || 'there').trim();
+          var svc = document.getElementById('e-service').value;
+          reply.textContent = 'Preview only: Thank you, ' + name + '. Your sample inquiry for ' + svc + ' was not transmitted. Please call (847) 344-4977.';
+          reply.classList.add('show');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
