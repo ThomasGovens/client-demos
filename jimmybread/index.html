@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jimmybread | Artisan Sourdough &amp; Pastries in Algonquin, IL</title>
+  <meta name="description" content="Jimmybread is a neighborhood artisan bakery at 3907 Algonquin Rd in Algonquin, IL, known for 3-day fermented sourdough loaves, cinnamon rolls, deep-dish cream cheese scones, Kouign-amann, and warm coffee." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="canonical" href="https://thomasgovens.github.io/client-demos/jimmybread/" />
+  <meta property="og:title" content="Jimmybread — Artisan Sourdough &amp; Pastries | Algonquin, IL" />
+  <meta property="og:description" content="3-day fermented sourdough bread, flaky croissants, cinnamon rolls, and cream cheese scones baked fresh in Algonquin, IL. Open Wed–Fri 7 AM–6 PM and Sat 7 AM–2 PM." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Jimmybread",
+    "description": "Neighborhood artisan bakery in Algonquin, Illinois specializing in 3-day fermented sourdough loaves, focaccia, cinnamon rolls, cream cheese scones, croissants, and Kouign-amann.",
+    "telephone": "+1-224-241-8126",
+    "priceRange": "$$",
+    "servesCuisine": ["Artisan Bakery", "French Pastry", "Sourdough Bread", "Coffee"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3907 Algonquin Rd",
+      "addressLocality": "Algonquin",
+      "addressRegion": "IL",
+      "postalCode": "60156",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://www.facebook.com/jimmybreadalgonquin/",
+      "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJzYaQWmMTD4gRVJvLLN_bpl4"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Wednesday", "Thursday", "Friday"],
+        "opens": "07:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday"],
+        "opens": "07:00",
+        "closes": "14:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "110"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --flour: #FAF6EF;
+      --butter: #F2E7D5;
+      --butter-deep: #E7D6BC;
+      --crust: #9B4D24;
+      --crust-dark: #7A3A18;
+      --ink: #232B2B;
+      --ink-muted: #525E5E;
+      --sage: #4F6D5A;
+      --sage-soft: #E8F0EB;
+      --honey: #D68C32;
+      --white: #FFFFFF;
+      --border: rgba(35, 43, 43, 0.12);
+      --shadow: 0 12px 32px rgba(35, 43, 43, 0.08);
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--flour);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Fraunces', Georgia, serif;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Hours Ribbon */
+    .ribbon {
+      background: var(--ink);
+      color: var(--flour);
+      font-size: 0.875rem;
+      padding: 10px 0;
+    }
+    .ribbon-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px 20px;
+    }
+    .ribbon strong { color: #F5C37F; font-weight: 600; }
+    .ribbon a { text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Header & Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 246, 239, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 20px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+    .brand-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+    .brand-sub {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--crust);
+      font-weight: 700;
+      margin-top: 3px;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 28px;
+      align-items: center;
+    }
+    nav a {
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+      transition: color 0.2s ease;
+    }
+    nav a:hover, nav a:focus-visible { color: var(--crust); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--crust);
+      color: var(--white) !important;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+    .nav-cta:hover { background: var(--crust-dark); transform: translateY(-1px); }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 72px;
+      background: radial-gradient(circle at 85% 20%, rgba(214, 140, 50, 0.14), transparent 52%),
+                  linear-gradient(180deg, var(--flour) 0%, #F5EDE0 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--sage-soft);
+      color: var(--sage);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 4.4vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 18px;
+    }
+    .hero h1 span { color: var(--crust); font-style: italic; }
+    .hero-lead {
+      font-size: 1.12rem;
+      color: var(--ink-muted);
+      max-width: 560px;
+      margin-bottom: 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+    }
+    .btn-primary {
+      background: var(--crust);
+      color: var(--white);
+    }
+    .btn-primary:hover { background: var(--crust-dark); transform: translateY(-1px); }
+    .btn-secondary {
+      background: var(--white);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--crust); color: var(--crust); }
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+    .trust-item strong { color: var(--ink); display: block; font-size: 1rem; }
+
+    /* Hero Editorial Illustration Card */
+    .hero-card {
+      background: var(--white);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      position: relative;
+    }
+    .hero-art {
+      background: linear-gradient(145deg, #F6ECDD 0%, #EAD9C0 100%);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 290px;
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-art-badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: var(--ink);
+      color: var(--flour);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+    }
+    .hero-card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .hero-card-footer h2 { font-size: 1.2rem; margin-bottom: 4px; }
+    .hero-card-footer p { font-size: 0.88rem; color: var(--ink-muted); }
+
+    /* Section Shell */
+    section { padding: 76px 0; }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 40px;
+    }
+    .section-kicker {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--crust);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.9rem, 3vw, 2.5rem);
+      margin-bottom: 12px;
+    }
+    .section-head p { color: var(--ink-muted); font-size: 1.02rem; }
+
+    /* 3-Day Craft Timeline */
+    .craft-section { background: var(--white); border-bottom: 1px solid var(--border); }
+    .craft-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .craft-card {
+      background: var(--flour);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+    .craft-day {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--crust);
+      background: var(--butter);
+      padding: 5px 11px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .craft-card h3 { font-size: 1.3rem; margin-bottom: 10px; }
+    .craft-card p { font-size: 0.95rem; color: var(--ink-muted); }
+
+    /* Menu Section */
+    .menu-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .tab-btn {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .tab-btn:hover { border-color: var(--crust); color: var(--crust); }
+    .tab-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--flour);
+    }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .menu-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .menu-item:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+    .menu-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .menu-item h3 { font-size: 1.15rem; }
+    .price-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--sage);
+      background: var(--sage-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .menu-item p { font-size: 0.92rem; color: var(--ink-muted); }
+    .menu-tag {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--crust);
+    }
+    .menu-note {
+      margin-top: 28px;
+      background: var(--butter);
+      border-left: 4px solid var(--crust);
+      border-radius: var(--radius-sm);
+      padding: 18px 22px;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    /* Reviews Section */
+    .reviews-section {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .review-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      background: var(--flour);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      text-decoration: none;
+      transition: border-color 0.2s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .review-card:hover {
+      border-color: var(--crust);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+    .stars {
+      color: var(--honey);
+      font-size: 1.05rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+    .review-quote {
+      font-size: 0.95rem;
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .review-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+    }
+    .review-author { font-weight: 700; color: var(--ink); }
+    .review-source { color: var(--crust); font-weight: 600; }
+
+    /* Visit & Hours Section */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    .visit-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+    }
+    .visit-card h3 { font-size: 1.45rem; margin-bottom: 18px; }
+    .hours-list { list-style: none; margin-bottom: 22px; }
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.96rem;
+    }
+    .hours-list li:last-child { border-bottom: none; }
+    .hours-closed { color: var(--ink-muted); }
+    .info-list { list-style: none; display: grid; gap: 12px; margin-bottom: 24px; }
+    .info-list li { font-size: 0.96rem; color: var(--ink-muted); }
+    .info-list strong { color: var(--ink); }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: rgba(250, 246, 239, 0.82);
+      padding: 44px 0;
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-brand {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.3rem;
+      color: var(--flour);
+      font-weight: 700;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-links a {
+      color: var(--flour);
+      text-decoration: none;
+    }
+    .footer-links a:hover { text-decoration: underline; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .craft-grid, .reviews-grid, .visit-grid {
+        grid-template-columns: 1fr;
+      }
+      nav ul { display: none; }
+      .hero { padding: 44px 0 56px; }
+      section { padding: 56px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon">
+    <div class="container ribbon-inner">
+      <div><strong>Bakehouse Hours:</strong> Wed–Fri 7:00 AM – 6:00 PM &middot; Sat 7:00 AM – 2:00 PM &middot; Sun–Tue Closed</div>
+      <div>3907 Algonquin Rd, Algonquin, IL &middot; <a href="tel:+12242418126">(224) 241-8126</a></div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-bar">
+      <a href="#top" class="brand" aria-label="Jimmybread home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jimmybread scored sourdough boule emblem">
+          <circle cx="32" cy="32" r="30" fill="#9B4D24" />
+          <ellipse cx="32" cy="35" rx="19" ry="13" fill="#FAF6EF" />
+          <path d="M21 31C26 27 33 27 38 30" stroke="#9B4D24" stroke-width="2.6" stroke-linecap="round" />
+          <path d="M26 37C31 33 38 33 43 36" stroke="#9B4D24" stroke-width="2.6" stroke-linecap="round" />
+          <path d="M32 14V20M27 16L29.5 20.5M37 16L34.5 20.5" stroke="#F2E7D5" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Jimmybread</span>
+          <span class="brand-sub">Algonquin Artisan Bakery</span>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="#craft">3-Day Craft</a></li>
+          <li><a href="#menu">Daily Bake</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#visit">Hours &amp; Visit</a></li>
+        </ul>
+      </nav>
+      <a href="tel:+12242418126" class="nav-cta">Call Ahead: (224) 241-8126</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">4.8 Stars &middot; 110 Google Reviews in Algonquin</span>
+          <h1>Slow-fermented <span>sourdough</span> &amp; warm morning pastries.</h1>
+          <p class="hero-lead">
+            Baked in small batches on Algonquin Road using a patient 3-day dough process. Stop in for crusty sourdough loaves, deep-dish cream cheese scones, cinnamon rolls, Kouign-amann, and a fresh cup of coffee.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explore the Daily Bake</a>
+            <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJzYaQWmMTD4gRVJvLLN_bpl4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Get Directions</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <strong>3-Day Fermentation</strong>
+              Crisp crust, light airy crumb
+            </div>
+            <div class="trust-item">
+              <strong>Cozy Coffee Seating</strong>
+              Tables, chairs &amp; lounge area
+            </div>
+            <div class="trust-item">
+              <strong>Half-Price Day-Old</strong>
+              Great value while supplies last
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Featured morning bake showcase">
+          <div class="hero-art">
+            <span class="hero-art-badge">Fresh Out at 7:00 AM</span>
+            <svg width="260" height="210" viewBox="0 0 260 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a freshly baked artisan sourdough boule, flaky croissant, and steaming coffee cup">
+              <ellipse cx="130" cy="176" rx="108" ry="16" fill="#D9C3A3" />
+              <!-- Sourdough Boule -->
+              <path d="M44 148C44 102 82 72 132 72C182 72 216 102 216 148C216 164 198 172 132 172C66 172 44 164 44 148Z" fill="#9B4D24" />
+              <path d="M58 144C58 108 90 84 132 84C174 84 202 108 202 144" fill="#B56233" />
+              <!-- Flour scoring ears -->
+              <path d="M88 106C106 94 128 96 144 108" stroke="#FAF6EF" stroke-width="5" stroke-linecap="round" />
+              <path d="M114 126C134 114 156 116 174 128" stroke="#FAF6EF" stroke-width="5" stroke-linecap="round" />
+              <path d="M74 128C88 120 100 122 110 130" stroke="#F2E7D5" stroke-width="3.5" stroke-linecap="round" />
+              <!-- Steam wisps -->
+              <path d="M104 54C100 42 110 34 106 22" stroke="#9B4D24" stroke-width="2.5" stroke-linecap="round" opacity="0.55" />
+              <path d="M132 50C128 38 138 30 134 18" stroke="#9B4D24" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+              <path d="M160 54C156 42 166 34 162 22" stroke="#9B4D24" stroke-width="2.5" stroke-linecap="round" opacity="0.55" />
+              <!-- Herb sprig -->
+              <path d="M188 168C200 156 212 146 226 142" stroke="#4F6D5A" stroke-width="3" stroke-linecap="round" />
+              <ellipse cx="204" cy="150" rx="7" ry="3.5" transform="rotate(-35 204 150)" fill="#4F6D5A" />
+              <ellipse cx="216" cy="152" rx="7" ry="3.5" transform="rotate(20 216 152)" fill="#4F6D5A" />
+            </svg>
+          </div>
+          <div class="hero-card-footer">
+            <div>
+              <h2>Popular items sell out early</h2>
+              <p>Call ahead to check today's counter or hold a loaf before late morning.</p>
+            </div>
+            <a href="tel:+12242418126" class="btn btn-primary" style="padding: 10px 16px; font-size: 0.86rem;">Call Shop</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="craft" class="craft-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">How We Bake</p>
+          <h2>Three days in the dough. Warm from the oven at 7:00 AM.</h2>
+          <p>Great bread cannot be rushed. Every sourdough loaf and laminated pastry at Jimmybread is made in small batches by hand so the crust crackles and the crumb stays light.</p>
+        </div>
+        <div class="craft-grid">
+          <article class="craft-card">
+            <span class="craft-day">Day 1</span>
+            <h3>Starter &amp; Slow Mix</h3>
+            <p>We feed our natural sourdough starter and mix flour, water, and salt gently to develop deep flavor without shortcuts.</p>
+          </article>
+          <article class="craft-card">
+            <span class="craft-day">Day 2</span>
+            <h3>Cold Fermentation</h3>
+            <p>Shaped loaves rest cold to build an airy, tender interior and complex character that stays fresh well beyond day one.</p>
+          </article>
+          <article class="craft-card">
+            <span class="craft-day">Day 3</span>
+            <h3>Early Morning Bake</h3>
+            <p>Baked before dawn alongside cream cheese scones, cinnamon rolls, croissants, and focaccia—ready when doors open at 7:00 AM.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">The Bakehouse Counter</p>
+          <h2>Breads, pastries, and morning favorites</h2>
+          <p>Our counter rotates with fresh seasonal bakes throughout the week. Call <a href="tel:+12242418126" style="text-decoration: underline;">(224) 241-8126</a> to check today's trays or place an order ahead.</p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All Favorites</button>
+          <button class="tab-btn" type="button" data-filter="breads" role="tab" aria-selected="false">Artisan Breads</button>
+          <button class="tab-btn" type="button" data-filter="pastries" role="tab" aria-selected="false">Morning Pastries</button>
+          <button class="tab-btn" type="button" data-filter="scones-savory" role="tab" aria-selected="false">Scones, Cookies &amp; Savory</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-item" data-category="breads">
+            <div>
+              <div class="menu-item-top">
+                <h3>Country Sourdough Loaf</h3>
+                <span class="price-pill">Counter Price: TBD</span>
+              </div>
+              <p>Our signature 3-day fermented loaf with a deeply caramelized crust and light, airy interior.</p>
+            </div>
+            <span class="menu-tag">Artisan Bread</span>
+          </article>
+
+          <article class="menu-item" data-category="breads">
+            <div>
+              <div class="menu-item-top">
+                <h3>Multigrain Sourdough</h3>
+                <span class="price-pill">Counter Price: TBD</span>
+              </div>
+              <p>Hearty, nutty grain blend folded into our slow-fermented sourdough base for daily toast and sandwiches.</p>
+            </div>
+            <span class="menu-tag">Artisan Bread</span>
+          </article>
+
+          <article class="menu-item" data-category="breads">
+            <div>
+              <div class="menu-item-top">
+                <h3>Focaccia &amp; Cheese Bread</h3>
+                <span class="price-pill">Counter Price: TBD</span>
+              </div>
+              <p>Olive-oil dimpled focaccia and savory cheese bread baked golden—ideal alongside soup or dinner.</p>
+            </div>
+            <span class="menu-tag">Artisan Bread</span>
+          </article>
+
+          <article class="menu-item" data-category="breads">
+            <div>
+              <div class="menu-item-top">
+                <h3>Baguettes, Chocolate Loaf &amp; Pretzels</h3>
+                <span class="price-pill">Counter Price: TBD</span>
+              </div>
+              <p>Crisp French baguettes, rich chocolate loaves, classic white bread, and kid-favorite soft pretzels.</p>
+            </div>
+            <span class="menu-tag">Artisan Bread</span>
+          </article>
+
+          <article class="menu-item" data-category="pastries">
+            <div>
+              <div class="menu-item-top">
+                <h3>Signature Cinnamon Roll</h3>
+                <span class="price-pill">Counter Price: TBD</span>
+              </div>
+              <p>Our most-talked-about morning treat—soft, generous swirls of cinnamon sugar finished with rich glaze.</p>
+            </div>
+            <span class="menu-tag">Customer Favorite</span>
+          </article>
+
+          <article class="menu-item" data-category="pastries">
+            <div>
+              <div class="menu-item-top">
+                <h3>Kouign-Amann</h3>
+                <span class="price-pill">Counter Price: TBD</span>
+              </div>
+              <p>Breton-style laminated pastry with shattering caramelized sugar edges and tender butter layers inside.</p>
+            </div>
+            <span class="menu-tag">French Pastry</span>
+          </article>
+
+          <article class="menu-item" data-category="pastries">
+            <div>
+              <div class="menu-item-top">
+                <h3>Croissants &amp; Lemon Blueberry Danish</h3>
+                <span class="price-pill">Counter Price: TBD</span>
+              </div>
+              <p>Flaky chocolate, almond, and ham &amp; cheese croissants plus bright lemon blueberry danishes and pecan sticky buns.</p>
+            </div>
+            <span class="menu-tag">Morning Pastry</span>
+          </article>
+
+          <article class="menu-item" data-category="scones-savory">
+            <div>
+              <div class="menu-item-top">
+                <h3>Deep-Dish Cream Cheese Scones</h3>
+                <span class="price-pill">Counter Price: TBD</span>
+              </div>
+              <p>Thick, tender scones made with cream cheese—including our famous Cinnamon Chip scone.</p>
+            </div>
+            <span class="menu-tag">House Specialty</span>
+          </article>
+
+          <article class="menu-item" data-category="scones-savory">
+            <div>
+              <div class="menu-item-top">
+                <h3>Ham &amp; Cheese Quiche &amp; Breakfast Sammies</h3>
+                <span class="price-pill">Counter Price: TBD</span>
+              </div>
+              <p>Warm savory bakes and breakfast sandwiches built on fresh house-baked bread—paired with hot coffee.</p>
+            </div>
+            <span class="menu-tag">Savory &amp; Breakfast</span>
+          </article>
+
+          <article class="menu-item" data-category="scones-savory">
+            <div>
+              <div class="menu-item-top">
+                <h3>Cookies, Muffins &amp; Pumpkin Bars</h3>
+                <span class="price-pill">Counter Price: TBD</span>
+              </div>
+              <p>Oatmeal raisin, chocolate chip, and peanut butter cookies alongside blueberry muffins and seasonal bars.</p>
+            </div>
+            <span class="menu-tag">Sweet Counter</span>
+          </article>
+        </div>
+
+        <div class="menu-note">
+          <strong>Good to know:</strong> Exact daily counter prices are confirmed in-shop (items marked <em>TBD</em> above are ready to be filled with Jimmy's current counter pricing). Looking for a deal? <strong>Day-old baked goods are 50% off</strong> whenever available.
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Neighborhood Word of Mouth</p>
+          <h2>Rated 4.8 stars across 110 Google reviews</h2>
+          <p>Click any review card below to read more customer stories directly on our Google Maps page.</p>
+        </div>
+        <div class="reviews-grid">
+          <a class="review-card" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJzYaQWmMTD4gRVJvLLN_bpl4" target="_blank" rel="noopener noreferrer" aria-label="Read full 5-star review about cinnamon rolls, pretzels, and welcoming staff on Google Maps">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-quote">"The cinnamon rolls are the best I've ever had and my kids are obsessed with the pretzels and croissants—especially the ham and cheese croissant. They treat everyone like family."</p>
+            </div>
+            <div class="review-meta">
+              <span class="review-author">Algonquin Family Regular</span>
+              <span class="review-source">View on Google &rarr;</span>
+            </div>
+          </a>
+
+          <a class="review-card" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJzYaQWmMTD4gRVJvLLN_bpl4" target="_blank" rel="noopener noreferrer" aria-label="Read full 5-star review about sourdough crust and airy crumb on Google Maps">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-quote">"Received a loaf of Jimmy Breads sourdough and it was delicious. The crust was just right and the inside was light and airy. It was perfection!"</p>
+            </div>
+            <div class="review-meta">
+              <span class="review-author">Local Sourdough Fan</span>
+              <span class="review-source">View on Google &rarr;</span>
+            </div>
+          </a>
+
+          <a class="review-card" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJzYaQWmMTD4gRVJvLLN_bpl4" target="_blank" rel="noopener noreferrer" aria-label="Read full 5-star review about Saturday morning visit, pastries, and cozy seating on Google Maps">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="review-quote">"We tried a few items, all were great: Sourdough loaf, chocolate croissant, lemon blueberry danish, and a pumpkin bar. Cozy spot to eat and have coffee along with tables and chairs."</p>
+            </div>
+            <div class="review-meta">
+              <span class="review-author">Saturday Morning Visitor</span>
+              <span class="review-source">View on Google &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Plan Your Visit</p>
+          <h2>Stop by for a loaf and a warm cup of coffee</h2>
+        </div>
+        <div class="visit-grid">
+          <div class="visit-card">
+            <h3>Bakehouse Hours</h3>
+            <ul class="hours-list">
+              <li><span>Wednesday</span><strong>7:00 AM – 6:00 PM</strong></li>
+              <li><span>Thursday</span><strong>7:00 AM – 6:00 PM</strong></li>
+              <li><span>Friday</span><strong>7:00 AM – 6:00 PM</strong></li>
+              <li><span>Saturday</span><strong>7:00 AM – 2:00 PM</strong></li>
+              <li class="hours-closed"><span>Sunday – Tuesday</span><span>Closed (Dough Prep &amp; Rest)</span></li>
+            </ul>
+            <p style="font-size: 0.9rem; color: var(--ink-muted);">Arrive early on Saturdays—popular breads and pastries frequently sell out by late morning.</p>
+          </div>
+
+          <div class="visit-card">
+            <h3>Location &amp; Details</h3>
+            <ul class="info-list">
+              <li><strong>Address:</strong> 3907 Algonquin Rd, Algonquin, IL 60156</li>
+              <li><strong>Phone:</strong> <a href="tel:+12242418126" style="text-decoration: underline;">(224) 241-8126</a></li>
+              <li><strong>Service:</strong> Cozy dine-in tables &amp; lounge area, takeout, coffee served</li>
+              <li><strong>Access &amp; Parking:</strong> Free parking lot, wheelchair-accessible entrance &amp; lot</li>
+              <li><strong>Payments:</strong> Credit and debit cards accepted</li>
+            </ul>
+            <div class="hero-actions" style="margin-bottom: 0;">
+              <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJzYaQWmMTD4gRVJvLLN_bpl4" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open in Google Maps</a>
+              <a href="https://www.facebook.com/jimmybreadalgonquin/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Follow on Facebook</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Jimmybread</div>
+        <p>3907 Algonquin Rd, Algonquin, IL 60156 &middot; (224) 241-8126</p>
+        <p style="font-size:0.85rem;opacity:0.85;">Concept sample, not a client site. Preview prepared by Thomas Govens.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#craft">3-Day Craft</a>
+        <a href="#menu">Daily Bake</a>
+        <a href="#reviews">Reviews</a>
+        <a href="https://www.facebook.com/jimmybreadalgonquin/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJzYaQWmMTD4gRVJvLLN_bpl4" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.tab-btn');
+      const items = document.querySelectorAll('.menu-item');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-filter');
+          buttons.forEach(function (b) {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          items.forEach(function (item) {
+            const cat = item.getAttribute('data-category');
+            item.style.display = (filter === 'all' || cat === filter) ? 'flex' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
