@@ -3,24 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jimmybread | Artisan Sourdough &amp; Pastries in Algonquin, IL</title>
-  <meta name="description" content="Jimmybread is a neighborhood artisan bakery at 3907 Algonquin Rd in Algonquin, IL, known for 3-day fermented sourdough loaves, cinnamon rolls, deep-dish cream cheese scones, Kouign-amann, and warm coffee." />
+  <title>Jimmybread | Artisan Sourdough, Pastries &amp; Holiday Menu 2026 — Algonquin, IL</title>
+  <meta name="description" content="Jimmybread is a neighborhood artisan bakery at 3907 Algonquin Rd in Algonquin, IL, known for 3-day fermented sourdough loaves, cinnamon rolls, deep-dish cream cheese scones, Kouign-amann, and our 2026 Holiday Menu." />
   <meta name="robots" content="noindex, nofollow" />
   <link rel="canonical" href="https://thomasgovens.github.io/client-demos/jimmybread/" />
-  <meta property="og:title" content="Jimmybread — Artisan Sourdough &amp; Pastries | Algonquin, IL" />
-  <meta property="og:description" content="3-day fermented sourdough bread, flaky croissants, cinnamon rolls, and cream cheese scones baked fresh in Algonquin, IL. Open Wed–Fri 7 AM–6 PM and Sat 7 AM–2 PM." />
+  <meta property="og:title" content="jimmybread — Artisan Sourdough &amp; 2026 Holiday Menu | Algonquin, IL" />
+  <meta property="og:description" content="3-day fermented sourdough, pastries, and full 2026 Holiday Menu in Algonquin, IL. Submit holiday orders to jimmybreadorders@gmail.com. Open Wed-Fri 7 AM-6 PM, Sat 7 AM-2 PM." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Bakery",
     "name": "Jimmybread",
-    "description": "Neighborhood artisan bakery in Algonquin, Illinois specializing in 3-day fermented sourdough loaves, focaccia, cinnamon rolls, cream cheese scones, croissants, and Kouign-amann.",
+    "description": "Neighborhood artisan bakery in Algonquin, Illinois specializing in 3-day fermented sourdough loaves, focaccia, cinnamon rolls, deep-dish cream cheese scones, croissants, Kouign-amann, and seasonal holiday bakes.",
     "telephone": "+1-224-241-8126",
+    "email": "jimmybreadorders@gmail.com",
     "priceRange": "$$",
     "servesCuisine": ["Artisan Bakery", "French Pastry", "Sourdough Bread", "Coffee"],
     "address": {
@@ -58,39 +59,45 @@
   </script>
   <style>
     :root {
-      --flour: #FAF6EF;
-      --butter: #F2E7D5;
-      --butter-deep: #E7D6BC;
-      --crust: #9B4D24;
-      --crust-dark: #7A3A18;
-      --ink: #232B2B;
-      --ink-muted: #525E5E;
-      --sage: #4F6D5A;
-      --sage-soft: #E8F0EB;
-      --honey: #D68C32;
-      --white: #FFFFFF;
-      --border: rgba(35, 43, 43, 0.12);
-      --shadow: 0 12px 32px rgba(35, 43, 43, 0.08);
+      /* Sampled from jimmybread logo PNG & Holiday Menu chalkboard photo */
+      --jb-purple: #8A5EA9;
+      --jb-purple-dark: #6F468D;
+      --jb-purple-soft: #F7F4FA;
+      --jb-purple-tint: #EFE8F5;
+      --jb-green: #B6E2A5;
+      --jb-green-soft: #EFF8EB;
+      --jb-green-text: #2B5B1E;
+      --jb-chalk: #4E4746;
+      --jb-chalk-deep: #3A3433;
+      --jb-chalk-coral: #F2795C;
+      --jb-chalk-lilac: #D9A7EA;
+      --jb-chalk-mint: #A8D8A6;
+      --jb-chalk-blue: #9AC5EA;
+      --jb-ink: #261E2E;
+      --jb-muted: #574D61;
+      --jb-white: #FFFFFF;
+      --jb-border: rgba(38, 30, 46, 0.12);
+      --jb-shadow: 0 12px 32px rgba(38, 30, 46, 0.08);
       --radius: 16px;
       --radius-sm: 10px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
     html { scroll-behavior: smooth; }
 
     body {
       font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--flour);
-      color: var(--ink);
+      background-color: var(--jb-white);
+      color: var(--jb-ink);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
     h1, h2, h3, h4 {
-      font-family: 'Fraunces', Georgia, serif;
-      line-height: 1.15;
-      color: var(--ink);
+      font-family: 'Fredoka', 'DM Sans', sans-serif;
+      font-weight: 600;
+      line-height: 1.18;
+      color: var(--jb-ink);
     }
 
     a { color: inherit; }
@@ -104,8 +111,8 @@
 
     /* Top Hours Ribbon */
     .ribbon {
-      background: var(--ink);
-      color: var(--flour);
+      background: var(--jb-ink);
+      color: var(--jb-white);
       font-size: 0.875rem;
       padding: 10px 0;
     }
@@ -114,9 +121,9 @@
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 8px 20px;
+      gap: 6px 20px;
     }
-    .ribbon strong { color: #F5C37F; font-weight: 600; }
+    .ribbon strong { color: var(--jb-green); font-weight: 700; }
     .ribbon a { text-decoration: underline; text-underline-offset: 3px; }
 
     /* Header & Nav */
@@ -124,128 +131,112 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(250, 246, 239, 0.94);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--jb-border);
     }
     .nav-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 74px;
+      min-height: 76px;
       gap: 20px;
+      padding: 8px 0;
     }
-    .brand {
+    .brand-link {
       display: inline-flex;
       align-items: center;
-      gap: 12px;
       text-decoration: none;
     }
-    .brand-mark {
-      width: 42px;
-      height: 42px;
-      flex-shrink: 0;
-    }
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-    }
-    .brand-name {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 1.45rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1;
-    }
-    .brand-sub {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--crust);
-      font-weight: 700;
-      margin-top: 3px;
+    .brand-logo {
+      height: 36px;
+      width: auto;
+      display: block;
     }
     nav ul {
       display: flex;
       list-style: none;
-      gap: 28px;
+      gap: 26px;
       align-items: center;
     }
     nav a {
       text-decoration: none;
       font-weight: 500;
       font-size: 0.95rem;
-      color: var(--ink-muted);
+      color: var(--jb-muted);
       transition: color 0.2s ease;
     }
-    nav a:hover, nav a:focus-visible { color: var(--crust); }
+    nav a:hover, nav a:focus-visible { color: var(--jb-purple-dark); }
     .nav-cta {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: var(--crust);
-      color: var(--white) !important;
+      background: var(--jb-purple);
+      color: var(--jb-white);
       padding: 10px 18px;
       border-radius: 999px;
       font-weight: 600;
       font-size: 0.9rem;
       text-decoration: none;
+      white-space: nowrap;
       transition: background 0.2s ease, transform 0.15s ease;
     }
-    .nav-cta:hover { background: var(--crust-dark); transform: translateY(-1px); }
+    .nav-cta:hover { background: var(--jb-purple-dark); transform: translateY(-1px); }
 
     /* Hero */
     .hero {
-      padding: 64px 0 72px;
-      background: radial-gradient(circle at 85% 20%, rgba(214, 140, 50, 0.14), transparent 52%),
-                  linear-gradient(180deg, var(--flour) 0%, #F5EDE0 100%);
-      border-bottom: 1px solid var(--border);
+      padding: 58px 0 68px;
+      background: radial-gradient(circle at 88% 18%, rgba(182, 226, 165, 0.28), transparent 46%),
+                  radial-gradient(circle at 12% 84%, rgba(138, 94, 169, 0.10), transparent 50%),
+                  linear-gradient(180deg, var(--jb-white) 0%, var(--jb-purple-soft) 100%);
+      border-bottom: 1px solid var(--jb-border);
     }
     .hero-grid {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
-      gap: 48px;
+      gap: 44px;
       align-items: center;
     }
     .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: var(--sage-soft);
-      color: var(--sage);
+      background: var(--jb-green-soft);
+      color: var(--jb-green-text);
+      border: 1px solid rgba(43, 91, 30, 0.16);
       padding: 6px 14px;
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 700;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
       margin-bottom: 18px;
     }
     .hero h1 {
-      font-size: clamp(2.4rem, 4.4vw, 3.6rem);
+      font-size: clamp(2.35rem, 4.5vw, 3.55rem);
       font-weight: 700;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.02em;
       margin-bottom: 18px;
     }
-    .hero h1 span { color: var(--crust); font-style: italic; }
+    .hero h1 span { color: var(--jb-purple); }
     .hero-lead {
-      font-size: 1.12rem;
-      color: var(--ink-muted);
+      font-size: 1.1rem;
+      color: var(--jb-muted);
       max-width: 560px;
       margin-bottom: 28px;
     }
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 32px;
+      gap: 12px;
+      margin-bottom: 30px;
     }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 14px 24px;
+      padding: 13px 22px;
       border-radius: 999px;
       font-weight: 600;
       font-size: 0.96rem;
@@ -255,130 +246,235 @@
       border: 1.5px solid transparent;
     }
     .btn-primary {
-      background: var(--crust);
-      color: var(--white);
+      background: var(--jb-purple);
+      color: var(--jb-white);
     }
-    .btn-primary:hover { background: var(--crust-dark); transform: translateY(-1px); }
+    .btn-primary:hover { background: var(--jb-purple-dark); transform: translateY(-1px); }
+    .btn-green {
+      background: var(--jb-green);
+      color: var(--jb-ink);
+    }
+    .btn-green:hover { background: #A3D98E; transform: translateY(-1px); }
     .btn-secondary {
-      background: var(--white);
-      color: var(--ink);
-      border-color: var(--border);
+      background: var(--jb-white);
+      color: var(--jb-ink);
+      border-color: var(--jb-border);
     }
-    .btn-secondary:hover { border-color: var(--crust); color: var(--crust); }
+    .btn-secondary:hover { border-color: var(--jb-purple); color: var(--jb-purple-dark); }
     .hero-trust {
       display: flex;
       flex-wrap: wrap;
-      gap: 20px 28px;
+      gap: 18px 28px;
       padding-top: 22px;
-      border-top: 1px solid var(--border);
+      border-top: 1px solid var(--jb-border);
       font-size: 0.9rem;
-      color: var(--ink-muted);
+      color: var(--jb-muted);
     }
-    .trust-item strong { color: var(--ink); display: block; font-size: 1rem; }
+    .trust-item strong { color: var(--jb-ink); display: block; font-size: 1rem; }
 
-    /* Hero Editorial Illustration Card */
+    /* Hero Spotlight Card */
     .hero-card {
-      background: var(--white);
+      background: var(--jb-chalk);
+      color: var(--jb-white);
       border-radius: 22px;
       padding: 28px;
-      box-shadow: var(--shadow);
-      border: 1px solid var(--border);
-      position: relative;
+      box-shadow: var(--jb-shadow);
+      border: 2px solid rgba(255, 255, 255, 0.14);
     }
-    .hero-art {
-      background: linear-gradient(145deg, #F6ECDD 0%, #EAD9C0 100%);
-      border-radius: 14px;
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 290px;
-      margin-bottom: 20px;
-      position: relative;
-      overflow: hidden;
-    }
-    .hero-art-badge {
-      position: absolute;
-      top: 14px;
-      right: 14px;
-      background: var(--ink);
-      color: var(--flour);
-      font-size: 0.78rem;
+    .hero-card-badge {
+      display: inline-block;
+      background: var(--jb-green);
+      color: var(--jb-ink);
+      font-size: 0.76rem;
       font-weight: 700;
-      padding: 6px 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 5px 12px;
       border-radius: 999px;
-      letter-spacing: 0.04em;
+      margin-bottom: 14px;
     }
-    .hero-card-footer {
+    .hero-card h2 {
+      color: var(--jb-white);
+      font-size: 1.55rem;
+      margin-bottom: 10px;
+    }
+    .hero-card p {
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+    .hero-mini-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+    }
+    .hero-mini-list li {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
+      color: var(--jb-white);
     }
-    .hero-card-footer h2 { font-size: 1.2rem; margin-bottom: 4px; }
-    .hero-card-footer p { font-size: 0.88rem; color: var(--ink-muted); }
+    .dot-coral { width: 9px; height: 9px; border-radius: 50%; background: var(--jb-chalk-coral); flex-shrink: 0; }
+    .dot-lilac { width: 9px; height: 9px; border-radius: 50%; background: var(--jb-chalk-lilac); flex-shrink: 0; }
+    .dot-mint { width: 9px; height: 9px; border-radius: 50%; background: var(--jb-chalk-mint); flex-shrink: 0; }
 
     /* Section Shell */
-    section { padding: 76px 0; }
+    section { padding: 72px 0; }
     .section-head {
-      max-width: 680px;
-      margin-bottom: 40px;
+      max-width: 700px;
+      margin-bottom: 36px;
     }
     .section-kicker {
       font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 0.14em;
-      color: var(--crust);
+      color: var(--jb-purple-dark);
       font-weight: 700;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
     .section-head h2 {
       font-size: clamp(1.9rem, 3vw, 2.5rem);
       margin-bottom: 12px;
     }
-    .section-head p { color: var(--ink-muted); font-size: 1.02rem; }
+    .section-head p { color: var(--jb-muted); font-size: 1.02rem; }
+
+    /* Holiday Menu 2026 Chalkboard Section */
+    .holiday-section {
+      background: var(--jb-purple-soft);
+      border-bottom: 1px solid var(--jb-border);
+    }
+    .chalkboard {
+      background: radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.05), transparent 50%),
+                  linear-gradient(160deg, var(--jb-chalk) 0%, var(--jb-chalk-deep) 100%);
+      color: var(--jb-white);
+      border-radius: 22px;
+      padding: 40px 36px;
+      box-shadow: 0 18px 44px rgba(38, 30, 46, 0.18);
+      border: 8px solid #6E625F;
+    }
+    .chalk-header {
+      text-align: center;
+      margin-bottom: 30px;
+      padding-bottom: 20px;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.25);
+    }
+    .chalk-kicker {
+      display: inline-block;
+      color: var(--jb-chalk-mint);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .chalk-header h2 {
+      color: var(--jb-white);
+      font-size: clamp(2rem, 3.8vw, 2.8rem);
+      letter-spacing: 0.02em;
+    }
+    .chalk-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px 28px;
+      margin-bottom: 28px;
+    }
+    .chalk-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .chalk-item-name {
+      font-family: 'Fredoka', 'DM Sans', sans-serif;
+      font-size: 1.08rem;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .chalk-coral { color: var(--jb-chalk-coral); }
+    .chalk-mint { color: var(--jb-chalk-mint); }
+    .chalk-white { color: #F7F7F7; }
+    .chalk-lilac { color: var(--jb-chalk-lilac); }
+    .chalk-price {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.78);
+      background: rgba(255, 255, 255, 0.1);
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .chalk-note {
+      text-align: center;
+      color: var(--jb-chalk-mint);
+      font-weight: 600;
+      font-size: 1.02rem;
+      margin-bottom: 24px;
+    }
+    .chalk-cta-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(154, 197, 234, 0.35);
+      border-radius: 14px;
+      padding: 22px 24px;
+      text-align: center;
+    }
+    .chalk-cta-box p {
+      color: var(--jb-chalk-blue);
+      font-size: 1.04rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .chalk-cta-box .email-highlight {
+      color: var(--jb-white);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
 
     /* 3-Day Craft Timeline */
-    .craft-section { background: var(--white); border-bottom: 1px solid var(--border); }
+    .craft-section { background: var(--jb-white); border-bottom: 1px solid var(--jb-border); }
     .craft-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
+      gap: 22px;
     }
     .craft-card {
-      background: var(--flour);
-      border: 1px solid var(--border);
+      background: var(--jb-purple-soft);
+      border: 1px solid var(--jb-border);
       border-radius: var(--radius);
-      padding: 28px;
+      padding: 26px;
     }
     .craft-day {
       display: inline-block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.12em;
-      color: var(--crust);
-      background: var(--butter);
+      color: var(--jb-green-text);
+      background: var(--jb-green-soft);
       padding: 5px 11px;
       border-radius: 999px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
-    .craft-card h3 { font-size: 1.3rem; margin-bottom: 10px; }
-    .craft-card p { font-size: 0.95rem; color: var(--ink-muted); }
+    .craft-card h3 { font-size: 1.28rem; margin-bottom: 8px; }
+    .craft-card p { font-size: 0.95rem; color: var(--jb-muted); }
 
-    /* Menu Section */
+    /* Regular Bakehouse Menu */
+    .menu-section { background: var(--jb-purple-soft); border-bottom: 1px solid var(--jb-border); }
     .menu-tabs {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-bottom: 28px;
+      margin-bottom: 26px;
     }
     .tab-btn {
-      background: var(--white);
-      border: 1.5px solid var(--border);
-      color: var(--ink);
-      padding: 10px 18px;
+      background: var(--jb-white);
+      border: 1.5px solid var(--jb-border);
+      color: var(--jb-ink);
+      padding: 9px 18px;
       border-radius: 999px;
       font-family: inherit;
       font-size: 0.9rem;
@@ -386,20 +482,20 @@
       cursor: pointer;
       transition: all 0.2s ease;
     }
-    .tab-btn:hover { border-color: var(--crust); color: var(--crust); }
+    .tab-btn:hover { border-color: var(--jb-purple); color: var(--jb-purple-dark); }
     .tab-btn.active {
-      background: var(--ink);
-      border-color: var(--ink);
-      color: var(--flour);
+      background: var(--jb-purple);
+      border-color: var(--jb-purple);
+      color: var(--jb-white);
     }
     .menu-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 20px;
+      gap: 18px;
     }
     .menu-item {
-      background: var(--white);
-      border: 1px solid var(--border);
+      background: var(--jb-white);
+      border: 1px solid var(--jb-border);
       border-radius: var(--radius);
       padding: 22px;
       display: flex;
@@ -408,46 +504,48 @@
       gap: 12px;
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
-    .menu-item:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+    .menu-item:hover { transform: translateY(-2px); box-shadow: var(--jb-shadow); }
     .menu-item-top {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 12px;
+      gap: 10px;
     }
-    .menu-item h3 { font-size: 1.15rem; }
+    .menu-item h3 { font-size: 1.14rem; }
     .price-pill {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
-      color: var(--sage);
-      background: var(--sage-soft);
+      color: var(--jb-purple-dark);
+      background: var(--jb-purple-tint);
       padding: 4px 10px;
       border-radius: 999px;
       white-space: nowrap;
     }
-    .menu-item p { font-size: 0.92rem; color: var(--ink-muted); }
+    .menu-item p { font-size: 0.92rem; color: var(--jb-muted); }
     .menu-tag {
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--crust);
+      color: var(--jb-green-text);
     }
     .menu-note {
-      margin-top: 28px;
-      background: var(--butter);
-      border-left: 4px solid var(--crust);
+      margin-top: 26px;
+      background: var(--jb-white);
+      border-left: 4px solid var(--jb-purple);
       border-radius: var(--radius-sm);
       padding: 18px 22px;
       font-size: 0.94rem;
-      color: var(--ink);
+      color: var(--jb-ink);
+      border-top: 1px solid var(--jb-border);
+      border-right: 1px solid var(--jb-border);
+      border-bottom: 1px solid var(--jb-border);
     }
 
     /* Reviews Section */
     .reviews-section {
-      background: var(--white);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
+      background: var(--jb-white);
+      border-bottom: 1px solid var(--jb-border);
     }
     .reviews-grid {
       display: grid;
@@ -459,72 +557,73 @@
       flex-direction: column;
       justify-content: space-between;
       gap: 16px;
-      background: var(--flour);
-      border: 1px solid var(--border);
+      background: var(--jb-purple-soft);
+      border: 1px solid var(--jb-border);
       border-radius: var(--radius);
       padding: 24px;
       text-decoration: none;
       transition: border-color 0.2s ease, transform 0.15s ease, box-shadow 0.15s ease;
     }
     .review-card:hover {
-      border-color: var(--crust);
+      border-color: var(--jb-purple);
       transform: translateY(-2px);
-      box-shadow: var(--shadow);
+      box-shadow: var(--jb-shadow);
     }
     .stars {
-      color: var(--honey);
+      color: var(--jb-purple);
       font-size: 1.05rem;
       letter-spacing: 2px;
       margin-bottom: 10px;
     }
     .review-quote {
       font-size: 0.95rem;
-      color: var(--ink);
-      line-height: 1.65;
+      color: var(--jb-ink);
+      line-height: 1.62;
     }
     .review-meta {
       display: flex;
       justify-content: space-between;
       align-items: center;
       padding-top: 14px;
-      border-top: 1px solid var(--border);
+      border-top: 1px solid var(--jb-border);
       font-size: 0.84rem;
     }
-    .review-author { font-weight: 700; color: var(--ink); }
-    .review-source { color: var(--crust); font-weight: 600; }
+    .review-author { font-weight: 700; color: var(--jb-ink); }
+    .review-source { color: var(--jb-purple-dark); font-weight: 600; }
 
-    /* Visit & Hours Section */
+    /* Visit & Hours */
+    .visit-section { background: var(--jb-purple-soft); }
     .visit-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 28px;
+      gap: 26px;
     }
     .visit-card {
-      background: var(--white);
-      border: 1px solid var(--border);
+      background: var(--jb-white);
+      border: 1px solid var(--jb-border);
       border-radius: var(--radius);
-      padding: 32px;
+      padding: 30px;
     }
-    .visit-card h3 { font-size: 1.45rem; margin-bottom: 18px; }
-    .hours-list { list-style: none; margin-bottom: 22px; }
+    .visit-card h3 { font-size: 1.42rem; margin-bottom: 18px; }
+    .hours-list { list-style: none; margin-bottom: 18px; }
     .hours-list li {
       display: flex;
       justify-content: space-between;
       padding: 10px 0;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--jb-border);
       font-size: 0.96rem;
     }
     .hours-list li:last-child { border-bottom: none; }
-    .hours-closed { color: var(--ink-muted); }
-    .info-list { list-style: none; display: grid; gap: 12px; margin-bottom: 24px; }
-    .info-list li { font-size: 0.96rem; color: var(--ink-muted); }
-    .info-list strong { color: var(--ink); }
+    .hours-closed { color: var(--jb-muted); }
+    .info-list { list-style: none; display: grid; gap: 12px; margin-bottom: 22px; }
+    .info-list li { font-size: 0.96rem; color: var(--jb-muted); }
+    .info-list strong { color: var(--jb-ink); }
 
     /* Footer */
     footer {
-      background: var(--ink);
-      color: rgba(250, 246, 239, 0.82);
-      padding: 44px 0;
+      background: var(--jb-ink);
+      color: rgba(255, 255, 255, 0.85);
+      padding: 40px 0;
       font-size: 0.9rem;
     }
     .footer-inner {
@@ -535,29 +634,33 @@
       gap: 16px;
     }
     .footer-brand {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 1.3rem;
-      color: var(--flour);
+      font-family: 'Fredoka', 'DM Sans', sans-serif;
+      font-size: 1.4rem;
+      color: var(--jb-white);
       font-weight: 700;
     }
+    .footer-brand span { color: var(--jb-green); }
     .footer-links {
       display: flex;
       flex-wrap: wrap;
       gap: 20px;
     }
     .footer-links a {
-      color: var(--flour);
+      color: var(--jb-white);
       text-decoration: none;
     }
-    .footer-links a:hover { text-decoration: underline; }
+    .footer-links a:hover { color: var(--jb-green); text-decoration: underline; }
 
     @media (max-width: 900px) {
-      .hero-grid, .craft-grid, .reviews-grid, .visit-grid {
+      .hero-grid, .craft-grid, .reviews-grid, .visit-grid, .chalk-grid {
         grid-template-columns: 1fr;
       }
       nav ul { display: none; }
-      .hero { padding: 44px 0 56px; }
-      section { padding: 56px 0; }
+      .brand-logo { height: 30px; }
+      .nav-cta { font-size: 0.82rem; padding: 8px 14px; }
+      .hero { padding: 40px 0 52px; }
+      section { padding: 52px 0; }
+      .chalkboard { padding: 28px 20px; border-width: 6px; }
     }
   </style>
 </head>
@@ -571,28 +674,19 @@
 
   <header>
     <div class="container nav-bar">
-      <a href="#top" class="brand" aria-label="Jimmybread home">
-        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jimmybread scored sourdough boule emblem">
-          <circle cx="32" cy="32" r="30" fill="#9B4D24" />
-          <ellipse cx="32" cy="35" rx="19" ry="13" fill="#FAF6EF" />
-          <path d="M21 31C26 27 33 27 38 30" stroke="#9B4D24" stroke-width="2.6" stroke-linecap="round" />
-          <path d="M26 37C31 33 38 33 43 36" stroke="#9B4D24" stroke-width="2.6" stroke-linecap="round" />
-          <path d="M32 14V20M27 16L29.5 20.5M37 16L34.5 20.5" stroke="#F2E7D5" stroke-width="2" stroke-linecap="round" />
-        </svg>
-        <span class="brand-text">
-          <span class="brand-name">Jimmybread</span>
-          <span class="brand-sub">Algonquin Artisan Bakery</span>
-        </span>
+      <a href="#top" class="brand-link" aria-label="jimmybread home">
+        <img class="brand-logo" src="data:image/png;base64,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" alt="jimmybread logo in purple lowercase lettering with two bright green dots" />
       </a>
       <nav aria-label="Primary navigation">
         <ul>
+          <li><a href="#holiday-menu">Holiday Menu 2026</a></li>
           <li><a href="#craft">3-Day Craft</a></li>
           <li><a href="#menu">Daily Bake</a></li>
           <li><a href="#reviews">Reviews</a></li>
           <li><a href="#visit">Hours &amp; Visit</a></li>
         </ul>
       </nav>
-      <a href="tel:+12242418126" class="nav-cta">Call Ahead: (224) 241-8126</a>
+      <a href="mailto:jimmybreadorders@gmail.com?subject=Holiday%20Menu%202026%20Order%20Inquiry" class="nav-cta">Order Holiday Bakes</a>
     </div>
   </header>
 
@@ -601,12 +695,13 @@
       <div class="container hero-grid">
         <div>
           <span class="eyebrow">4.8 Stars &middot; 110 Google Reviews in Algonquin</span>
-          <h1>Slow-fermented <span>sourdough</span> &amp; warm morning pastries.</h1>
+          <h1>Small-batch <span>sourdough</span>, morning pastries &amp; 2026 holiday bakes.</h1>
           <p class="hero-lead">
-            Baked in small batches on Algonquin Road using a patient 3-day dough process. Stop in for crusty sourdough loaves, deep-dish cream cheese scones, cinnamon rolls, Kouign-amann, and a fresh cup of coffee.
+            Neighborhood artisan baking on Algonquin Road using a patient 3-day dough process. Stop in for crusty sourdough loaves, deep-dish cream cheese scones, cinnamon rolls, Kouign-amann, and fresh coffee—or email your 2026 holiday pre-order today.
           </p>
           <div class="hero-actions">
-            <a href="#menu" class="btn btn-primary">Explore the Daily Bake</a>
+            <a href="#holiday-menu" class="btn btn-primary">See Holiday Menu 2026</a>
+            <a href="#menu" class="btn btn-secondary">Browse Daily Bake</a>
             <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJzYaQWmMTD4gRVJvLLN_bpl4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Get Directions</a>
           </div>
           <div class="hero-trust">
@@ -616,7 +711,7 @@
             </div>
             <div class="trust-item">
               <strong>Cozy Coffee Seating</strong>
-              Tables, chairs &amp; lounge area
+              Tables, chairs &amp; free parking
             </div>
             <div class="trust-item">
               <strong>Half-Price Day-Old</strong>
@@ -625,36 +720,86 @@
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="Featured morning bake showcase">
-          <div class="hero-art">
-            <span class="hero-art-badge">Fresh Out at 7:00 AM</span>
-            <svg width="260" height="210" viewBox="0 0 260 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a freshly baked artisan sourdough boule, flaky croissant, and steaming coffee cup">
-              <ellipse cx="130" cy="176" rx="108" ry="16" fill="#D9C3A3" />
-              <!-- Sourdough Boule -->
-              <path d="M44 148C44 102 82 72 132 72C182 72 216 102 216 148C216 164 198 172 132 172C66 172 44 164 44 148Z" fill="#9B4D24" />
-              <path d="M58 144C58 108 90 84 132 84C174 84 202 108 202 144" fill="#B56233" />
-              <!-- Flour scoring ears -->
-              <path d="M88 106C106 94 128 96 144 108" stroke="#FAF6EF" stroke-width="5" stroke-linecap="round" />
-              <path d="M114 126C134 114 156 116 174 128" stroke="#FAF6EF" stroke-width="5" stroke-linecap="round" />
-              <path d="M74 128C88 120 100 122 110 130" stroke="#F2E7D5" stroke-width="3.5" stroke-linecap="round" />
-              <!-- Steam wisps -->
-              <path d="M104 54C100 42 110 34 106 22" stroke="#9B4D24" stroke-width="2.5" stroke-linecap="round" opacity="0.55" />
-              <path d="M132 50C128 38 138 30 134 18" stroke="#9B4D24" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
-              <path d="M160 54C156 42 166 34 162 22" stroke="#9B4D24" stroke-width="2.5" stroke-linecap="round" opacity="0.55" />
-              <!-- Herb sprig -->
-              <path d="M188 168C200 156 212 146 226 142" stroke="#4F6D5A" stroke-width="3" stroke-linecap="round" />
-              <ellipse cx="204" cy="150" rx="7" ry="3.5" transform="rotate(-35 204 150)" fill="#4F6D5A" />
-              <ellipse cx="216" cy="152" rx="7" ry="3.5" transform="rotate(20 216 152)" fill="#4F6D5A" />
-            </svg>
-          </div>
-          <div class="hero-card-footer">
-            <div>
-              <h2>Popular items sell out early</h2>
-              <p>Call ahead to check today's counter or hold a loaf before late morning.</p>
-            </div>
-            <a href="tel:+12242418126" class="btn btn-primary" style="padding: 10px 16px; font-size: 0.86rem;">Call Shop</a>
-          </div>
+        <aside class="hero-card" aria-label="2026 Holiday pre-order highlight">
+          <span class="hero-card-badge">Now Taking Pre-Orders</span>
+          <h2>Holiday Menu 2026 is open!</h2>
+          <p>Panettone, Chocolate Cinnamon Babka, Cranberry Walnut Sourdough, Candy Cane Pretzels, and more—fresh from our ovens in Algonquin.</p>
+          <ul class="hero-mini-list">
+            <li><span class="dot-coral" aria-hidden="true"></span>Traditional Panettone (Lg or Sm) &amp; Quiche (Lg ONLY)</li>
+            <li><span class="dot-lilac" aria-hidden="true"></span>Cranberry Walnut Sourdough &amp; Cinnamon Roll Rounds</li>
+            <li><span class="dot-mint" aria-hidden="true"></span>Focaccia sheets, Challah &amp; Candy Cane shaped Pretzels</li>
+          </ul>
+          <a href="mailto:jimmybreadorders@gmail.com?subject=Holiday%20Menu%202026%20Order" class="btn btn-green" style="width: 100%;">Email jimmybreadorders@gmail.com</a>
         </aside>
+      </div>
+    </section>
+
+    <section id="holiday-menu" class="holiday-section">
+      <div class="container">
+        <div class="chalkboard" aria-label="Jimmybread Holiday Menu 2026 chalkboard">
+          <div class="chalk-header">
+            <span class="chalk-kicker">Seasonal Bakehouse Pre-Order Board</span>
+            <h2>HOLIDAY MENU 2026</h2>
+          </div>
+
+          <div class="chalk-grid">
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-coral">Traditional Panettone (Lg or Sm)</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-mint">Challah</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-white">Chocolate Cinnamon Babka</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-lilac">Cranberry Walnut Sourdough</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-coral">Chocolate Sourdough</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-mint">Focaccia (Full or 1/2 sheet)</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-white">Dinner Rolls (dozen or 1/2 dozen)</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-lilac">Cinnamon Roll Rounds (6 total)</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-coral">Quiche: Ham and Swiss, Spinach and Feta (Lg ONLY)</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-mint">Candy Cane shaped Pretzels</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-white">Double Chocolate Peppermint Cookies</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+            <div class="chalk-item">
+              <span class="chalk-item-name chalk-lilac">Ginger Spice Oatmeal Cookies</span>
+              <span class="chalk-price">Contact for price</span>
+            </div>
+          </div>
+
+          <p class="chalk-note">* Any of our daily offerings can be ordered</p>
+
+          <div class="chalk-cta-box">
+            <p>Submit orders with name and phone # to <a class="email-highlight" href="mailto:jimmybreadorders@gmail.com?subject=Holiday%20Menu%202026%20Order">jimmybreadorders@gmail.com</a></p>
+            <a href="mailto:jimmybreadorders@gmail.com?subject=Holiday%20Menu%202026%20Order&body=Name%3A%0APhone%20%23%3A%0AItems%20%26%20Sizes%3A%0A" class="btn btn-green">Email Your Holiday Order</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -663,7 +808,7 @@
         <div class="section-head">
           <p class="section-kicker">How We Bake</p>
           <h2>Three days in the dough. Warm from the oven at 7:00 AM.</h2>
-          <p>Great bread cannot be rushed. Every sourdough loaf and laminated pastry at Jimmybread is made in small batches by hand so the crust crackles and the crumb stays light.</p>
+          <p>Great bread cannot be rushed. Every sourdough loaf and laminated pastry at jimmybread is crafted in small batches so the crust crackles and the crumb stays light.</p>
         </div>
         <div class="craft-grid">
           <article class="craft-card">
@@ -685,19 +830,20 @@
       </div>
     </section>
 
-    <section id="menu">
+    <section id="menu" class="menu-section">
       <div class="container">
         <div class="section-head">
-          <p class="section-kicker">The Bakehouse Counter</p>
+          <p class="section-kicker">The Daily Counter</p>
           <h2>Breads, pastries, and morning favorites</h2>
-          <p>Our counter rotates with fresh seasonal bakes throughout the week. Call <a href="tel:+12242418126" style="text-decoration: underline;">(224) 241-8126</a> to check today's trays or place an order ahead.</p>
+          <p>Our counter rotates with fresh bakes throughout the week. Call <a href="tel:+12242418126" style="text-decoration: underline;">(224) 241-8126</a> to check today's trays or place an order ahead.</p>
         </div>
 
         <div class="menu-tabs" role="tablist" aria-label="Menu categories">
-          <button class="tab-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All Favorites</button>
+          <button class="tab-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All Daily Items</button>
           <button class="tab-btn" type="button" data-filter="breads" role="tab" aria-selected="false">Artisan Breads</button>
           <button class="tab-btn" type="button" data-filter="pastries" role="tab" aria-selected="false">Morning Pastries</button>
           <button class="tab-btn" type="button" data-filter="scones-savory" role="tab" aria-selected="false">Scones, Cookies &amp; Savory</button>
+          <button class="tab-btn" type="button" data-filter="holiday" role="tab" aria-selected="false">Holiday 2026 Highlights</button>
         </div>
 
         <div class="menu-grid" id="menuGrid">
@@ -705,7 +851,7 @@
             <div>
               <div class="menu-item-top">
                 <h3>Country Sourdough Loaf</h3>
-                <span class="price-pill">Counter Price: TBD</span>
+                <span class="price-pill">TBD</span>
               </div>
               <p>Our signature 3-day fermented loaf with a deeply caramelized crust and light, airy interior.</p>
             </div>
@@ -716,7 +862,7 @@
             <div>
               <div class="menu-item-top">
                 <h3>Multigrain Sourdough</h3>
-                <span class="price-pill">Counter Price: TBD</span>
+                <span class="price-pill">TBD</span>
               </div>
               <p>Hearty, nutty grain blend folded into our slow-fermented sourdough base for daily toast and sandwiches.</p>
             </div>
@@ -727,7 +873,7 @@
             <div>
               <div class="menu-item-top">
                 <h3>Focaccia &amp; Cheese Bread</h3>
-                <span class="price-pill">Counter Price: TBD</span>
+                <span class="price-pill">TBD</span>
               </div>
               <p>Olive-oil dimpled focaccia and savory cheese bread baked golden—ideal alongside soup or dinner.</p>
             </div>
@@ -738,7 +884,7 @@
             <div>
               <div class="menu-item-top">
                 <h3>Baguettes, Chocolate Loaf &amp; Pretzels</h3>
-                <span class="price-pill">Counter Price: TBD</span>
+                <span class="price-pill">TBD</span>
               </div>
               <p>Crisp French baguettes, rich chocolate loaves, classic white bread, and kid-favorite soft pretzels.</p>
             </div>
@@ -749,7 +895,7 @@
             <div>
               <div class="menu-item-top">
                 <h3>Signature Cinnamon Roll</h3>
-                <span class="price-pill">Counter Price: TBD</span>
+                <span class="price-pill">TBD</span>
               </div>
               <p>Our most-talked-about morning treat—soft, generous swirls of cinnamon sugar finished with rich glaze.</p>
             </div>
@@ -760,9 +906,9 @@
             <div>
               <div class="menu-item-top">
                 <h3>Kouign-Amann</h3>
-                <span class="price-pill">Counter Price: TBD</span>
+                <span class="price-pill">TBD</span>
               </div>
-              <p>Breton-style laminated pastry with shattering caramelized sugar edges and tender butter layers inside.</p>
+              <p>Breton-style laminated pastry with caramelized sugar edges and tender butter layers inside.</p>
             </div>
             <span class="menu-tag">French Pastry</span>
           </article>
@@ -771,7 +917,7 @@
             <div>
               <div class="menu-item-top">
                 <h3>Croissants &amp; Lemon Blueberry Danish</h3>
-                <span class="price-pill">Counter Price: TBD</span>
+                <span class="price-pill">TBD</span>
               </div>
               <p>Flaky chocolate, almond, and ham &amp; cheese croissants plus bright lemon blueberry danishes and pecan sticky buns.</p>
             </div>
@@ -782,9 +928,9 @@
             <div>
               <div class="menu-item-top">
                 <h3>Deep-Dish Cream Cheese Scones</h3>
-                <span class="price-pill">Counter Price: TBD</span>
+                <span class="price-pill">TBD</span>
               </div>
-              <p>Thick, tender scones made with cream cheese—including our famous Cinnamon Chip scone.</p>
+              <p>Thick, tender scones made with cream cheese—including our popular Cinnamon Chip scone.</p>
             </div>
             <span class="menu-tag">House Specialty</span>
           </article>
@@ -793,7 +939,7 @@
             <div>
               <div class="menu-item-top">
                 <h3>Ham &amp; Cheese Quiche &amp; Breakfast Sammies</h3>
-                <span class="price-pill">Counter Price: TBD</span>
+                <span class="price-pill">TBD</span>
               </div>
               <p>Warm savory bakes and breakfast sandwiches built on fresh house-baked bread—paired with hot coffee.</p>
             </div>
@@ -804,16 +950,38 @@
             <div>
               <div class="menu-item-top">
                 <h3>Cookies, Muffins &amp; Pumpkin Bars</h3>
-                <span class="price-pill">Counter Price: TBD</span>
+                <span class="price-pill">TBD</span>
               </div>
               <p>Oatmeal raisin, chocolate chip, and peanut butter cookies alongside blueberry muffins and seasonal bars.</p>
             </div>
             <span class="menu-tag">Sweet Counter</span>
           </article>
+
+          <article class="menu-item" data-category="holiday">
+            <div>
+              <div class="menu-item-top">
+                <h3>Traditional Panettone &amp; Babka</h3>
+                <span class="price-pill">Contact for price</span>
+              </div>
+              <p>Traditional Panettone (Lg or Sm), Challah, and Chocolate Cinnamon Babka available for Holiday 2026 pre-order.</p>
+            </div>
+            <span class="menu-tag">Holiday 2026</span>
+          </article>
+
+          <article class="menu-item" data-category="holiday">
+            <div>
+              <div class="menu-item-top">
+                <h3>Holiday Sourdough, Rolls &amp; Cookies</h3>
+                <span class="price-pill">Contact for price</span>
+              </div>
+              <p>Cranberry Walnut Sourdough, Chocolate Sourdough, Cinnamon Roll Rounds (6 total), Double Chocolate Peppermint &amp; Ginger Spice Oatmeal Cookies.</p>
+            </div>
+            <span class="menu-tag">Holiday 2026</span>
+          </article>
         </div>
 
         <div class="menu-note">
-          <strong>Good to know:</strong> Exact daily counter prices are confirmed in-shop (items marked <em>TBD</em> above are ready to be filled with Jimmy's current counter pricing). Looking for a deal? <strong>Day-old baked goods are 50% off</strong> whenever available.
+          <strong>Pricing note:</strong> Counter prices are confirmed in-shop (items marked <em>TBD</em> or <em>Contact for price</em> are ready for Jimmy's current pricing). Looking for a deal? <strong>Day-old baked goods are 50% off</strong> whenever available.
         </div>
       </div>
     </section>
@@ -862,7 +1030,7 @@
       </div>
     </section>
 
-    <section id="visit">
+    <section id="visit" class="visit-section">
       <div class="container">
         <div class="section-head">
           <p class="section-kicker">Plan Your Visit</p>
@@ -878,14 +1046,15 @@
               <li><span>Saturday</span><strong>7:00 AM – 2:00 PM</strong></li>
               <li class="hours-closed"><span>Sunday – Tuesday</span><span>Closed (Dough Prep &amp; Rest)</span></li>
             </ul>
-            <p style="font-size: 0.9rem; color: var(--ink-muted);">Arrive early on Saturdays—popular breads and pastries frequently sell out by late morning.</p>
+            <p style="font-size: 0.9rem; color: var(--jb-muted);">Arrive early on Saturdays—popular breads and pastries frequently sell out by late morning.</p>
           </div>
 
           <div class="visit-card">
-            <h3>Location &amp; Details</h3>
+            <h3>Location &amp; Ordering</h3>
             <ul class="info-list">
               <li><strong>Address:</strong> 3907 Algonquin Rd, Algonquin, IL 60156</li>
               <li><strong>Phone:</strong> <a href="tel:+12242418126" style="text-decoration: underline;">(224) 241-8126</a></li>
+              <li><strong>Holiday Orders:</strong> <a href="mailto:jimmybreadorders@gmail.com" style="text-decoration: underline;">jimmybreadorders@gmail.com</a></li>
               <li><strong>Service:</strong> Cozy dine-in tables &amp; lounge area, takeout, coffee served</li>
               <li><strong>Access &amp; Parking:</strong> Free parking lot, wheelchair-accessible entrance &amp; lot</li>
               <li><strong>Payments:</strong> Credit and debit cards accepted</li>
@@ -903,12 +1072,12 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <div class="footer-brand">Jimmybread</div>
-        <p>3907 Algonquin Rd, Algonquin, IL 60156 &middot; (224) 241-8126</p>
+        <div class="footer-brand"><span>j</span><span>i</span>mmybread</div>
+        <p>3907 Algonquin Rd, Algonquin, IL 60156 &middot; (224) 241-8126 &middot; jimmybreadorders@gmail.com</p>
         <p style="font-size:0.85rem;opacity:0.85;">Concept sample, not a client site. Preview prepared by Thomas Govens.</p>
       </div>
       <div class="footer-links">
-        <a href="#craft">3-Day Craft</a>
+        <a href="#holiday-menu">Holiday Menu 2026</a>
         <a href="#menu">Daily Bake</a>
         <a href="#reviews">Reviews</a>
         <a href="https://www.facebook.com/jimmybreadalgonquin/" target="_blank" rel="noopener noreferrer">Facebook</a>
