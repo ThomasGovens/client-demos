@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allen's Corner Diner | Classic Country Breakfast &amp; Lunch in Hampshire, IL Since 1921</title>
+  <meta name="description" content="Visit Allen's Corner Diner at 44W483 US-20 in Hampshire, IL. Family-owned country breakfast and lunch diner serving homemade meals since 1921. Open daily 6:00 AM to 2:00 PM. Cash only with on-site ATM." />
+  <meta name="robots" content="index, follow" />
+  <!-- Canonical URL placeholder: update to final production domain upon deployment -->
+  <link rel="canonical" href="https://thomasgovens.github.io/client-demos/allens-corner/" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:site_name" content="Allen's Corner Diner" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Allen's Corner Diner — Serving Hampshire, IL Since 1921" />
+  <meta property="og:description" content="Classic 100+ year old family-owned country breakfast and lunch diner on US-20 in Hampshire, Illinois. Rated 4.8/5 across 775 Google reviews. Open daily 6:00 AM–2:00 PM. Cash only (ATM on site)." />
+  <meta property="og:url" content="https://thomasgovens.github.io/client-demos/allens-corner/" />
+  <meta property="og:image" content="https://imagescdn.homes.com/i2/aFxdp329klBpa7gBI6viQg-x6AYLt3gZBCDXjNBL_zs/117/hampshire-il-2.jpg?p=1" />
+  <meta property="og:image:alt" content="Exterior of Allen's Corner Diner at 44W483 US-20 in Hampshire, Illinois with white clapboard siding, red shutters, circular roadside sign, and rooftop steel A tower" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Allen's Corner Diner — Hampshire, IL Since 1921" />
+  <meta name="twitter:description" content="Homemade breakfast and lunch on US-20 in Hampshire, IL. Open daily 6:00 AM–2:00 PM. Cash only (ATM on site). 4.8 stars across 775 Google reviews." />
+
+  <!-- Restaurant / LocalBusiness Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["Restaurant", "LocalBusiness"],
+    "name": "Allen's Corner Diner",
+    "description": "Family-owned classic country breakfast and lunch diner serving Hampshire, Illinois along US-20 since 1921. Homemade recipes, weekly fresh-baked pies, counter seating, and covered outdoor picnic tables.",
+    "foundingDate": "1921",
+    "url": "https://thomasgovens.github.io/client-demos/allens-corner/",
+    "image": "https://imagescdn.homes.com/i2/aFxdp329klBpa7gBI6viQg-x6AYLt3gZBCDXjNBL_zs/117/hampshire-il-2.jpg?p=1",
+    "telephone": "+1-847-683-4637",
+    "priceRange": "$",
+    "servesCuisine": ["American", "Diner", "Breakfast", "Country Lunch"],
+    "paymentAccepted": "Cash",
+    "currenciesAccepted": "USD",
+    "acceptsReservations": false,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "44W483 US-20",
+      "addressLocality": "Hampshire",
+      "addressRegion": "IL",
+      "postalCode": "60140",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "06:00",
+        "closes": "14:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "775",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "sameAs": [
+      "https://facebook.com/AllensCornerDiner",
+      "https://maps.google.com/maps?cid=5635027189287471519"
+    ]
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clapboard: '#FFFFFF',
+            porcelain: '#F4F7FA',
+            skyTint: '#E8EFF7',
+            shutter: '#C82333',
+            shutterDark: '#A51B28',
+            signBlue: '#1D4E89',
+            signBlueDark: '#153B68',
+            slateRoof: '#24303C',
+            slateMuted: '#475569'
+          },
+          fontFamily: {
+            display: ['Fraunces', 'Georgia', 'serif'],
+            signage: ['Barlow Condensed', 'sans-serif'],
+            body: ['Plus Jakarta Sans', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #24303C;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    .diner-tile-subtle {
+      background-color: #F4F7FA;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%231D4E89' stroke-opacity='0.08' stroke-width='1'%3E%3Cpath d='M24 4L44 24L24 44L4 24Z'/%3E%3Ccircle cx='24' cy='24' r='2.8' fill='%23C82333' fill-opacity='0.14' stroke='none'/%3E%3Cpath d='M0 0L8 8M48 0L40 8M0 48L8 40M48 48L40 40'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    .diner-tile-blue {
+      background-color: #1D4E89;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='0.18' stroke-width='1.2'%3E%3Cpath d='M28 4L52 28L28 52L4 28Z'/%3E%3Cpath d='M28 15L41 28L28 41L15 28Z' stroke='%23C82333' stroke-opacity='0.55'/%3E%3Ccircle cx='28' cy='28' r='3.2' fill='%23FFFFFF' fill-opacity='0.45' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    .double-rule {
+      border-top: 2.5px solid #C82333;
+      border-bottom: 1.5px solid #1D4E89;
+      height: 6px;
+    }
+    .menu-leader {
+      flex: 1;
+      border-bottom: 1.5px dotted rgba(36, 48, 60, 0.25);
+      margin: 0 0.65rem 0.32rem;
+    }
+    .toast-enter {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .toast-exit {
+      transform: translateY(1rem);
+      opacity: 0;
+      pointer-events: none;
+    }
+  </style>
+<meta name="robots" content="noindex, nofollow"></head>
+<body class="antialiased selection:bg-shutter selection:text-white overflow-x-hidden">
+
+  <!-- Subtle Sample Preview Bar (Dismissible) -->
+  <div id="agency-banner" class="bg-signBlueDark text-white border-b border-white/15">
+    <div class="max-w-6xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-shutter ring-2 ring-white/50"></span>
+        <span class="font-medium text-white/90">
+          Sample Website Preview for <strong class="text-white">Allen's Corner Diner</strong>
+          <span class="hidden sm:inline text-white/70"> &middot; Crafted by Agora Grove / F.L.U.F.F.</span>
+        </span>
+      </div>
+      <button id="dismiss-banner-btn" type="button" class="text-white/75 hover:text-white text-xs px-2 py-0.5 rounded border border-white/25 hover:border-white/50 transition" aria-label="Dismiss preview banner">
+        Hide
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b-2 border-signBlue/15 shadow-xs">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+      <!-- Brand Lockup -->
+      <a href="#top" class="flex items-center gap-2.5 group shrink-0">
+        <svg class="w-9 h-9 shrink-0" viewBox="0 0 64 64" fill="none" role="img" aria-label="Allen's Corner Diner circular red, white, and blue rooftop A-frame emblem">
+          <circle cx="32" cy="32" r="30" fill="#C82333" stroke="#1D4E89" stroke-width="3"/>
+          <circle cx="32" cy="32" r="24" fill="#FFFFFF"/>
+          <rect x="9" y="25" width="46" height="14" rx="7" fill="#1D4E89"/>
+          <path d="M32 13L42 46M32 13L22 46M24 36H40M26 26H38" stroke="#C82333" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="32" cy="13" r="2.4" fill="#1D4E89"/>
+        </svg>
+        <div class="leading-none">
+          <span class="block font-display font-bold text-lg sm:text-xl text-slateRoof tracking-tight group-hover:text-signBlue transition">
+            Allen's Corner Diner
+          </span>
+          <span class="block font-signage uppercase tracking-[0.18em] text-[11px] font-bold text-shutter">
+            Hampshire, IL &middot; Est. 1921
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slateMuted" aria-label="Primary navigation">
+        <a href="#story" class="hover:text-signBlue transition">Our Story</a>
+        <a href="#menu" class="hover:text-signBlue transition">Menu</a>
+        <a href="#reviews" class="hover:text-signBlue transition">Reviews</a>
+        <a href="#visit" class="hover:text-signBlue transition">Hours &amp; Directions</a>
+      </nav>
+
+      <!-- Desktop CTA + Mobile Toggle -->
+      <div class="flex items-center gap-2">
+        <a href="tel:+18476834637" class="hidden sm:inline-flex items-center gap-1.5 bg-shutter hover:bg-shutterDark text-white font-signage uppercase tracking-wider text-sm font-bold px-4 py-2 rounded-lg shadow-sm transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          (847) 683-4637
+        </a>
+        <button id="mobile-menu-btn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-signBlue/20 text-slateRoof hover:bg-porcelain transition" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <svg id="menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6l-12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-nav" class="hidden md:hidden bg-porcelain border-t border-signBlue/15 px-4 py-4 space-y-2">
+      <a href="#story" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-slateRoof hover:bg-white">Our Story</a>
+      <a href="#menu" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-slateRoof hover:bg-white">Menu &amp; Prices</a>
+      <a href="#reviews" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-slateRoof hover:bg-white">Real Reviews (4.8/5)</a>
+      <a href="#visit" class="mobile-nav-link block py-2 px-3 rounded-lg font-semibold text-slateRoof hover:bg-white">Hours &amp; Directions</a>
+      <div class="pt-2 border-t border-signBlue/15 flex gap-2">
+        <a href="tel:+18476834637" class="flex-1 text-center bg-shutter text-white font-signage uppercase tracking-wider font-bold py-2.5 rounded-lg">Call Diner</a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=44W483+US-20,+Hampshire,+IL+60140" target="_blank" rel="noopener noreferrer" class="flex-1 text-center bg-signBlue text-white font-signage uppercase tracking-wider font-bold py-2.5 rounded-lg">Directions</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="diner-tile-subtle border-b-2 border-signBlue/15" aria-labelledby="hero-heading">
+      <div class="max-w-6xl mx-auto px-4 py-10 sm:py-16 lg:py-20 grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-6 space-y-6">
+          <!-- Status & Heritage Pill Row -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="inline-flex items-center gap-1.5 bg-signBlue text-white font-signage uppercase tracking-widest text-xs font-bold px-3.5 py-1 rounded-full">
+              Est. 1921 &middot; 105 Years on US-20
+            </span>
+            <span id="live-status-pill" class="inline-flex items-center gap-1.5 bg-white border border-signBlue/20 text-slateRoof font-signage uppercase tracking-wider text-xs font-bold px-3.5 py-1 rounded-full shadow-xs">
+              <span id="live-status-dot" class="w-2 h-2 rounded-full bg-signBlue"></span>
+              <span id="live-status-text">Open Daily 6:00 AM – 2:00 PM</span>
+            </span>
+          </div>
+
+          <h1 id="hero-heading" class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.06] text-slateRoof tracking-tight">
+            Hampshire's Corner Diner, <span class="text-shutter italic">Homemade</span> Since 1921.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slateMuted leading-relaxed max-w-xl">
+            Pull up a swivel stool along Route 20 for hot coffee in a real diner mug, scratch-made breakfasts, weekly fresh-baked pies, and lunch specials cooked like family.
+          </p>
+
+          <!-- Upfront Cash-Only + Key Info Strip -->
+          <div class="bg-white border-l-4 border-shutter border-y border-r border-signBlue/15 rounded-r-xl p-4 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+              <span class="font-signage uppercase tracking-wider text-sm font-extrabold text-shutter flex items-center gap-1.5">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="6" width="20" height="12" rx="2"/>
+                  <circle cx="12" cy="12" r="2.5"/>
+                  <path d="M6 12h.01M18 12h.01"/>
+                </svg>
+                Cash Only &middot; On-Site ATM Available
+              </span>
+              <span class="text-xs font-semibold text-signBlue">Walk-Ins Only (No Reservations)</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slateMuted">
+              Open every day <strong class="text-slateRoof">6:00 AM – 2:00 PM</strong> &middot; 35 indoor seats + covered outdoor picnic tables in warmer months &middot; Free parking lot.
+            </p>
+          </div>
+
+          <!-- Primary Action Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#menu" class="inline-flex items-center justify-center gap-2 bg-shutter hover:bg-shutterDark text-white font-signage uppercase tracking-wider text-base font-bold px-6 py-3.5 rounded-xl shadow-md transition">
+              Explore the Menu
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=44W483+US-20,+Hampshire,+IL+60140" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-signBlue hover:bg-signBlueDark text-white font-signage uppercase tracking-wider text-base font-bold px-6 py-3.5 rounded-xl shadow-sm transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Get Directions
+            </a>
+            <a href="#reviews" class="inline-flex items-center gap-1.5 px-3 py-2 text-sm font-semibold text-slateRoof hover:text-signBlue transition">
+              <span class="text-shutter font-bold">4.8 &#9733;</span>
+              <span class="underline underline-offset-4">775 Google Reviews</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Real Exterior Photo Card -->
+        <div class="lg:col-span-6">
+          <div class="relative bg-white p-2.5 sm:p-3.5 rounded-2xl shadow-xl border border-signBlue/15">
+            <div class="relative overflow-hidden rounded-xl bg-porcelain aspect-[4/3]">
+              <img
+                id="hero-diner-photo"
+                referrerpolicy="no-referrer"
+                src="https://imagescdn.homes.com/i2/aFxdp329klBpa7gBI6viQg-x6AYLt3gZBCDXjNBL_zs/117/hampshire-il-2.jpg?p=1"
+                alt="Allen's Corner Diner exterior at 44W483 US-20 in Hampshire, Illinois featuring white clapboard siding, bright red window shutters, red-white-and-blue circular diner sign, covered patio, and iconic steel A tower on the roof"
+                class="w-full h-full object-cover"
+              />
+              <!-- Graceful fallback if external image blocked -->
+              <div id="hero-photo-fallback" class="hidden absolute inset-0 diner-tile-blue flex flex-col items-center justify-center p-6 text-center text-white">
+                <svg class="w-24 h-24 mb-3" viewBox="0 0 80 80" fill="none" role="img" aria-label="Allen's Corner Diner red, white, and blue circular sign emblem">
+                  <circle cx="40" cy="40" r="37" fill="#C82333" stroke="#FFFFFF" stroke-width="3"/>
+                  <circle cx="40" cy="40" r="28" fill="#FFFFFF"/>
+                  <path d="M40 16L54 58M40 16L26 58M29 45H51M33 32H47" stroke="#1D4E89" stroke-width="3.6" stroke-linecap="round"/>
+                  <circle cx="40" cy="16" r="3" fill="#C82333"/>
+                </svg>
+                <p class="font-display font-bold text-2xl">Allen's Corner Diner</p>
+                <p class="font-signage uppercase tracking-widest text-sm text-skyTint mt-1">44W483 US-20 &middot; Hampshire, IL</p>
+              </div>
+              <!-- Vintage Corner Stamp Overlay -->
+              <div class="absolute bottom-3 left-3 bg-slateRoof/90 backdrop-blur-sm text-white px-3.5 py-2 rounded-lg border border-white/25">
+                <p class="font-signage uppercase tracking-widest text-[11px] text-skyTint font-bold">US-20 Corner &middot; Hampshire, IL</p>
+                <p class="text-xs font-medium">44W483 US-20, Hampshire, IL 60140</p>
+              </div>
+            </div>
+            <!-- Quick Facts Footer Under Photo -->
+            <div class="grid grid-cols-3 divide-x divide-signBlue/15 pt-3 pb-1 text-center">
+              <div class="px-2">
+                <p class="font-display font-bold text-lg sm:text-xl text-shutter">1921</p>
+                <p class="font-signage uppercase tracking-wider text-[11px] font-semibold text-slateMuted">Year Founded</p>
+              </div>
+              <div class="px-2">
+                <p class="font-display font-bold text-lg sm:text-xl text-signBlue">4.8 / 5</p>
+                <p class="font-signage uppercase tracking-wider text-[11px] font-semibold text-slateMuted">775 Reviews</p>
+              </div>
+              <div class="px-2">
+                <p class="font-display font-bold text-lg sm:text-xl text-slateRoof">6am–2pm</p>
+                <p class="font-signage uppercase tracking-wider text-[11px] font-semibold text-slateMuted">Open 7 Days</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY / HERITAGE SECTION -->
+    <section id="story" class="py-16 sm:py-20 bg-white" aria-labelledby="story-heading">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 space-y-4">
+            <span class="font-signage uppercase tracking-[0.2em] text-sm font-bold text-shutter">Our Heritage</span>
+            <h2 id="story-heading" class="font-display font-bold text-3xl sm:text-4xl text-slateRoof leading-tight">
+              Over a Century of Home-Cooked Mornings in Hampshire
+            </h2>
+            <div class="double-rule w-28"></div>
+
+            <!-- Verbatim Quote from Owner Gina Edge -->
+            <blockquote class="mt-6 bg-porcelain border border-signBlue/15 rounded-2xl p-6 relative">
+              <svg class="w-8 h-8 text-signBlue/30 mb-2" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11 7.5V14H6.5C6.5 16.5 8 18 10.5 18.5V20.5C6.5 20 4 17 4 13V7.5H11ZM20 7.5V14H15.5C15.5 16.5 17 18 19.5 18.5V20.5C15.5 20 13 17 13 13V7.5H20Z"/>
+              </svg>
+              <p class="font-display italic text-lg text-slateRoof leading-relaxed">
+                "I'm not here to reinvent the wheel, but I am bringing in my own twist on the menu with family recipes and homemade cooking. If you are eating in this diner, you are eating what I'd serve at home."
+              </p>
+              <footer class="mt-4 flex items-center justify-between text-xs font-semibold text-slateMuted">
+                <span>— Gina Edge, Owner</span>
+                <a href="https://www.hampshirechamber.org/2023/03/15/allens-corner-diner/" target="_blank" rel="noopener noreferrer" class="text-signBlue hover:text-shutter hover:underline">
+                  Hampshire Chamber Feature
+                </a>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="lg:col-span-7 space-y-6">
+            <p class="text-base sm:text-lg text-slateMuted leading-relaxed">
+              What started in <strong class="text-slateRoof">1921</strong> when <strong class="text-slateRoof">Christine Allen</strong> opened a humble corner sandwich shop for over-the-road truckers along US-20 has grown into one of Kane County's most beloved country diners.
+            </p>
+            <p class="text-base text-slateMuted leading-relaxed">
+              In <strong class="text-slateRoof">2020</strong>, longtime customer and lifelong area resident <strong class="text-slateRoof">Gina Edge</strong> took the reins — encouraged by her mom, <strong class="text-slateRoof">Evelyn Ptak</strong> (who ran a restaurant at Hampshire's Skelly's truck stop in the 1990s and still helps behind the scenes). Alongside a friendly 12-person crew and Gina's own children — Jerome, Crystal, Richard, and Andrea — the diner keeps the classic counter spirit alive.
+            </p>
+
+            <!-- 3 Authentic Heritage Pillars -->
+            <div class="grid sm:grid-cols-3 gap-4 pt-2">
+              <article class="bg-porcelain rounded-xl p-5 border border-signBlue/15 shadow-xs">
+                <p class="font-signage uppercase tracking-wider text-xs font-bold text-shutter mb-1">Baked In-House</p>
+                <h3 class="font-display font-bold text-lg text-slateRoof mb-1.5">Weekly Scratch Sweets</h3>
+                <p class="text-sm text-slateMuted leading-relaxed">
+                  Gina bakes fresh pies, cupcakes, brownies, and muffins every week — "not going to buy something I can bake."
+                </p>
+              </article>
+              <article class="bg-porcelain rounded-xl p-5 border border-signBlue/15 shadow-xs">
+                <p class="font-signage uppercase tracking-wider text-xs font-bold text-signBlue mb-1">Daily Specials</p>
+                <h3 class="font-display font-bold text-lg text-slateRoof mb-1.5">Family-Recipe Plates</h3>
+                <p class="text-sm text-slateMuted leading-relaxed">
+                  Rotating homemade spaghetti, roast beef, pork, hearty stew, and chicken pot pies posted daily on Facebook.
+                </p>
+              </article>
+              <article class="bg-porcelain rounded-xl p-5 border border-signBlue/15 shadow-xs">
+                <p class="font-signage uppercase tracking-wider text-xs font-bold text-shutter mb-1">35 Seats + Patio</p>
+                <h3 class="font-display font-bold text-lg text-slateRoof mb-1.5">True Small-Town Counter</h3>
+                <p class="text-sm text-slateMuted leading-relaxed">
+                  Classic swivel stools, cozy tables inside, and covered outdoor picnic tables in warm weather with free parking.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="py-16 sm:py-20 bg-porcelain border-y-2 border-signBlue/15" aria-labelledby="menu-heading">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div>
+            <span class="font-signage uppercase tracking-[0.2em] text-sm font-bold text-shutter">Breakfast &amp; Lunch</span>
+            <h2 id="menu-heading" class="font-display font-bold text-3xl sm:text-4xl text-slateRoof mt-1">Diner Menu Preview</h2>
+            <p class="text-sm sm:text-base text-slateMuted mt-2 max-w-2xl">
+              Served daily from 6:00 AM to 2:00 PM. Prices below reflect publicly listed menu photos; daily homemade specials and current prices are confirmed in the diner.
+            </p>
+          </div>
+          <!-- Daily Specials Link -->
+          <a href="https://facebook.com/AllensCornerDiner" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 self-start md:self-auto bg-white hover:bg-skyTint border border-signBlue/20 text-signBlue font-signage uppercase tracking-wider text-sm font-bold px-4 py-2.5 rounded-xl shadow-xs transition">
+            Check Today's Specials on Facebook
+            <svg class="w-4 h-4 text-shutter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+
+        <!-- Menu Filter Bar -->
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-signBlue/15 shadow-sm mb-8 space-y-4">
+          <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
+            <div class="relative flex-1 max-w-md">
+              <label for="menu-search" class="sr-only">Search Allen's Corner Diner menu items</label>
+              <svg class="w-4 h-4 text-slateMuted/60 absolute left-3.5 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input
+                id="menu-search"
+                type="text"
+                placeholder="Search pancakes, Denver omelet, Reuben, coffee..."
+                class="w-full pl-10 pr-4 py-2.5 text-sm bg-porcelain border border-signBlue/20 rounded-xl focus:outline-none focus:ring-2 focus:ring-signBlue/40 focus:border-signBlue"
+              />
+            </div>
+            <div class="flex items-center justify-between sm:justify-end gap-3 text-xs font-semibold text-slateMuted">
+              <span id="menu-count-label">Showing all items</span>
+              <button id="menu-reset-btn" type="button" class="hidden text-shutter hover:underline font-bold">Reset</button>
+            </div>
+          </div>
+
+          <!-- Category Pills -->
+          <div id="menu-tabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Menu categories"></div>
+        </div>
+
+        <!-- Menu Grid Output -->
+        <div id="menu-grid" class="grid md:grid-cols-2 gap-6"></div>
+
+        <!-- Empty State -->
+        <div id="menu-empty" class="hidden text-center py-12 bg-white rounded-2xl border border-signBlue/15">
+          <p class="font-display font-bold text-xl text-slateRoof">No menu items match that search.</p>
+          <p class="text-sm text-slateMuted mt-1">Try searching for "omelet", "steak", "pancakes", or "melt".</p>
+          <button id="menu-empty-reset" type="button" class="mt-4 bg-shutter text-white font-signage uppercase tracking-wider text-sm font-bold px-5 py-2 rounded-lg">
+            Show Full Menu
+          </button>
+        </div>
+
+        <!-- Explicit Pricing & Cash Note -->
+        <p class="mt-6 text-xs text-slateMuted text-center">
+          Note: Items marked <strong class="text-slateRoof">TBD (Ask in Diner)</strong> are confirmed menu staples whose exact current price was not publicly listed online — ready to fill in directly from Gina's printed menu. Reminder: Allen's Corner Diner is <strong class="text-slateRoof">Cash Only</strong> (ATM on site).
+        </p>
+      </div>
+    </section>
+
+    <!-- REAL REVIEWS SECTION -->
+    <section id="reviews" class="py-16 sm:py-20 bg-white" aria-labelledby="reviews-heading">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="font-signage uppercase tracking-[0.2em] text-sm font-bold text-shutter">Word Around Hampshire</span>
+            <h2 id="reviews-heading" class="font-display font-bold text-3xl sm:text-4xl text-slateRoof mt-1">
+              4.8 Stars Across 775 Google Reviews
+            </h2>
+            <p class="text-sm sm:text-base text-slateMuted mt-2">
+              Real words from real diners — click any card to view reviews directly on Google Maps.
+            </p>
+          </div>
+          <a href="https://maps.google.com/maps?cid=5635027189287471519" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 self-start md:self-auto bg-signBlue hover:bg-signBlueDark text-white font-signage uppercase tracking-wider text-sm font-bold px-5 py-3 rounded-xl transition">
+            Read All 775 Reviews on Google
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+
+        <div id="reviews-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- LOCATION, HOURS & DIRECTIONS SECTION -->
+    <section id="visit" class="py-16 sm:py-20 bg-signBlue text-white" aria-labelledby="visit-heading">
+      <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-6 flex flex-col justify-between space-y-6">
+          <div>
+            <span class="font-signage uppercase tracking-[0.2em] text-sm font-bold text-skyTint">Plan Your Stop</span>
+            <h2 id="visit-heading" class="font-display font-bold text-3xl sm:text-4xl text-white mt-1">
+              Find Us on US-20 in Hampshire
+            </h2>
+            <p class="text-white/85 mt-3 leading-relaxed">
+              Easy to spot by the white clapboard siding, bright red shutters, circular red-white-and-blue sign, and tall steel "A" frame right at the corner on Route 20. Free parking lot out front and wheelchair-accessible entrance.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex items-start gap-3.5 bg-white/10 border border-white/15 rounded-xl p-4">
+              <svg class="w-5 h-5 text-skyTint shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <p class="font-signage uppercase tracking-wider text-xs font-bold text-skyTint">Address</p>
+                <p class="font-semibold text-white">44W483 US-20, Hampshire, IL 60140</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5 bg-white/10 border border-white/15 rounded-xl p-4">
+              <svg class="w-5 h-5 text-skyTint shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <p class="font-signage uppercase tracking-wider text-xs font-bold text-skyTint">Hours</p>
+                <p class="font-semibold text-white">Open Daily: Monday – Sunday, 6:00 AM – 2:00 PM</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5 bg-white/10 border border-white/15 rounded-xl p-4">
+              <svg class="w-5 h-5 text-skyTint shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <p class="font-signage uppercase tracking-wider text-xs font-bold text-skyTint">Phone &amp; Social</p>
+                <p class="font-semibold text-white">
+                  <a href="tel:+18476834637" class="hover:text-skyTint underline underline-offset-4">(847) 683-4637</a>
+                  <span class="text-white/40 mx-2">&middot;</span>
+                  <a href="https://facebook.com/AllensCornerDiner" target="_blank" rel="noopener noreferrer" class="hover:text-skyTint underline underline-offset-4">@AllensCornerDiner</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=44W483+US-20,+Hampshire,+IL+60140" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-shutter hover:bg-shutterDark text-white font-signage uppercase tracking-wider text-base font-bold px-6 py-3.5 rounded-xl shadow-md transition">
+              Open in Google Maps
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <button id="copy-address-btn" type="button" class="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 text-white font-signage uppercase tracking-wider text-base font-bold px-5 py-3.5 rounded-xl transition">
+              Copy Address
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Good-To-Know Card -->
+        <div class="lg:col-span-6 bg-white text-slateRoof rounded-2xl p-6 sm:p-8 flex flex-col justify-between border-t-8 border-shutter shadow-xl">
+          <div>
+            <div class="flex items-center justify-between gap-2 pb-4 border-b border-signBlue/15">
+              <span class="font-signage uppercase tracking-widest text-sm font-extrabold text-shutter">First-Timer Cheat Sheet</span>
+              <span class="font-signage uppercase tracking-wider text-xs font-bold bg-skyTint px-2.5 py-1 rounded text-signBlue">Hampshire, IL</span>
+            </div>
+
+            <ul class="mt-5 space-y-4 text-sm sm:text-base">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-shutter text-white font-signage font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                <div>
+                  <strong class="text-slateRoof">Bring Cash (or use the on-site ATM):</strong>
+                  <span class="text-slateMuted"> Allen's Corner is proudly cash-only, keeping prices honest and checkout quick.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-signBlue text-white font-signage font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                <div>
+                  <strong class="text-slateRoof">Walk-In Seating Only:</strong>
+                  <span class="text-slateMuted"> No reservations needed — grab a counter stool, a booth inside (35 seats), or a covered outdoor picnic table in warm weather.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-shutter text-white font-signage font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+                <div>
+                  <strong class="text-slateRoof">Check the Whiteboard &amp; Bakery Case:</strong>
+                  <span class="text-slateMuted"> Homemade pies, muffins, and hot lunch specials rotate weekly — ask your server what just came out of the oven.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-signBlue text-white font-signage font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
+                <div>
+                  <strong class="text-slateRoof">Easy Access &amp; Free Parking:</strong>
+                  <span class="text-slateMuted"> Free lot right outside on US-20 with wheelchair-accessible parking and entrance.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-signBlue/15 flex items-center justify-between text-xs text-slateMuted">
+            <span>Google Maps Listing</span>
+            <a href="https://maps.google.com/maps?cid=5635027189287471519" target="_blank" rel="noopener noreferrer" class="font-bold text-signBlue hover:text-shutter hover:underline">
+              View Pin &amp; Photos &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slateRoof text-white/80 border-t border-white/10 py-10">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="text-center sm:text-left">
+        <p class="font-display font-bold text-white text-base">Allen's Corner Diner</p>
+        <p class="mt-0.5">44W483 US-20, Hampshire, IL 60140 &middot; (847) 683-4637 &middot; Open Daily 6:00 AM – 2:00 PM</p>
+      </div>
+      <div class="text-center sm:text-right">
+        <p class="text-white/65">Sample website preview prepared by</p>
+        <p class="font-signage uppercase tracking-wider font-bold text-skyTint">Agora Grove / F.L.U.F.F. &middot; Pingree Grove, IL</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- In-Page Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="toast-exit fixed bottom-5 right-5 z-50 bg-slateRoof text-white border border-skyTint/40 px-4 py-3 rounded-xl shadow-xl text-sm font-medium transition-all duration-200">
+    Copied to clipboard
+  </div>
+
+  <script>
+    (function () {
+      // Verified Menu Data (Checkle Nov 2025 + public diner descriptions; explicit prices only, never ranges)
+      const MENU_DATA = [
+        {
+          category: 'Pancakes & Toast',
+          subtitle: 'Golden off the flat-top griddle',
+          items: [
+            { name: 'Short Stack (2 Pancakes)', price: '$7.00', note: 'Light, fluffy buttermilk cakes' },
+            { name: 'French Toast', price: '$8.95', note: 'Golden, dusted with powdered sugar' },
+            { name: '3 Pancakes', price: '$9.00', note: 'Full stack served warm with butter' },
+            { name: '2x2x2 Breakfast', price: '$11.25', note: 'Two pancakes or two French toast, two eggs, and bacon or sausage' },
+            { name: 'Pigs Undercover', price: '$12.00', note: 'Diner classic griddle favorite' }
+          ]
+        },
+        {
+          category: '3-Egg Omelets',
+          subtitle: 'Fluffy three-egg diner classics',
+          items: [
+            { name: 'Cheese Omelet', price: '$10.95', note: 'Classic melted cheese three-egg omelet' },
+            { name: 'Denver Omelet', price: '$10.95', note: 'Ham, green peppers, and onions' },
+            { name: 'Veggie Omelet', price: '$10.95', note: 'Loaded with garden vegetables' },
+            { name: 'Chorizo Omelet', price: '$10.95', note: 'Savory spiced chorizo' },
+            { name: 'Chicken Fajitas Omelet', price: '$12.00', note: 'Seasoned chicken, green peppers, and onions' },
+            { name: "Meat Lover's Omelet", price: '$12.25', note: 'Packed with breakfast meats' }
+          ]
+        },
+        {
+          category: 'Breakfast Handhelds & Diner Delights',
+          subtitle: 'Hearty morning sandwiches & house specialties',
+          items: [
+            { name: "Mia's Mommy's Sandwich", price: '$10.00', note: 'One egg your way with cheddar on rye toast' },
+            { name: "Bruno's Breakfast Sandwich", price: '$10.00', note: 'Canadian bacon and egg on rye toast' },
+            { name: 'Vance-Tastic Sandwich', price: '$18.95', note: '8 oz flat iron sirloin steak, over-hard eggs, American cheese on sub bun' },
+            { name: 'Biscuits & Gravy', price: 'TBD (Ask in Diner)', note: 'Fluffy biscuits drenched in homemade sausage gravy' },
+            { name: 'Eggs Benedict', price: 'TBD (Ask in Diner)', note: 'English muffin, Canadian bacon, poached eggs, hollandaise' },
+            { name: 'Lucky Beni', price: 'TBD (Ask in Diner)', note: 'Corned beef hash twist on classic Eggs Benedict' }
+          ]
+        },
+        {
+          category: 'Sandwiches, Melts & Clubs',
+          subtitle: 'Classic lunch favorites served until 2:00 PM',
+          items: [
+            { name: 'Grilled Cheese', price: '$7.00', note: 'Golden toasted classic' },
+            { name: 'Tuna Sandwich', price: '$9.75', note: 'House-made tuna salad' },
+            { name: 'Grilled Ham & Cheese', price: '$10.00', note: 'Griddled hot with melted cheese' },
+            { name: "Mama Jane's Meatloaf Sandwich", price: '$10.00', note: 'Homemade diner meatloaf' },
+            { name: 'Tuna Melt', price: '$10.25', note: 'Toasted with melted cheese' },
+            { name: 'Patty Melt', price: '$10.50', note: 'Griddled beef patty with melted cheese' },
+            { name: 'Turkey or Corned Beef Melt', price: '$10.50', note: 'Hot off the flat-top' },
+            { name: 'Country Fried Steak Sandwich', price: '$10.95', note: 'Guest favorite on a soft bun' },
+            { name: 'Monte Cristo', price: '$10.95', note: 'Classic griddled ham, turkey, and Swiss' },
+            { name: 'Reuben', price: '$10.95', note: 'Corned beef, kraut, Swiss, and dressing on rye' },
+            { name: 'Grilled Chicken Sandwich', price: '$10.95', note: 'Seasoned grilled chicken breast' },
+            { name: "Tony's Melt", price: '$11.50', note: 'House specialty melt' },
+            { name: 'Italian Beef / BBQ Beef', price: '$11.95', note: 'Slow-cooked savory beef sandwich' },
+            { name: 'Turkey or Ham Clubhouse', price: '$12.95', note: 'Triple-decker classic club' },
+            { name: 'Big Jake Steak Sandwich', price: '$17.95', note: 'Hearty seared steak sandwich' },
+            { name: 'Skirt Steak Sandwich', price: '$18.95', note: 'Signature diner steak favorite' }
+          ]
+        },
+        {
+          category: 'Burgers & Baskets',
+          subtitle: 'Fresh-grilled burgers & crispy baskets',
+          items: [
+            { name: 'Popcorn Shrimp Basket', price: '$10.00', note: 'Crispy golden shrimp basket' },
+            { name: 'Hamburger', price: '$10.25', note: 'Fresh-grilled diner burger' },
+            { name: 'Chicken Tenders Basket', price: '$10.50', note: 'Crispy tenders served hot' },
+            { name: 'Pizza Burger', price: '$11.25', note: 'Diner throwback favorite' },
+            { name: 'Mushroom & Swiss Burger', price: '$12.00', note: 'Sauteed mushrooms and melted Swiss' },
+            { name: 'Bacon Cheeseburger', price: '$12.25', note: 'Crispy bacon and melted cheese' },
+            { name: 'Gut-Buster Burger', price: '$15.25', note: 'For serious appetites' }
+          ]
+        },
+        {
+          category: 'Soups, Salads & Drinks',
+          subtitle: 'Homemade soups, crisp salads & hot mugs',
+          items: [
+            { name: 'Coffee / Hot Tea / Soda', price: '$2.00', note: 'Hot coffee in a proper diner mug with refills' },
+            { name: 'Soup of the Day', price: '$2.10', note: "Ask your server for today's pot" },
+            { name: 'Milk, Chocolate Milk, or Juice', price: '$2.75', note: 'Chilled morning classics' },
+            { name: 'Homemade Chili', price: '$3.50', note: 'Hearty cup of house chili' },
+            { name: 'Side Salad', price: '$4.00', note: 'Crisp garden side salad' },
+            { name: 'Cup of Chili + Half Sandwich', price: '$10.95', note: 'Classic lunch combo' },
+            { name: 'Julienne or Chicken Tender Salad', price: '$12.00', note: 'Full-size diner salad' },
+            { name: 'Grilled Chicken or Taco Salad', price: '$13.00', note: 'Hearty lunch salad' }
+          ]
+        }
+      ];
+
+      // Verified Named Google Reviews (linked directly to Google Maps listing)
+      const REVIEWS_DATA = [
+        {
+          author: 'Adeline Lewis-Foster',
+          rating: 5,
+          source: 'Google Review',
+          quote: "Allen's Corner Diner is EVERYTHING you want in a diner: Delicious food, plate after plate after plate; kitschy vibes and genuinely welcoming service. Hands down best tasting breakfast steak I've ever tasted.",
+          url: 'https://maps.google.com/maps?cid=5635027189287471519'
+        },
+        {
+          author: 'Greg Share',
+          rating: 5,
+          source: 'Google Review',
+          quote: "Food, vibe, and employees ... all wonderful. Don't know why it took me 20 years to go 15 minutes from my house. I'll be back ... often!",
+          url: 'https://maps.google.com/maps?cid=5635027189287471519'
+        },
+        {
+          author: 'Marissa Drakr',
+          rating: 5,
+          source: 'Google Review',
+          quote: "First visit to a place we keep hearing about and it did not disappoint. It's a cute little diner with a very traditional down home menu. No frills and the community is great. The service was fast and consistent.",
+          url: 'https://maps.google.com/maps?cid=5635027189287471519'
+        },
+        {
+          author: 'Debra Johnson',
+          rating: 5,
+          source: 'Google Review',
+          quote: "This place was so good! I would definitely recommend this place for breakfast, best eggs I've ever been fed.",
+          url: 'https://maps.google.com/maps?cid=5635027189287471519'
+        },
+        {
+          author: 'San Jay S.',
+          rating: 5,
+          source: 'Google Review',
+          quote: "Wonderful place to grab your breakfast and brunch. Attentive service. Quick serve. Lots of options. Waffles are great. Eggs, hash brown, coffee — all good. You will see quite a few regulars.",
+          url: 'https://maps.google.com/maps?cid=5635027189287471519'
+        },
+        {
+          author: 'CrusadeR',
+          rating: 5,
+          source: 'Google Review',
+          quote: "A 100+ years old establishment, a family business hidden in this beautiful town, took an hour road trip to experience it and it didn't disappoint, friendliest staff, amazing food and portions.",
+          url: 'https://maps.google.com/maps?cid=5635027189287471519'
+        }
+      ];
+
+      // State
+      let activeCategory = 'All';
+      let searchQuery = '';
+      let toastTimer = null;
+
+      // Toast helper
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.remove('toast-exit');
+        toast.classList.add('toast-enter');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('toast-enter');
+          toast.classList.add('toast-exit');
+        }, 2200);
+      }
+
+      // Safe copy helper
+      function copyText(text, label) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast(label || ('Copied ' + text));
+          }).catch(() => fallbackCopy(text, label));
+        } else {
+          fallbackCopy(text, label);
+        }
+      }
+
+      function fallbackCopy(text, label) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(label || ('Copied ' + text));
+        } catch (e) {
+          showToast('Copy unavailable in this browser');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Live Open/Closed status in America/Chicago
+      function updateLiveStatus() {
+        const dot = document.getElementById('live-status-dot');
+        const text = document.getElementById('live-status-text');
+        if (!dot || !text) return;
+        try {
+          const now = new Date();
+          const chiParts = new Intl.DateTimeFormat('en-US', {
+            timeZone: 'America/Chicago',
+            hour: 'numeric',
+            minute: 'numeric',
+            hour12: false
+          }).formatToParts(now);
+          const hour = parseInt(chiParts.find(p => p.type === 'hour').value, 10);
+          const isOpen = hour >= 6 && hour < 14;
+          if (isOpen) {
+            dot.className = 'w-2 h-2 rounded-full bg-emerald-600';
+            text.textContent = 'Open Now · Closes at 2:00 PM';
+          } else {
+            dot.className = 'w-2 h-2 rounded-full bg-shutter';
+            text.textContent = 'Closed Now · Opens Daily at 6:00 AM';
+          }
+        } catch (e) {
+          text.textContent = 'Open Daily 6:00 AM – 2:00 PM';
+        }
+      }
+
+      // Render Menu Category Tabs
+      function renderMenuTabs() {
+        const container = document.getElementById('menu-tabs');
+        if (!container) return;
+        const categories = ['All', ...MENU_DATA.map(c => c.category)];
+        container.innerHTML = '';
+        categories.forEach(cat => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('role', 'tab');
+          const isActive = cat === activeCategory;
+          btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          btn.className = isActive
+            ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-signage uppercase tracking-wider font-bold bg-signBlue text-white shadow-sm transition'
+            : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-signage uppercase tracking-wider font-bold bg-porcelain border border-signBlue/15 text-slateMuted hover:border-shutter hover:text-shutter transition';
+          btn.textContent = cat;
+          btn.addEventListener('click', () => {
+            activeCategory = cat;
+            renderMenuTabs();
+            renderMenuGrid();
+          });
+          container.appendChild(btn);
+        });
+      }
+
+      // Render Menu Grid
+      function renderMenuGrid() {
+        const grid = document.getElementById('menu-grid');
+        const empty = document.getElementById('menu-empty');
+        const countLabel = document.getElementById('menu-count-label');
+        const resetBtn = document.getElementById('menu-reset-btn');
+        if (!grid || !empty) return;
+
+        const q = searchQuery.trim().toLowerCase();
+        const filteredCategories = MENU_DATA
+          .filter(sec => activeCategory === 'All' || sec.category === activeCategory)
+          .map(sec => ({
+            ...sec,
+            items: sec.items.filter(item =>
+              !q ||
+              item.name.toLowerCase().includes(q) ||
+              item.note.toLowerCase().includes(q) ||
+              sec.category.toLowerCase().includes(q)
+            )
+          }))
+          .filter(sec => sec.items.length > 0);
+
+        const totalItems = filteredCategories.reduce((sum, sec) => sum + sec.items.length, 0);
+
+        if (countLabel) {
+          countLabel.textContent = totalItems === 1 ? 'Showing 1 item' : 'Showing ' + totalItems + ' items';
+        }
+        if (resetBtn) {
+          resetBtn.classList.toggle('hidden', activeCategory === 'All' && !q);
+        }
+
+        if (filteredCategories.length === 0) {
+          grid.innerHTML = '';
+          empty.classList.remove('hidden');
+          return;
+        }
+
+        empty.classList.add('hidden');
+        grid.innerHTML = filteredCategories.map(sec => `
+          <article class="bg-white rounded-2xl p-6 border border-signBlue/15 shadow-sm flex flex-col">
+            <div class="pb-3 mb-4 border-b-2 border-shutter/30 flex items-baseline justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-xl text-slateRoof">${sec.category}</h3>
+                <p class="text-xs text-slateMuted mt-0.5">${sec.subtitle}</p>
+              </div>
+              <span class="font-signage uppercase tracking-wider text-xs font-bold text-signBlue shrink-0">${sec.items.length} items</span>
+            </div>
+            <ul class="space-y-3.5">
+              ${sec.items.map(item => `
+                <li>
+                  <div class="flex items-baseline justify-between">
+                    <span class="font-semibold text-sm sm:text-base text-slateRoof">${item.name}</span>
+                    <span class="menu-leader" aria-hidden="true"></span>
+                    <span class="font-signage font-bold text-base sm:text-lg ${item.price.startsWith('TBD') ? 'text-slateMuted text-xs uppercase tracking-wider' : 'text-shutter'} shrink-0">${item.price}</span>
+                  </div>
+                  <p class="text-xs text-slateMuted mt-0.5">${item.note}</p>
+                </li>
+              `).join('')}
+            </ul>
+          </article>
+        `).join('');
+      }
+
+      // Render Real Named Reviews
+      function renderReviews() {
+        const grid = document.getElementById('reviews-grid');
+        if (!grid) return;
+        grid.innerHTML = REVIEWS_DATA.map(rev => `
+          <a href="${rev.url}" target="_blank" rel="noopener noreferrer" class="group bg-porcelain hover:bg-skyTint/70 rounded-2xl p-6 border border-signBlue/15 hover:border-shutter/45 shadow-xs hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-shutter text-sm tracking-widest" aria-label="${rev.rating} out of 5 stars">${'&#9733;'.repeat(rev.rating)}</span>
+                <span class="font-signage uppercase tracking-wider text-[11px] font-bold text-signBlue group-hover:text-shutter transition">View on Google &rarr;</span>
+              </div>
+              <p class="text-sm text-slateRoof leading-relaxed">"${rev.quote}"</p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-signBlue/15 flex items-center justify-between">
+              <span class="font-display font-bold text-sm text-slateRoof">${rev.author}</span>
+              <span class="text-[11px] font-semibold text-slateMuted">${rev.source}</span>
+            </div>
+          </a>
+        `).join('');
+      }
+
+      // Hero image graceful error fallback
+      const heroPhoto = document.getElementById('hero-diner-photo');
+      const heroFallback = document.getElementById('hero-photo-fallback');
+      if (heroPhoto && heroFallback) {
+        heroPhoto.addEventListener('error', () => {
+          heroPhoto.classList.add('hidden');
+          heroFallback.classList.remove('hidden');
+        });
+      }
+
+      // Dismiss preview banner
+      const dismissBtn = document.getElementById('dismiss-banner-btn');
+      const banner = document.getElementById('agency-banner');
+      if (dismissBtn && banner) {
+        dismissBtn.addEventListener('click', () => banner.classList.add('hidden'));
+      }
+
+      // Mobile nav toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileNav.classList.toggle('hidden');
+          mobileBtn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+          if (iconOpen && iconClose) {
+            iconOpen.classList.toggle('hidden', !isHidden);
+            iconClose.classList.toggle('hidden', isHidden);
+          }
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileNav.classList.add('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            if (iconOpen && iconClose) {
+              iconOpen.classList.remove('hidden');
+              iconClose.classList.add('hidden');
+            }
+          });
+        });
+      }
+
+      // Menu search & reset
+      const searchInput = document.getElementById('menu-search');
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          searchQuery = e.target.value;
+          renderMenuGrid();
+        });
+      }
+      function resetMenuFilters() {
+        activeCategory = 'All';
+        searchQuery = '';
+        if (searchInput) searchInput.value = '';
+        renderMenuTabs();
+        renderMenuGrid();
+      }
+      const resetBtn = document.getElementById('menu-reset-btn');
+      const emptyResetBtn = document.getElementById('menu-empty-reset');
+      if (resetBtn) resetBtn.addEventListener('click', resetMenuFilters);
+      if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetMenuFilters);
+
+      // Copy address button
+      const copyAddressBtn = document.getElementById('copy-address-btn');
+      if (copyAddressBtn) {
+        copyAddressBtn.addEventListener('click', () => {
+          copyText('44W483 US-20, Hampshire, IL 60140', 'Address copied to clipboard');
+        });
+      }
+
+      // Init
+      updateLiveStatus();
+      renderMenuTabs();
+      renderMenuGrid();
+      renderReviews();
+    })();
+  </script>
+<footer style="text-align:center;padding:16px;font-size:13px;opacity:.75">Concept sample, not a client site. Preview prepared by Thomas Govens.</footer></body>
+</html>
