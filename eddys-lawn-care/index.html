@@ -1,26 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-season="winter">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eddy's Lawn Care | Elgin, IL — Family Owned</title>
-  <meta name="description" content="Eddy's Lawn Care serves Elgin, IL. Family owned and operated. Winter snow removal, spring &amp; fall cleanup, mowing, trimming, mulch, sod, fertilizer, and aeration for residential and commercial properties. Call (847) 553-8069.">
+  <title>Eddy&rsquo;s Lawn Care | Elgin, IL — Family Owned &amp; Operated</title>
+  <meta name="description" content="Eddy's Lawn Care serves the Elgin, IL area. Family owned and operated for residential and commercial properties. Winter snow removal, spring and fall cleanup, mowing, trimming, edging, mulch, sod, fertilizer, aeration, and planting. Free estimates. Call (847) 553-8069.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://thomasgovens.github.io/client-demos/eddys-lawn-care/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Eddy's Lawn Care — Family Owned in Elgin, IL">
-  <meta property="og:description" content="Family owned. Winter snow removal and full-service residential &amp; commercial lawn care: spring cleanup, mowing, trimming, mulch, sod, fertilizer, and aeration.">
+  <meta property="og:title" content="Eddy's Lawn Care — Family Owned in the Elgin, IL Area">
+  <meta property="og:description" content="Reliable winter snow removal and full-service residential &amp; commercial lawn care in the Elgin, IL area. Free estimates. Call (847) 553-8069.">
   <meta property="og:url" content="https://thomasgovens.github.io/client-demos/eddys-lawn-care/">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Eddy's Lawn Care | Elgin, IL">
-  <meta name="twitter:description" content="Family owned &amp; operated. Call (847) 553-8069 for winter snow removal, spring cleanup, mulch &amp; weekly mowing.">
+  <meta name="twitter:title" content="Eddy's Lawn Care | Elgin, IL Area">
+  <meta name="twitter:description" content="Family owned &amp; operated. Free estimates for winter snow removal and spring lawn care. Call (847) 553-8069.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Eddy's Lawn Care",
-    "description": "Family owned and operated residential and commercial lawn care serving Elgin, IL.",
+    "description": "Family owned and operated residential and commercial lawn care and winter snow removal serving the Elgin, IL area. Free estimates.",
     "url": "https://thomasgovens.github.io/client-demos/eddys-lawn-care/",
     "telephone": "+1-847-553-8069",
     "address": {
@@ -34,34 +34,68 @@
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Residential & Commercial Lawn Services",
+      "name": "Residential & Commercial Lawn & Snow Services",
       "itemListElement": [
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Spring Cleanup"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fall Cleanup"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Snow Removal"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Spring & Fall Cleanup"}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lawn Mowing"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Trimming"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Trimming & Edging"}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mulch Installation"}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sod Installation"}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fertilization"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aeration"}}
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aeration"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Planting"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Bush & Small-Tree Trimming"}}
       ]
     }
   }
   </script>
   <style>
+    /* DESIGN DIRECTION PALETTE (NOT claimed business branding):
+       Neighborhood Family Lawn Care — Vivid Grass Green #1E8A3E, Navy #13294B, Crisp White #FFFFFF */
     :root {
-      --grass: #28A745;
-      --grass-dark: #1E7E34;
-      --grass-stripe: #22943C;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --grass: #1E8A3E;
+      --grass-dark: #156B2E;
       --navy: #13294B;
-      --navy-deep: #0C1B33;
-      --cool: #F2F6FA;
+      --navy-deep: #0B1930;
+      --ice: #3B6E8C;
+      --mist: #F1F5FA;
       --white: #FFFFFF;
-      --line: #CBD6E2;
+      --line: #C9D5E2;
       --ink: #0F2038;
       --muted: #4A5B70;
-      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --radius: 10px;
     }
+
+    /* SINGLE-BLOCK SEASONAL THEME SWAP */
+    html[data-season="winter"] {
+      --hero-bg: repeating-linear-gradient(
+        105deg,
+        #0F223D 0px,
+        #0F223D 38px,
+        #162F52 38px,
+        #162F52 76px
+      );
+      --hero-bar: #6BA3C4;
+      --cta-bg: #FFFFFF;
+      --cta-ink: #0F223D;
+      --ambient-particle: rgba(215, 236, 250, 0.55);
+    }
+    html[data-season="spring"] {
+      --hero-bg: repeating-linear-gradient(
+        105deg,
+        #197834 0px,
+        #197834 38px,
+        #1E8A3E 38px,
+        #1E8A3E 76px
+      );
+      --hero-bar: #FFFFFF;
+      --cta-bg: #13294B;
+      --cta-ink: #FFFFFF;
+      --ambient-particle: rgba(255, 255, 255, 0.35);
+    }
+
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
@@ -69,556 +103,645 @@
       font-family: var(--sans);
       background: var(--white);
       color: var(--ink);
-      line-height: 1.55;
+      line-height: 1.56;
+      overflow-x: hidden;
+      padding-bottom: 78px;
     }
     .skip-link {
-      position: absolute; left: -999px; top: 0;
-      background: var(--navy); color: #fff; padding: 0.7rem 1rem; z-index: 100; text-decoration: none;
+      position: absolute; left: -9999px; top: 0;
+      background: var(--navy); color: #FFFFFF;
+      padding: 0.75rem 1.25rem; z-index: 200; text-decoration: none; font-weight: 700;
     }
     .skip-link:focus { left: 0.5rem; top: 0.5rem; }
-    .container { width: min(1080px, 92%); margin: 0 auto; }
+    .container { width: min(1040px, 92%); margin: 0 auto; }
 
-    /* Classic Solid Navy Top Bar with Crisp White CTA */
+    /* Solid Navy Top Header */
     header {
       background: var(--navy);
       color: #FFFFFF;
-      position: sticky;
-      top: 0;
-      z-index: 50;
       border-bottom: 4px solid var(--grass);
-    }
-    .nav-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
       padding: 0.85rem 0;
     }
-    .brand {
+    .header-row {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 0.65rem;
-      color: #FFFFFF;
+      justify-content: space-between;
+      gap: 0.8rem;
+    }
+    .wordmark {
       text-decoration: none;
-      font-weight: 800;
-      font-size: 1.18rem;
+      color: #FFFFFF;
+      font-weight: 900;
+      font-size: clamp(1.1rem, 2.5vw, 1.35rem);
       letter-spacing: -0.01em;
     }
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 1.25rem;
-    }
-    .nav-links a {
-      color: #DCE6F2;
-      text-decoration: none;
+    .wordmark span {
+      display: block;
+      font-size: 0.7rem;
       font-weight: 700;
-      font-size: 0.88rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      color: #B6CCE6;
     }
-    .nav-links a:hover { color: #FFFFFF; }
+
+    .season-toggle {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .season-btn {
+      border: 0;
+      background: transparent;
+      color: #E2ECF7;
+      font-family: var(--sans);
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .season-btn[aria-pressed="true"] {
+      background: #FFFFFF;
+      color: var(--navy-deep);
+    }
+
+    /* Sticky Story Progress Rail */
+    .progress-rail {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(241, 245, 250, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .progress-track { height: 3px; background: rgba(19, 41, 75, 0.12); }
+    .progress-fill { height: 100%; width: 0%; background: var(--grass); transition: width 0.1s linear; }
+    .rail-steps {
+      display: flex;
+      gap: 0.4rem;
+      overflow-x: auto;
+      padding: 0.45rem 0;
+      scrollbar-width: none;
+    }
+    .rail-steps::-webkit-scrollbar { display: none; }
+    .rail-link {
+      flex: 0 0 auto;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      color: var(--muted);
+      padding: 0.28rem 0.68rem;
+      border-radius: 6px;
+    }
+    .rail-link.is-active {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    /* Striped Lawn/Snow Season-Aware Hero */
+    .hero {
+      position: relative;
+      background: var(--hero-bg);
+      color: #FFFFFF;
+      padding: clamp(3rem, 7vw, 5rem) 0;
+      overflow: hidden;
+    }
+    .hero-parallax {
+      position: absolute;
+      inset: -12% 0;
+      background: linear-gradient(90deg, rgba(11, 25, 48, 0.55) 0%, rgba(11, 25, 48, 0.15) 100%);
+      pointer-events: none;
+      will-change: transform;
+    }
+    .ambient-flakes { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .flake {
+      position: absolute;
+      border-radius: 50%;
+      background: var(--ambient-particle);
+      animation: fall 13s linear infinite;
+    }
+    .flake:nth-child(1) { width: 6px; height: 6px; left: 16%; top: -8%; animation-duration: 12s; }
+    .flake:nth-child(2) { width: 4px; height: 4px; left: 52%; top: -12%; animation-duration: 15s; animation-delay: 2s; }
+    .flake:nth-child(3) { width: 5px; height: 5px; left: 79%; top: -10%; animation-duration: 11s; animation-delay: 3.5s; }
+    @keyframes fall {
+      0% { transform: translateY(0); opacity: 0; }
+      15% { opacity: 0.85; }
+      85% { opacity: 0.6; }
+      100% { transform: translateY(480px); opacity: 0; }
+    }
+    .hero-inner { position: relative; z-index: 2; max-width: 680px; }
+    .eyebrow {
+      display: inline-block;
+      border-left: 4px solid var(--hero-bar);
+      padding-left: 0.7rem;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #E2EEF9;
+      margin-bottom: 0.9rem;
+    }
+    .hero h1 {
+      margin: 0 0 0.9rem;
+      font-size: clamp(2rem, 4.6vw, 3.2rem);
+      line-height: 1.1;
+      font-weight: 900;
+    }
+    .hero p {
+      margin: 0 0 1.55rem;
+      font-size: 1.06rem;
+      color: rgba(255, 255, 255, 0.92);
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 0.72rem 1.25rem;
-      border-radius: 5px;
+      padding: 0.82rem 1.4rem;
+      border-radius: 6px;
       font-weight: 800;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       text-decoration: none;
       border: 2px solid transparent;
       cursor: pointer;
     }
-    .btn-white { background: #FFFFFF; color: var(--navy) !important; }
-    .btn-white:hover { background: var(--cool); }
-    .btn-grass { background: var(--grass); color: #FFFFFF; }
-    .btn-grass:hover { background: var(--grass-dark); }
-    .btn-navy { background: var(--navy); color: #FFFFFF; }
-    .btn-navy:hover { background: var(--navy-deep); }
+    .btn-cta { background: var(--cta-bg); color: var(--cta-ink); }
+    .btn-outline { border-color: rgba(255, 255, 255, 0.65); color: #FFFFFF; background: transparent; }
 
-    /* Diagonal Mowed-Grass Stripe Hero Banner */
-    .turf-hero {
-      background: repeating-linear-gradient(
-        -30deg,
-        var(--grass) 0px,
-        var(--grass) 42px,
-        var(--grass-stripe) 42px,
-        var(--grass-stripe) 84px
-      );
-      padding: clamp(2.75rem, 6vw, 4.5rem) 0;
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 0.7fr;
-      gap: 1.5rem;
-      align-items: center;
-    }
-    .hero-panel {
-      background: var(--navy);
-      color: #FFFFFF;
-      border-radius: 8px;
-      padding: clamp(1.75rem, 4vw, 2.75rem);
-      box-shadow: 0 16px 32px rgba(12, 27, 51, 0.25);
-    }
-    h1 {
-      font-size: clamp(2rem, 3.8vw, 2.95rem);
-      line-height: 1.08;
-      margin: 0 0 0.85rem;
-      letter-spacing: -0.02em;
-    }
-    .hero-lead {
-      color: #DCE6F2;
-      font-size: 1.05rem;
-      margin: 0 0 1.5rem;
-    }
-    /* Family-owned emblem */
-    .rating-emblem {
-      background: var(--white);
-      color: var(--navy);
-      border-radius: 8px;
-      padding: 1.75rem;
-      text-align: center;
-      border: 4px solid var(--navy);
-      box-shadow: 0 14px 28px rgba(12, 27, 51, 0.18);
-    }
-    .emblem-score {
-      font-size: 3.35rem;
-      font-weight: 900;
-      line-height: 1;
-      color: var(--navy);
-    }
-    .emblem-stars {
-      color: var(--grass);
-      font-size: 1.35rem;
-      letter-spacing: 0.12em;
-      margin: 0.35rem 0;
-    }
-    .emblem-label {
-      font-size: 0.88rem;
+    /* Story Beats */
+    section.beat { padding: clamp(2.6rem, 5.5vw, 4.2rem) 0; border-bottom: 1px solid var(--line); }
+    section.beat.alt { background: var(--mist); }
+    .kicker {
+      font-size: 0.74rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.14em;
       color: var(--grass-dark);
-    }
-    .emblem-sub {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-top: 0.35rem;
-    }
-
-    /* Checklist-Style 8-Service Menu with Residential / Commercial Filter */
-    section { padding: clamp(2.75rem, 5vw, 4.25rem) 0; }
-    .menu-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1.5rem;
-      border-bottom: 2px solid var(--navy);
-      padding-bottom: 0.85rem;
+      margin: 0 0 0.4rem;
     }
     h2 {
-      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      margin: 0 0 0.7rem;
+      font-size: clamp(1.55rem, 3.1vw, 2.15rem);
       color: var(--navy);
-      margin: 0;
-      line-height: 1.1;
+      line-height: 1.2;
     }
-    .seg-toggle {
-      display: inline-flex;
-      border: 2px solid var(--navy);
-      border-radius: 5px;
+    .intro { margin: 0 0 1.7rem; max-width: 60ch; color: var(--muted); }
+
+    /* Tap-to-Expand Reliability Theme Cards (No Invented Quotes/Names) */
+    .theme-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+    .theme-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--navy);
+      border-radius: var(--radius);
       overflow: hidden;
     }
-    .seg-btn {
-      background: var(--white);
-      color: var(--navy);
-      border: none;
-      padding: 0.48rem 0.95rem;
-      font-weight: 800;
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      cursor: pointer;
-    }
-    .seg-btn.active {
-      background: var(--navy);
-      color: #FFFFFF;
-    }
-    .checklist {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.75rem 1.5rem;
-    }
-    .check-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.85rem;
-      background: var(--cool);
-      border: 1px solid var(--line);
-      border-radius: 6px;
-      padding: 1rem 1.15rem;
-    }
-    .check-item.hidden { display: none; }
-    .check-mark {
-      width: 24px;
-      height: 24px;
-      flex-shrink: 0;
-      border-radius: 4px;
-      background: var(--grass);
-      color: #FFFFFF;
-      font-weight: 900;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.85rem;
-      margin-top: 2px;
-    }
-    .check-item h3 {
-      margin: 0 0 0.2rem;
-      font-size: 1.03rem;
-      color: var(--navy);
-    }
-    .check-item p {
-      margin: 0;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-    .scope-mini {
-      display: inline-block;
-      margin-top: 0.35rem;
-      font-size: 0.72rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      color: var(--grass-dark);
-      letter-spacing: 0.04em;
-    }
-
-    /* Areas + Family Info Band */
-    .info-band {
-      background: var(--cool);
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-    .info-flex {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1.5rem;
-    }
-    .town-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .town-tag {
-      background: var(--navy);
-      color: #FFFFFF;
-      border-radius: 4px;
-      padding: 0.4rem 0.9rem;
-      font-size: 0.88rem;
-      font-weight: 700;
-    }
-
-    /* Estimate */
-    .est-grid {
-      display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
-      gap: 2rem;
-      align-items: start;
-    }
-    .call-box {
-      background: var(--navy);
-      color: #FFFFFF;
-      border-radius: 8px;
-      padding: 1.85rem;
-    }
-    .call-big {
-      display: inline-block;
-      font-size: 1.5rem;
-      font-weight: 900;
-      color: #FFFFFF;
-      text-decoration: none;
-      border-bottom: 3px solid var(--grass);
-      margin: 0.45rem 0 0.85rem;
-    }
-    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; }
-    .field { margin-bottom: 0.85rem; }
-    label {
-      display: block;
-      font-weight: 800;
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      color: var(--navy);
-      margin-bottom: 0.25rem;
-    }
-    input, select, textarea {
+    .theme-trigger {
       width: 100%;
-      padding: 0.68rem 0.8rem;
-      border: 1px solid #B8C6D6;
-      border-radius: 5px;
+      background: transparent;
+      border: 0;
+      padding: 1.25rem;
+      text-align: left;
+      cursor: pointer;
       font: inherit;
-      background: var(--cool);
+      color: inherit;
+    }
+    .theme-title { display: block; font-size: 1.08rem; font-weight: 800; color: var(--navy); margin-bottom: 0.3rem; }
+    .theme-summary { display: block; font-size: 0.9rem; color: var(--muted); }
+    .theme-hint { display: inline-block; margin-top: 0.5rem; font-size: 0.74rem; font-weight: 800; color: var(--grass-dark); }
+    summary.theme-trigger { list-style: none; display: block; }
+    summary.theme-trigger::-webkit-details-marker { display: none; }
+    .theme-hint::after { content: " +"; }
+    details[open] .theme-hint::after { content: " −"; }
+    .theme-detail {
+      padding: 0.9rem 1.25rem 1.15rem;
+      background: #F4F7FB;
+      border-top: 1px solid var(--line);
+      font-size: 0.88rem;
       color: var(--ink);
     }
-    input:focus, select:focus, textarea:focus {
-      outline: 2px solid var(--grass);
+
+    /* Interactive Saturday-Back Timeline */
+    .timeline-box {
       background: var(--white);
+      border: 2px solid var(--navy);
+      border-radius: var(--radius);
+      padding: clamp(1.3rem, 3vw, 2rem);
     }
-    .result {
-      display: none;
-      margin-top: 0.85rem;
-      padding: 0.8rem 1rem;
-      border-radius: 5px;
-      background: #E8F6EC;
-      border: 1.5px solid var(--grass-dark);
-      font-size: 0.9rem;
+    .timeline-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.6rem;
+      margin-bottom: 1.15rem;
     }
-    .result.show { display: block; }
-    .tiny { font-size: 0.8rem; color: var(--muted); margin: 0.6rem 0 0; }
+    .tl-btn {
+      border: 1px solid var(--line);
+      background: var(--mist);
+      color: var(--navy);
+      font-family: var(--sans);
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 0.7rem 0.6rem;
+      border-radius: 6px;
+      cursor: pointer;
+      text-align: center;
+      transition: background 0.2s, color 0.2s;
+    }
+    .tl-btn[aria-selected="true"] {
+      background: var(--grass);
+      border-color: var(--grass);
+      color: #FFFFFF;
+    }
+    .tl-panel {
+      background: var(--mist);
+      border-left: 4px solid var(--grass);
+      padding: 1.1rem 1.2rem;
+      border-radius: 0 6px 6px 0;
+    }
+    .tl-panel h3 { margin: 0 0 0.3rem; color: var(--navy); font-size: 1.12rem; }
+    .tl-panel p { margin: 0; font-size: 0.94rem; color: var(--ink); }
+
+    /* Full Verified Services */
+    .svc-split { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 1.2rem; }
+    .svc-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+    }
+    .svc-card.is-highlighted { border: 2px solid var(--navy); }
+    .svc-card h3 { margin: 0 0 0.7rem; color: var(--navy); }
+    .svc-list { list-style: none; padding: 0; margin: 0; }
+    .svc-list li {
+      padding: 0.45rem 0;
+      border-bottom: 1px solid #E5ECF3;
+      font-size: 0.93rem;
+    }
+    .svc-list li:last-child { border-bottom: 0; }
+    .free-est {
+      display: inline-block;
+      margin-top: 0.9rem;
+      background: #E8F5EC;
+      color: var(--grass-dark);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 0.32rem 0.7rem;
+      border-radius: 6px;
+    }
+
+    /* CTA & Footer */
+    .cta-band {
+      background: var(--navy-deep);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 2.8rem 0;
+    }
+    .cta-band h2 { color: #FFFFFF; margin-bottom: 0.55rem; }
+    .cta-band p { margin: 0 auto 1.25rem; max-width: 52ch; color: #CBD8E6; }
 
     footer {
+      background: var(--mist);
+      padding: 1.6rem 0;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .footer-disclaimer { font-weight: 800; color: var(--navy); margin-bottom: 0.35rem; }
+
+    /* Sticky Tap-to-Call Bar */
+    .sticky-call {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      z-index: 60;
       background: var(--navy-deep);
-      color: #C7D4E3;
-      padding: 2rem 0;
-      font-size: 0.88rem;
-      border-top: 4px solid var(--grass);
-    }
-    .foot-flex {
+      color: #FFFFFF;
+      border-top: 3px solid var(--grass);
+      padding: 0.65rem 1rem;
       display: flex;
-      flex-wrap: wrap;
+      align-items: center;
       justify-content: space-between;
-      gap: 0.75rem 1.5rem;
+      gap: 0.75rem;
+      transform: translateY(0);
     }
-    .foot-flex a { color: #FFFFFF; }
-    .foot-note {
-      width: 100%;
-      border-top: 1px solid rgba(255,255,255,0.14);
-      padding-top: 0.8rem;
-      margin-top: 0.45rem;
-      font-size: 0.8rem;
-      color: #9FB1C5;
+    .js-motion .sticky-call {
+      transform: translateY(110%);
+      transition: transform 0.3s ease;
+    }
+    .js-motion .sticky-call.is-visible { transform: translateY(0); }
+    .sticky-call-info { font-size: 0.8rem; line-height: 1.25; }
+    .sticky-call-info strong { display: block; font-size: 0.9rem; }
+    .sticky-call a {
+      background: var(--grass);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.85rem;
+      text-decoration: none;
+      padding: 0.6rem 1.05rem;
+      border-radius: 6px;
+      white-space: nowrap;
     }
 
-    @media (max-width: 820px) {
-      .hero-grid, .checklist, .est-grid, .row-2 { grid-template-columns: 1fr; }
-      .nav-hide { display: none; }
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+    .js-motion .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .js-motion .reveal.is-revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 800px) {
+      .theme-grid, .svc-split { grid-template-columns: 1fr; }
+      .timeline-steps { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .flake { animation: none !important; opacity: 0.2; }
+      .hero-parallax { transform: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .theme-detail, .sticky-call, .progress-fill { transition: none !important; }
     }
   </style>
 </head>
 <body>
-  <div style="background:#111;color:#fff;text-align:center;padding:8px 12px;font:600 13px system-ui">Concept sample, not a client site. Preview prepared by Thomas Govens.</div>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <header>
-    <div class="container nav-bar">
-      <a class="brand" href="#top">
-        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" role="img" aria-label="Eddy's striped lawn badge">
-          <rect width="32" height="32" rx="5" fill="#28A745"/>
-          <path d="M0 10L10 0h7L0 17v-7zm0 15L25 0h7v3L3 32H0v-7z" fill="#1E7E34"/>
-          <path d="M9 16l4.5 4.5L23 11" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        Eddy's Lawn Care
+    <div class="container header-row">
+      <a href="#top" class="wordmark">
+        Eddy&rsquo;s Lawn Care
+        <span>Elgin, IL Area &middot; Family Owned &amp; Operated</span>
       </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a class="nav-hide" href="#services">Services</a>
-        <a class="nav-hide" href="#areas">Areas</a>
-        <a class="btn btn-white" href="tel:+18475538069">Call (847) 553-8069</a>
-      </nav>
+      <div class="season-toggle" role="group" aria-label="Switch preview season">
+        <button type="button" class="season-btn" data-season-set="winter" aria-pressed="true">Winter Snow</button>
+        <button type="button" class="season-btn" data-season-set="spring" aria-pressed="false">Spring Lawn</button>
+      </div>
     </div>
   </header>
 
+  <nav class="progress-rail" aria-label="Story progress">
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="container rail-steps">
+      <a class="rail-link is-active" href="#top" data-beat="top">01 Season</a>
+      <a class="rail-link" href="#ethos" data-beat="ethos">02 Reliability</a>
+      <a class="rail-link" href="#timeline" data-beat="timeline">03 Timeline</a>
+      <a class="rail-link" href="#services" data-beat="services">04 Services</a>
+      <a class="rail-link" href="#call" data-beat="call">05 Call</a>
+    </div>
+  </nav>
+
   <main id="main">
-    <section class="turf-hero" id="top">
-      <div class="container hero-grid">
-        <div class="hero-panel">
-          <h1>Winter snow handled. Family owned. Zero guesswork.</h1>
-          <p class="hero-lead">Residential and commercial care serving Elgin — winter snow removal now, then spring cleanup, fresh mulch, weekly mowing, sod, fertilizer, and aeration when the season flips.</p>
-          <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
-            <a class="btn btn-grass" href="tel:+18475538069">Call (847) 553-8069</a>
-            <a class="btn btn-white" href="#estimate">Winter Quote</a>
-          </div>
+    <section id="top" class="hero">
+      <div class="hero-parallax" id="heroParallax" aria-hidden="true"></div>
+      <div class="ambient-flakes" aria-hidden="true">
+        <span class="flake"></span>
+        <span class="flake"></span>
+        <span class="flake"></span>
+      </div>
+      <div class="container hero-inner">
+        <span class="eyebrow" id="heroEyebrow">Winter Snow Removal &middot; Elgin, IL Area</span>
+        <h1 id="heroTitle">Winter Snow Handled So Your Mornings Stay Simple.</h1>
+        <p id="heroLead">Family owned and operated for residential and commercial properties across the Elgin, IL area. Free estimates, prompt communication, and a crew that takes the stress out of outdoor upkeep year-round.</p>
+        <div class="btn-row">
+          <a class="btn btn-cta" href="tel:+18475538069">Call (847) 553-8069</a>
+          <a class="btn btn-outline" href="#timeline">See the Saturday-Back Timeline</a>
         </div>
-        <div class="rating-emblem" aria-label="Family owned in Elgin"><div class="emblem-label">Family Owned</div><div class="emblem-sub">Elgin, IL<br>Reliable, on-time, clean yard every visit</div></div>
       </div>
     </section>
 
-    <section id="services">
+    <section id="ethos" class="beat">
       <div class="container">
-        <div class="menu-head">
-          <h2>8-Point Turf &amp; Property Menu</h2>
-          <div class="seg-toggle" role="group" aria-label="Filter by property type">
-            <button class="seg-btn active" type="button" data-prop="all">All (8)</button>
-            <button class="seg-btn" type="button" data-prop="res">Residential</button>
-            <button class="seg-btn" type="button" data-prop="com">Commercial</button>
-          </div>
-        </div>
+        <p class="kicker">Beat 02 &middot; Why Neighbors Stay</p>
+        <h2>Family-Owned Reliability Every Visit.</h2>
+        <p class="intro">Consistent themes echoed by long-term Elgin-area residential and commercial customers. Tap any card to expand.</p>
 
-        <div class="checklist" id="checklist">
-          <div class="check-item" data-types="res com">
-            <span class="check-mark" aria-hidden="true">&#10003;</span>
-            <div>
-              <h3>Spring Cleanup</h3>
-              <p>Early-season leaf, twig, and debris clearing so turf greens up cleanly.</p>
-              <span class="scope-mini">Residential &amp; Commercial</span>
+        <div class="theme-grid">
+          <details class="theme-card reveal">
+            <summary class="theme-trigger">
+              <span class="theme-title">Reliable &amp; On-Time</span>
+              <span class="theme-summary">Shows up when expected and communicates clearly.</span>
+              <span class="theme-hint">Tap to expand</span>
+            </summary>
+            <div class="theme-detail">
+              Prompt communication and dependable scheduling help take the stress out of managing your yard or commercial lot through changing Illinois weather.
             </div>
+          </details>
+
+          <details class="theme-card reveal">
+            <summary class="theme-trigger">
+              <span class="theme-title">Clean Yard Every Visit</span>
+              <span class="theme-summary">Trimming, edging, and cleanup finished neatly.</span>
+              <span class="theme-hint">Tap to expand</span>
+            </summary>
+            <div class="theme-detail">
+              From mowing and edging to blowing off hard surfaces, the property is left looking tidy before the crew pulls away.
+            </div>
+          </details>
+
+          <details class="theme-card reveal">
+            <summary class="theme-trigger">
+              <span class="theme-title">Fair Pricing &amp; Free Estimates</span>
+              <span class="theme-summary">Straightforward quotes for homes and businesses.</span>
+              <span class="theme-hint">Tap to expand</span>
+            </summary>
+            <div class="theme-detail">
+              Call directly to walk through what your property needs and get a fair, no-obligation estimate tailored to residential or commercial upkeep.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="beat alt">
+      <div class="container">
+        <p class="kicker">Beat 03 &middot; Interactive Timeline</p>
+        <h2>How You Get Your Saturdays Back.</h2>
+        <p class="intro">Step through a full year with one family-owned crew handling both winter snow and warm-season lawn care.</p>
+
+        <div class="timeline-box reveal">
+          <div class="timeline-steps" role="tablist" aria-label="Year-round timeline">
+            <button type="button" class="tl-btn" role="tab" aria-selected="true" data-step="0">1. Winter Snow</button>
+            <button type="button" class="tl-btn" role="tab" aria-selected="false" data-step="1">2. Spring Opener</button>
+            <button type="button" class="tl-btn" role="tab" aria-selected="false" data-step="2">3. Weekly Care</button>
+            <button type="button" class="tl-btn" role="tab" aria-selected="false" data-step="3">4. Fall Wrap-Up</button>
           </div>
-          <div class="check-item" data-types="res com">
-            <span class="check-mark" aria-hidden="true">&#10003;</span>
-            <div>
-              <h3>Fall Cleanup</h3>
-              <p>Thorough end-of-season leaf removal and yard prep before winter.</p>
-              <span class="scope-mini">Residential &amp; Commercial</span>
-            </div>
-          </div>
-          <div class="check-item" data-types="res com">
-            <span class="check-mark" aria-hidden="true">&#10003;</span>
-            <div>
-              <h3>Lawn Mowing</h3>
-              <p>Consistent weekly mowing with crisp lines across homes and business lots.</p>
-              <span class="scope-mini">Residential &amp; Commercial</span>
-            </div>
-          </div>
-          <div class="check-item" data-types="res com">
-            <span class="check-mark" aria-hidden="true">&#10003;</span>
-            <div>
-              <h3>Trimming</h3>
-              <p>Clean detail trimming along driveways, walks, beds, and fence lines.</p>
-              <span class="scope-mini">Residential &amp; Commercial</span>
-            </div>
-          </div>
-          <div class="check-item" data-types="res com">
-            <span class="check-mark" aria-hidden="true">&#10003;</span>
-            <div>
-              <h3>Mulch Installation</h3>
-              <p>Fresh mulch beds for sharp curb appeal and better moisture retention.</p>
-              <span class="scope-mini">Residential &amp; Commercial</span>
-            </div>
-          </div>
-          <div class="check-item" data-types="res">
-            <span class="check-mark" aria-hidden="true">&#10003;</span>
-            <div>
-              <h3>Sod Installation</h3>
-              <p>New sod to patch bare areas or establish an even lawn quickly.</p>
-              <span class="scope-mini">Residential Focus</span>
-            </div>
-          </div>
-          <div class="check-item" data-types="res com">
-            <span class="check-mark" aria-hidden="true">&#10003;</span>
-            <div>
-              <h3>Fertilizer</h3>
-              <p>Balanced nutrient applications for thicker, healthier grass.</p>
-              <span class="scope-mini">Residential &amp; Commercial</span>
-            </div>
-          </div>
-          <div class="check-item" data-types="res com">
-            <span class="check-mark" aria-hidden="true">&#10003;</span>
-            <div>
-              <h3>Aeration</h3>
-              <p>Core aeration to relieve soil compaction and strengthen roots.</p>
-              <span class="scope-mini">Residential &amp; Commercial</span>
-            </div>
+          <div class="tl-panel" id="tlPanel" role="tabpanel">
+            <h3>Winter Snow Removal</h3>
+            <p>Stay ahead of snowfalls on your driveway or commercial lot without giving up your mornings to shoveling. One call sets up your seasonal plan.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="info-band" id="areas">
-      <div class="container info-flex">
-        <div>
-          <h2 style="margin-bottom:0.3rem;">Local Family-Owned Coverage</h2>
-          <p style="margin:0; color:var(--muted);">Serving homes and commercial sites with great character and reliable follow-through.</p>
-        </div>
-        <div class="town-row">
-          <span class="town-tag">Elgin, IL</span>
+    <section id="services" class="beat">
+      <div class="container">
+        <p class="kicker">Beat 04 &middot; Full Service List</p>
+        <h2>Residential &amp; Commercial Care, All Year.</h2>
+        <div class="svc-split">
+          <article class="svc-card is-highlighted reveal" data-season-card="winter">
+            <h3>Winter Season</h3>
+            <ul class="svc-list">
+              <li>Snow removal (listed directory service)</li>
+              <li>Residential &amp; commercial inquiries welcome</li>
+              <li>Early booking for spring cleanups &amp; mulch</li>
+            </ul>
+            <span class="free-est">Free Estimates</span>
+          </article>
+
+          <article class="svc-card reveal" data-season-card="spring">
+            <h3>Spring, Summer &amp; Fall</h3>
+            <ul class="svc-list">
+              <li>Spring &amp; fall cleanup</li>
+              <li>Lawn mowing, trimming &amp; edging</li>
+              <li>Mulch installation &amp; sod installation</li>
+              <li>Fertilization &amp; core aeration</li>
+              <li>Planting &amp; bush / small-tree trimming</li>
+            </ul>
+            <span class="free-est">Free Estimates</span>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="estimate">
-      <div class="container est-grid">
-        <div class="call-box">
-          <h2 style="color:#FFFFFF;">Book Spring Cleanup &amp; Mulch</h2>
-          <a class="call-big" href="tel:+18475538069">(847) 553-8069</a>
-          <p style="color:#DCE6F2; margin:0;">Family owned &amp; operated. Call directly for residential or commercial lawn care quotes across Elgin.</p>
-        </div>
-        <form id="eddyForm" novalidate>
-          <div class="row-2">
-            <div class="field">
-              <label for="ed-name">Full Name</label>
-              <input id="ed-name" type="text" required placeholder="Your name">
-            </div>
-            <div class="field">
-              <label for="ed-phone">Phone</label>
-              <input id="ed-phone" type="tel" required placeholder="(847) 555-0100">
-            </div>
-          </div>
-          <div class="row-2">
-            <div class="field">
-              <label for="ed-service">Service</label>
-              <select id="ed-service">
-                <option>Spring Cleanup + Mulch</option>
-                <option>Weekly Lawn Mowing &amp; Trimming</option>
-                <option>Sod Installation</option>
-                <option>Fertilization / Aeration</option>
-                <option>Fall Cleanup</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="ed-town">Town</label>
-              <input id="ed-town" type="text" placeholder="Elgin">
-            </div>
-          </div>
-          <div class="field">
-            <label for="ed-notes">Notes</label>
-            <textarea id="ed-notes" rows="2" placeholder="Residential or commercial property details..."></textarea>
-          </div>
-          <button class="btn btn-navy" type="submit">Preview Quote Request</button>
-          <p class="tiny">Sample preview form only — no data is sent. Call <a href="tel:+18475538069">(847) 553-8069</a> directly.</p>
-          <div class="result" id="ed-result" role="status" aria-live="polite"></div>
-        </form>
+    <section id="call" class="cta-band">
+      <div class="container reveal">
+        <h2>Request a Free Estimate Today.</h2>
+        <p>Serving residential and commercial properties in the Elgin, IL area.</p>
+        <a class="btn btn-cta" href="tel:+18475538069">Tap to Call (847) 553-8069</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container foot-flex">
-      <span><strong>Eddy's Lawn Care</strong> &middot; Family Owned &middot; Elgin, IL</span>
-      <a href="tel:+18475538069">(847) 553-8069</a>
-      <span class="foot-note">Concept sample, not a client site. Preview prepared by Thomas Govens.</span>
+    <div class="container">
+      <div class="footer-disclaimer">Concept sample, not a client site. Preview prepared by Thomas Govens.</div>
+      <div>Eddy&rsquo;s Lawn Care &middot; Elgin, IL Area &middot; (847) 553-8069</div>
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var btns = document.querySelectorAll('.seg-btn');
-      var items = document.querySelectorAll('.check-item');
-      btns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          btns.forEach(function (b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          var prop = btn.getAttribute('data-prop');
-          items.forEach(function (item) {
-            var types = item.getAttribute('data-types') || '';
-            if (prop === 'all' || types.indexOf(prop) !== -1) {
-              item.classList.remove('hidden');
-            } else {
-              item.classList.add('hidden');
-            }
-          });
-        });
-      });
+  <div class="sticky-call" id="stickyCall">
+    <div class="sticky-call-info">
+      <strong>Eddy&rsquo;s Lawn Care</strong>
+      Free Estimates &middot; Elgin, IL Area
+    </div>
+    <a href="tel:+18475538069">Call (847) 553-8069</a>
+  </div>
 
-      var form = document.getElementById('eddyForm');
-      var res = document.getElementById('ed-result');
-      if (form && res) {
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          var name = (document.getElementById('ed-name').value || 'there').trim();
-          var svc = document.getElementById('ed-service').value;
-          res.textContent = 'Preview only: Thanks, ' + name + '. Your sample request for ' + svc + ' was not sent. Call (847) 553-8069.';
-          res.classList.add('show');
-        });
+  <script>
+    const SEASONAL_CONFIG = {
+      winter: {
+        eyebrow: "Winter Snow Removal \u00B7 Elgin, IL Area",
+        title: "Winter Snow Handled So Your Mornings Stay Simple.",
+        lead: "Family owned and operated for residential and commercial properties across the Elgin, IL area. Free estimates, prompt communication, and a crew that takes the stress out of outdoor upkeep year-round."
+      },
+      spring: {
+        eyebrow: "Spring & Summer Lawn Care \u00B7 Elgin, IL Area",
+        title: "Clean Stripes, Fresh Mulch & Your Saturdays Back.",
+        lead: "From spring cleanups and fresh mulch to weekly mowing, trimming, edging, fertilization, aeration, and planting—one reliable family-owned crew keeps your yard looking neat every visit."
       }
-    })();
+    };
+
+    const TIMELINE_DATA = [
+      {
+        title: "Winter Snow Removal",
+        body: "Stay ahead of snowfalls on your driveway or commercial lot without giving up your mornings to shoveling. One call sets up your seasonal plan."
+      },
+      {
+        title: "Spring Cleanup & Fresh Mulch",
+        body: "Clear out winter debris, refresh planting beds with mulch, and tackle early-season planting, sod, or bush and small-tree trimming."
+      },
+      {
+        title: "Weekly Mowing, Trimming & Edging",
+        body: "Consistent lawn care paired with fertilization and aeration when needed—leaving a clean yard every visit so your Saturday stays yours."
+      },
+      {
+        title: "Fall Cleanup & Winter Prep",
+        body: "Wrap up the growing season neatly with fall cleanup so your turf and beds head into winter ready for next spring."
+      }
+    ];
+
+    const htmlEl = document.documentElement;
+    const seasonBtns = document.querySelectorAll("[data-season-set]");
+    function setSeason(season) {
+      const cfg = SEASONAL_CONFIG[season];
+      if (!cfg) return;
+      htmlEl.setAttribute("data-season", season);
+      document.getElementById("heroEyebrow").textContent = cfg.eyebrow;
+      document.getElementById("heroTitle").textContent = cfg.title;
+      document.getElementById("heroLead").textContent = cfg.lead;
+      seasonBtns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.seasonSet === season)));
+      document.querySelectorAll("[data-season-card]").forEach(c => {
+        c.classList.toggle("is-highlighted", c.dataset.seasonCard === season);
+      });
+    }
+    seasonBtns.forEach(b => b.addEventListener("click", () => setSeason(b.dataset.seasonSet)));
+});
+
+    const tlPanel = document.getElementById("tlPanel");
+    document.querySelectorAll(".tl-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tl-btn").forEach(b => b.setAttribute("aria-selected", "false"));
+        btn.setAttribute("aria-selected", "true");
+        const d = TIMELINE_DATA[Number(btn.dataset.step)];
+        tlPanel.innerHTML = "";
+        const h3 = document.createElement("h3");
+        h3.textContent = d.title;
+        const p = document.createElement("p");
+        p.textContent = d.body;
+        tlPanel.append(h3, p);
+      });
+    });
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reveals = document.querySelectorAll(".reveal");
+    if (!reducedMotion && "IntersectionObserver" in window) {
+      htmlEl.classList.add("js-motion");
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) { e.target.classList.add("is-revealed"); obs.unobserve(e.target); }
+        });
+      }, { threshold: 0.14 });
+      reveals.forEach(el => obs.observe(el));
+      // Safety fallback so nothing stays hidden on tall mobile viewports
+      setTimeout(() => reveals.forEach(el => el.classList.add("is-revealed")), 1400);
+    } else {
+      reveals.forEach(el => el.classList.add("is-revealed"));
+    }
+
+    const fill = document.getElementById("progressFill");
+    const parallax = document.getElementById("heroParallax");
+    const stickyCall = document.getElementById("stickyCall");
+    const ethosSec = document.getElementById("ethos");
+    const railLinks = document.querySelectorAll(".rail-link");
+    const sections = Array.from(document.querySelectorAll("main > section"));
+    let ticking = false;
+    function onScroll() {
+      const y = window.scrollY;
+      const docH = document.documentElement.scrollHeight - window.innerHeight;
+      if (fill && docH > 0) fill.style.width = Math.min(100, Math.max(0, (y / docH) * 100)) + "%";
+      if (!reducedMotion && parallax && y < 650) parallax.style.transform = "translateY(" + (y * 0.12) + "px)";
+      if (htmlEl.classList.contains("js-motion") && stickyCall && ethosSec) {
+        const show = ethosSec.getBoundingClientRect().bottom < window.innerHeight * 0.5;
+        stickyCall.classList.toggle("is-visible", show);
+        stickyCall.setAttribute("aria-hidden", String(!show));
+      }
+      let activeId = sections[0].id;
+      for (const s of sections) { if (s.getBoundingClientRect().top <= 160) activeId = s.id; }
+      railLinks.forEach(l => l.classList.toggle("is-active", l.dataset.beat === activeId));
+      ticking = false;
+    }
+    window.addEventListener("scroll", () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+    onScroll();
   </script>
 </body>
 </html>
