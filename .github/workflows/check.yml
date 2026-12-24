@@ -1,0 +1,28 @@
+name: Demo checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install Playwright
+        run: |
+          pip install playwright==1.49.1
+          playwright install --with-deps chromium
+      - name: Check every demo (JS, disclaimer, noindex, canonical, tel, buttons)
+        run: python scripts/check_demos.py
+      - name: Hero screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hero-screenshots
+          path: screenshots/
+          if-no-files-found: ignore
