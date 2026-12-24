@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BarberBros Hair Studio | West Dundee, IL — Precision Cuts &amp; Fades</title>
+  <meta name="description" content="BarberBros Hair Studio at 601 W Main St, Room 3 in West Dundee, IL. Rated 5.0/5 across 159 Google reviews. Book online with Luis Murillo or Sammie Alanis, or call (224) 268-2287.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://thomasgovens.github.io/client-demos/barberbros-hair-studio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BarberBros Hair Studio — West Dundee, IL">
+  <meta property="og:description" content="5.0 stars across 159 Google reviews. Newly opened modern studio at 601 W Main St, Room 3, West Dundee. Book with Luis Murillo or Sammie Alanis.">
+  <meta property="og:url" content="https://thomasgovens.github.io/client-demos/barberbros-hair-studio/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BarberBros Hair Studio | West Dundee, IL">
+  <meta name="twitter:description" content="5.0/5 (159 reviews). Precision cuts, fades, and welcoming studio vibes in West Dundee, IL. Book on Square or call (224) 268-2287.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "additionalType": "https://schema.org/BarberShop",
+    "name": "BarberBros Hair Studio",
+    "description": "Modern barbershop and hair studio in West Dundee, IL staffed by Luis Murillo and Sammie Alanis. Good for kids, LGBTQ+ friendly, free on-site and street parking.",
+    "url": "https://thomasgovens.github.io/client-demos/barberbros-hair-studio/",
+    "sameAs": [
+      "https://squareup.com/appointments/book/C64R6DMET9RD5",
+      "https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f0fc4e6d0f3ef:0x7a6830316d60c0b3"
+    ],
+    "telephone": "+1-224-268-2287",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "601 W Main St, Room 3",
+      "addressLocality": "West Dundee",
+      "addressRegion": "IL",
+      "postalCode": "60118",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Monday",
+        "opens": "10:00",
+        "closes": "13:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "16:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "159"
+    },
+    "paymentAccepted": "CashApp, Apple Pay, Google Pay, Visa, Mastercard, American Express, Discover, JCB"
+  }
+  </script>
+  <style>
+    /* DESIGN DIRECTION PALETTE (NOT claimed business branding):
+       Modern Studio Slate #181C22, Studio Ivory #F7F8FA, Pure White #FFFFFF,
+       Brushed Steel Blue #2E4A62, Warm Copper-Amber #B86B35 */
+    :root {
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --display: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+      --slate: #181C22;
+      --slate-soft: #232933;
+      --steel: #2E4A62;
+      --copper: #B86B35;
+      --copper-hover: #9C5727;
+      --ivory: #F7F8FA;
+      --white: #FFFFFF;
+      --ink: #1E232B;
+      --muted: #525C6A;
+      --line: #DDE2EA;
+      --radius: 12px;
+      --shadow: 0 12px 30px rgba(24, 28, 34, 0.08);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--ivory);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 80px;
+    }
+    .skip-link {
+      position: absolute; left: -9999px; top: 0;
+      background: var(--slate); color: #FFFFFF;
+      padding: 0.75rem 1.25rem; z-index: 200; text-decoration: none; font-weight: 700;
+    }
+    .skip-link:focus { left: 0.5rem; top: 0.5rem; }
+    .container { width: min(1060px, 92%); margin: 0 auto; }
+
+    /* Studio Header */
+    header {
+      background: var(--slate);
+      color: #FFFFFF;
+      border-bottom: 3px solid var(--copper);
+      padding: 0.95rem 0;
+    }
+    .header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+    .wordmark {
+      text-decoration: none;
+      color: #FFFFFF;
+      font-family: var(--display);
+      font-weight: 900;
+      font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .wordmark span {
+      display: block;
+      font-family: var(--sans);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: #B7C4D4;
+      margin-top: 0.12rem;
+    }
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    /* Sticky Story Rail */
+    .progress-rail {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(247, 248, 250, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .progress-track { height: 3px; background: rgba(24, 28, 34, 0.1); }
+    .progress-fill { height: 100%; width: 0%; background: var(--copper); transition: width 0.1s linear; }
+    .rail-steps {
+      display: flex;
+      gap: 0.45rem;
+      overflow-x: auto;
+      padding: 0.45rem 0;
+      scrollbar-width: none;
+    }
+    .rail-steps::-webkit-scrollbar { display: none; }
+    .rail-link {
+      flex: 0 0 auto;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      color: var(--muted);
+      padding: 0.28rem 0.7rem;
+      border-radius: 6px;
+    }
+    .rail-link.is-active {
+      background: var(--slate);
+      color: #FFFFFF;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.76rem 1.35rem;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-decoration: none;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-copper { background: var(--copper); color: #FFFFFF; }
+    .btn-copper:hover { background: var(--copper-hover); }
+    .btn-outline-light { border-color: rgba(255, 255, 255, 0.55); color: #FFFFFF; background: transparent; }
+    .btn-outline-dark { border-color: var(--slate); color: var(--slate); background: transparent; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: linear-gradient(140deg, var(--slate) 0%, #243342 100%);
+      color: #FFFFFF;
+      padding: clamp(3rem, 7vw, 5.2rem) 0;
+      overflow: hidden;
+    }
+    .hero-accent-lines {
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(
+        -45deg,
+        transparent 0 42px,
+        rgba(184, 107, 53, 0.08) 42px 44px
+      );
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 2rem;
+      align-items: center;
+    }
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(184, 107, 53, 0.18);
+      border: 1px solid rgba(184, 107, 53, 0.55);
+      color: #F4C49F;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.34rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+      text-decoration: none;
+    }
+    .hero h1 {
+      margin: 0 0 0.9rem;
+      font-family: var(--display);
+      font-size: clamp(2.1rem, 4.7vw, 3.3rem);
+      line-height: 1.08;
+      font-weight: 900;
+    }
+    .hero-lead {
+      margin: 0 0 1.6rem;
+      font-size: 1.06rem;
+      color: #D7E0EC;
+      max-width: 56ch;
+    }
+    .hero-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.45rem;
+    }
+    .hero-card h2 {
+      margin: 0 0 0.7rem;
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #F4C49F;
+    }
+    .info-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.9rem;
+      color: #E5ECF5;
+    }
+    .info-list li {
+      padding: 0.42rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .info-list li:last-child { border-bottom: 0; }
+
+    /* Sections */
+    section.beat {
+      padding: clamp(2.6rem, 6vw, 4.2rem) 0;
+      border-bottom: 1px solid var(--line);
+    }
+    section.beat.alt { background: var(--white); }
+    .kicker {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin: 0 0 0.4rem;
+    }
+    h2.sec-title {
+      margin: 0 0 0.75rem;
+      font-family: var(--display);
+      font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+      color: var(--slate);
+      line-height: 1.18;
+    }
+    .sec-intro {
+      margin: 0 0 1.8rem;
+      max-width: 62ch;
+      color: var(--muted);
+    }
+
+    /* Verified Stat Strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .stat-box {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--copper);
+      border-radius: var(--radius);
+      padding: 1.15rem 1rem;
+      text-align: center;
+    }
+    .stat-num {
+      display: block;
+      font-family: var(--display);
+      font-size: clamp(1.75rem, 3.4vw, 2.3rem);
+      font-weight: 900;
+      color: var(--slate);
+      line-height: 1.1;
+    }
+    .stat-label {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      font-weight: 700;
+    }
+
+    /* Clickable Google Review Cards */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+    }
+    .review-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .review-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--copper);
+    }
+    .review-stars {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 0.55rem;
+    }
+    .review-quote {
+      margin: 0 0 0.9rem;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+    .review-meta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--steel);
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    /* Barbers & Interactive Picker */
+    .barber-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+    .barber-card {
+      background: var(--ivory);
+      border: 2px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.45rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+    .barber-role {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--steel);
+    }
+    .barber-card h3 {
+      margin: 0.2rem 0 0.45rem;
+      font-size: 1.35rem;
+      color: var(--slate);
+    }
+    .barber-card p { margin: 0; font-size: 0.93rem; color: var(--muted); }
+
+    /* Services Menu (Explicit TBD where prices not publicly exposed on Square) */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+    .menu-item {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .menu-item h3 {
+      margin: 0 0 0.25rem;
+      font-size: 1.05rem;
+      color: var(--slate);
+    }
+    .menu-item p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .price-tag {
+      flex: 0 0 auto;
+      background: #EDF1F6;
+      color: var(--steel);
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    /* Native Details Studio Details / FAQ (Zero-JS Compatible) */
+    .details-stack {
+      display: grid;
+      gap: 0.85rem;
+    }
+    details.studio-detail {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    summary.detail-summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 1.1rem 1.3rem;
+      font-weight: 800;
+      color: var(--slate);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    summary.detail-summary::-webkit-details-marker { display: none; }
+    summary.detail-summary::after { content: "+"; color: var(--copper); font-size: 1.2rem; }
+    details[open] summary.detail-summary::after { content: "2"; }
+    .detail-body {
+      padding: 0 1.3rem 1.15rem;
+      font-size: 0.93rem;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 0.9rem;
+    }
+
+    /* Hours & Location Band */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.3rem;
+    }
+    .visit-card {
+      background: var(--ivory);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+    }
+    .visit-card h3 { margin: 0 0 0.75rem; color: var(--slate); }
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    .hours-table td {
+      padding: 0.42rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .hours-table td:last-child { text-align: right; font-weight: 700; color: var(--slate); }
+    .hours-table tr:last-child td { border-bottom: 0; }
+
+    .pay-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.85rem;
+    }
+    .pay-chip {
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--white);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--slate);
+      color: #CBD5E2;
+      padding: 1.85rem 0;
+      text-align: center;
+      font-size: 0.82rem;
+    }
+    .footer-disclaimer {
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 0.4rem;
+    }
+
+    /* Sticky Tap-to-Book / Tap-to-Call Bar (Visible by default for Zero-JS Drive viewer) */
+    .sticky-bar {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      z-index: 60;
+      background: var(--slate);
+      color: #FFFFFF;
+      border-top: 3px solid var(--copper);
+      padding: 0.6rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.7rem;
+      transform: translateY(0);
+    }
+    .js-motion .sticky-bar {
+      transform: translateY(110%);
+      transition: transform 0.3s ease;
+    }
+    .js-motion .sticky-bar.is-visible {
+      transform: translateY(0);
+    }
+    .sticky-info { font-size: 0.8rem; line-height: 1.25; }
+    .sticky-info strong { display: block; font-size: 0.88rem; }
+    .sticky-btns { display: flex; gap: 0.5rem; }
+    .sticky-btns a {
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 0.55rem 0.9rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .sticky-book { background: var(--copper); color: #FFFFFF; }
+    .sticky-call { background: #FFFFFF; color: var(--slate); }
+
+    /* Progressive-Enhancement Reveals (100% visible when JS is blocked) */
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+    .js-motion .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .js-motion .reveal.is-revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 800px) {
+      .hero-grid, .reviews-grid, .barber-grid, .menu-grid, .visit-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js-motion .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .js-motion .sticky-bar { transition: none !important; }
+      .progress-fill, .btn, .review-card { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="container header-row">
+      <a href="#top" class="wordmark">
+        BarberBros Hair Studio
+        <span>West Dundee, Illinois &middot; 601 W Main St, Room 3</span>
+      </a>
+      <div class="header-actions">
+        <a class="btn btn-outline-light" href="tel:+12242682287">(224) 268-2287</a>
+        <a class="btn btn-copper" href="https://squareup.com/appointments/book/C64R6DMET9RD5" target="_blank" rel="noopener noreferrer">Book on Square</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="progress-rail" aria-label="Page sections">
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="container rail-steps">
+      <a class="rail-link is-active" href="#top" data-beat="top">01 Studio</a>
+      <a class="rail-link" href="#reviews" data-beat="reviews">02 Reviews</a>
+      <a class="rail-link" href="#barbers" data-beat="barbers">03 Barbers</a>
+      <a class="rail-link" href="#services" data-beat="services">04 Services</a>
+      <a class="rail-link" href="#visit" data-beat="visit">05 Visit</a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="hero-accent-lines" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <a class="rating-pill" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f0fc4e6d0f3ef:0x7a6830316d60c0b3" target="_blank" rel="noopener noreferrer">
+            5.0 / 5 Rating &middot; 159 Google Reviews
+          </a>
+          <h1>Sharp Cuts, Unrushed Detail, Welcoming Studio Vibes.</h1>
+          <p class="hero-lead">BarberBros Hair Studio is West Dundee&rsquo;s newly opened barbershop at 601 W Main St, Room 3. Book directly with Luis Murillo or Sammie Alanis for consistent fades, custom cuts, and a clean, relaxed chair experience.</p>
+          <div class="header-actions">
+            <a class="btn btn-copper" href="https://squareup.com/appointments/book/C64R6DMET9RD5" target="_blank" rel="noopener noreferrer">Book Appointment Now</a>
+            <a class="btn btn-outline-light" href="tel:+12242682287">Call (224) 268-2287</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Quick studio info">
+          <h2>Studio Snapshot</h2>
+          <ul class="info-list">
+            <li><strong>Location:</strong> 601 W Main St, Room 3, West Dundee, IL 60118</li>
+            <li><strong>Barbers:</strong> Luis Murillo &amp; Sammie Alanis</li>
+            <li><strong>Hours:</strong> Mon 10&ndash;1 &middot; Tue&ndash;Fri 10&ndash;7 &middot; Sat 9&ndash;4</li>
+            <li><strong>Parking:</strong> Free lot, on-site &amp; street parking</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="reviews" class="beat">
+      <div class="container">
+        <p class="kicker">Verified Client Reputation</p>
+        <h2 class="sec-title">5.0 Stars Across 159 Google Reviews.</h2>
+        <p class="sec-intro">Long-term regulars and first-time visitors highlight precision, patience, and a welcoming studio atmosphere. Click any card to view BarberBros Hair Studio on Google Maps.</p>
+
+        <div class="stat-strip reveal">
+          <div class="stat-box">
+            <span class="stat-num">5.0 / 5</span>
+            <span class="stat-label">Google Maps Rating</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-count-to="159">159</span>
+            <span class="stat-label">Google Reviews</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Bookable Barbers</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <a class="review-card reveal" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f0fc4e6d0f3ef:0x7a6830316d60c0b3" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="review-stars">5.0 / 5 &middot; Google Review</div>
+              <p class="review-quote">&ldquo;I&rsquo;ve been going to Luis for years, and I can honestly say he&rsquo;s one of the best barbers around. He&rsquo;s always consistent, takes his time, pays attention to the details, and somehow manages to get my haircut looking better every time.&rdquo;</p>
+            </div>
+            <div class="review-meta">
+              <span>Verified Google Reviewer</span>
+              <span>2 months ago &rarr;</span>
+            </div>
+          </a>
+
+          <a class="review-card reveal" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f0fc4e6d0f3ef:0x7a6830316d60c0b3" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="review-stars">5.0 / 5 &middot; Google Review</div>
+              <p class="review-quote">&ldquo;Been going to Luis for years, and the quality and consistency have always been there. He takes pride in his work, pays attention to detail, works with you, and makes sure you leave looking right every time.&rdquo;</p>
+            </div>
+            <div class="review-meta">
+              <span>Verified Google Reviewer</span>
+              <span>a month ago &rarr;</span>
+            </div>
+          </a>
+
+          <a class="review-card reveal" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f0fc4e6d0f3ef:0x7a6830316d60c0b3" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="review-stars">5.0 / 5 &middot; Google Review</div>
+              <p class="review-quote">&ldquo;Drove 40 min to try a new barbershop name barberBros, schedule with Luis &amp; all I can say is he really understood every single detail I was worried about with my hair since my hair is not easy! Really good shop vibes also!&rdquo;</p>
+            </div>
+            <div class="review-meta">
+              <span>Verified Google Reviewer</span>
+              <span>2 months ago &rarr;</span>
+            </div>
+          </a>
+
+          <a class="review-card reveal" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f0fc4e6d0f3ef:0x7a6830316d60c0b3" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="review-stars">5.0 / 5 &middot; Google Review</div>
+              <p class="review-quote">&ldquo;Super professional, 10/10 service, have had hundreds of bad haircuts but this guy knows all the aspects of cutting hair, highly recommend barber bros.&rdquo;</p>
+            </div>
+            <div class="review-meta">
+              <span>Verified Google Reviewer</span>
+              <span>2 months ago &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="barbers" class="beat alt">
+      <div class="container">
+        <p class="kicker">Meet the Team</p>
+        <h2 class="sec-title">Book Directly With Your Barber.</h2>
+        <p class="sec-intro">Choose your barber and pick an open time directly through the studio&rsquo;s live Square booking calendar.</p>
+
+        <div class="barber-grid">
+          <article class="barber-card reveal">
+            <div>
+              <span class="barber-role">Barber &amp; Studio Lead</span>
+              <h3>Luis Murillo</h3>
+              <p>Praised by multi-year clients for clean drop fades, modern mullets, careful consultation on tricky hair textures, and calm, patient cuts for kids and families.</p>
+            </div>
+            <div>
+              <a class="btn btn-copper" href="https://squareup.com/appointments/book/C64R6DMET9RD5" target="_blank" rel="noopener noreferrer">Book With Luis on Square</a>
+            </div>
+          </article>
+
+          <article class="barber-card reveal">
+            <div>
+              <span class="barber-role">Barber</span>
+              <h3>Sammie Alanis</h3>
+              <p>Available on the BarberBros Hair Studio Square calendar for appointments across Tuesday through Saturday and Monday studio hours.</p>
+            </div>
+            <div>
+              <a class="btn btn-copper" href="https://squareup.com/appointments/book/C64R6DMET9RD5" target="_blank" rel="noopener noreferrer">Book With Sammie on Square</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="beat">
+      <div class="container">
+        <p class="kicker">Services &amp; Pricing</p>
+        <h2 class="sec-title">Tailored Cuts, Zero Rushing.</h2>
+        <p class="sec-intro">Live service pricing is displayed inside the Square booking menu when selecting your barber and time slot (listed as TBD here until confirmed directly).</p>
+
+        <div class="menu-grid">
+          <article class="menu-item reveal">
+            <div>
+              <h3>Precision Haircuts &amp; Fades</h3>
+              <p>Custom cuts, drop fades, and clean detailing tailored to your natural hair growth.</p>
+            </div>
+            <span class="price-tag">TBD</span>
+          </article>
+
+          <article class="menu-item reveal">
+            <div>
+              <h3>Modern Styles &amp; Mullets</h3>
+              <p>Textured modern cuts and thorough consultations before the clippers ever start.</p>
+            </div>
+            <span class="price-tag">TBD</span>
+          </article>
+
+          <article class="menu-item reveal">
+            <div>
+              <h3>Kids&rsquo; Haircuts</h3>
+              <p>Good for kids&mdash;reviewers highlight a calm, warm, and patient chair experience.</p>
+            </div>
+            <span class="price-tag">TBD</span>
+          </article>
+
+          <article class="menu-item reveal">
+            <div>
+              <h3>Walk-Ins &amp; Scheduled Appointments</h3>
+              <p>Appointments recommended via Square; walk-ins accepted based on chair availability.</p>
+            </div>
+            <span class="price-tag">TBD</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="beat alt">
+      <div class="container">
+        <p class="kicker">Plan Your Visit</p>
+        <h2 class="sec-title">Hours, Parking &amp; Studio Amenities.</h2>
+        <div class="visit-grid">
+          <div class="visit-card reveal">
+            <h3>Studio Hours</h3>
+            <table class="hours-table">
+              <tr><td>Monday</td><td>10:00 AM &ndash; 1:00 PM</td></tr>
+              <tr><td>Tuesday &ndash; Friday</td><td>10:00 AM &ndash; 7:00 PM</td></tr>
+              <tr><td>Saturday</td><td>9:00 AM &ndash; 4:00 PM</td></tr>
+              <tr><td>Sunday</td><td>Closed</td></tr>
+            </table>
+          </div>
+
+          <div class="visit-card reveal">
+            <h3>Location &amp; Payments</h3>
+            <p style="margin:0 0 0.7rem;"><strong>601 W Main St, Room 3</strong><br>West Dundee, IL 60118<br>Phone: <a href="tel:+12242682287" style="color:var(--steel);font-weight:700;">(224) 268-2287</a></p>
+            <div class="header-actions" style="margin-bottom:0.8rem;">
+              <a class="btn btn-outline-dark" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f0fc4e6d0f3ef:0x7a6830316d60c0b3" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            </div>
+            <div class="pay-chips" aria-label="Accepted payment methods">
+              <span class="pay-chip">CashApp</span>
+              <span class="pay-chip">Apple Pay</span>
+              <span class="pay-chip">Google Pay</span>
+              <span class="pay-chip">Visa</span>
+              <span class="pay-chip">Mastercard</span>
+              <span class="pay-chip">Amex</span>
+              <span class="pay-chip">Discover</span>
+              <span class="pay-chip">JCB</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="details-stack" style="margin-top:1.4rem;">
+          <details class="studio-detail reveal">
+            <summary class="detail-summary">Parking &amp; Accessibility</summary>
+            <div class="detail-body">
+              Free on-site parking lot, free street parking, and a wheelchair-accessible parking lot right at 601 W Main St in West Dundee.
+            </div>
+          </details>
+          <details class="studio-detail reveal">
+            <summary class="detail-summary">Amenities &amp; Welcoming Environment</summary>
+            <div class="detail-body">
+              Good for kids, LGBTQ+ friendly, gender-neutral restroom, and beverages available on site.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-disclaimer">Concept sample, not a client site. Preview prepared by Thomas Govens.</div>
+      <div>BarberBros Hair Studio &middot; 601 W Main St, Room 3, West Dundee, IL 60118 &middot; (224) 268-2287</div>
+    </div>
+  </footer>
+
+  <div class="sticky-bar" id="stickyBar">
+    <div class="sticky-info">
+      <strong>BarberBros Hair Studio</strong>
+      West Dundee, IL &middot; 5.0/5 (159 reviews)
+    </div>
+    <div class="sticky-btns">
+      <a class="sticky-call" href="tel:+12242682287">Call</a>
+      <a class="sticky-book" href="https://squareup.com/appointments/book/C64R6DMET9RD5" target="_blank" rel="noopener noreferrer">Book Now</a>
+    </div>
+  </div>
+
+  <script>
+    const htmlEl = document.documentElement;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reveals = document.querySelectorAll(".reveal");
+
+    if (!reducedMotion && "IntersectionObserver" in window) {
+      htmlEl.classList.add("js-motion");
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add("is-revealed");
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.14 });
+      reveals.forEach(el => obs.observe(el));
+      setTimeout(() => reveals.forEach(el => el.classList.add("is-revealed")), 1400);
+
+      // Animate verified review count up from 0 only when motion is active
+      document.querySelectorAll("[data-count-to]").forEach(el => {
+        const target = Number(el.dataset.countTo);
+        const cObs = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              const start = performance.now();
+              const dur = 850;
+              function step(now) {
+                const t = Math.min(1, (now - start) / dur);
+                el.textContent = Math.round((1 - Math.pow(1 - t, 3)) * target);
+                if (t < 1) requestAnimationFrame(step);
+              }
+              requestAnimationFrame(step);
+              cObs.unobserve(el);
+            }
+          });
+        }, { threshold: 0.4 });
+        cObs.observe(el);
+      });
+    } else {
+      reveals.forEach(el => el.classList.add("is-revealed"));
+    }
+
+    const fill = document.getElementById("progressFill");
+    const stickyBar = document.getElementById("stickyBar");
+    const reviewsSec = document.getElementById("reviews");
+    const railLinks = document.querySelectorAll(".rail-link");
+    const sections = Array.from(document.querySelectorAll("main > section"));
+    let ticking = false;
+    function onScroll() {
+      const y = window.scrollY;
+      const docH = document.documentElement.scrollHeight - window.innerHeight;
+      if (fill && docH > 0) fill.style.width = Math.min(100, Math.max(0, (y / docH) * 100)) + "%";
+      if (htmlEl.classList.contains("js-motion") && stickyBar && reviewsSec) {
+        const show = reviewsSec.getBoundingClientRect().top < window.innerHeight * 0.65;
+        stickyBar.classList.toggle("is-visible", show);
+      }
+      let activeId = sections[0].id;
+      for (const s of sections) { if (s.getBoundingClientRect().top <= 160) activeId = s.id; }
+      railLinks.forEach(l => l.classList.toggle("is-active", l.dataset.beat === activeId));
+      ticking = false;
+    }
+    window.addEventListener("scroll", () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+    onScroll();
+  </script>
+</body>
+</html>
