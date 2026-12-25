@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CI check: every demo must load clean, carry disclaimer/noindex/canonical/tel,
+"""CI check: every demo must load clean, carry disclaimer/noindex/canonical/contact-CTA,
 and every visible button must click without a JS error. Screenshots heroes."""
 import functools, http.server, pathlib, re, sys, threading
 from playwright.sync_api import sync_playwright
@@ -26,7 +26,10 @@ def main():
                 ("disclaimer", re.escape(DISCLAIMER)),
                 ("noindex", r'name="robots"[^>]*noindex'),
                 ("canonical", rf'rel="canonical"[^>]*client-demos/{re.escape(slug)}/'),
-                ("tap-to-call", r'href="tel:\+?\d'),
+                # Contact CTA: tap-to-call, or Messenger/Facebook booking link
+                # for demos where the person declined a public phone number
+                # (e.g. glory-glassforge).
+                ("contact-cta", r'href="(?:tel:\+?\d|https://facebook\.com/[^"]+)"'),
             ]:
                 if not re.search(pat, html, re.I):
                     failures.append(f"{slug}: missing {label}")
