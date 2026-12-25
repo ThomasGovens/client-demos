@@ -665,14 +665,21 @@
       vector-effect: non-scaling-stroke;
     }
 
+    /* Draw-on reveal uses a left-to-right clip against the SVG viewBox rather
+       than pathLength + stroke-dasharray: with non-scaling-stroke, Chrome applies
+       the dash in screen px (~1462px fixed), which left a right-edge gap on wide
+       screens and a pre-trigger fragment. The clip is viewport-width agnostic. */
+    .arc-divider .arc-draw-glow,
+    .arc-divider .arc-draw-core {
+      clip-path: inset(0 calc((1 - var(--arc-progress)) * 100%) 0 0) view-box;
+    }
+
     .arc-divider .arc-draw-glow {
       fill: none;
       stroke-width: 7;
       stroke-linecap: round;
       opacity: calc(0.14 + var(--arc-progress) * 0.24);
       vector-effect: non-scaling-stroke;
-      stroke-dasharray: 1;
-      stroke-dashoffset: calc(1 - var(--arc-progress));
     }
 
     .arc-divider .arc-draw-core {
@@ -680,8 +687,6 @@
       stroke-width: 1.9;
       stroke-linecap: round;
       vector-effect: non-scaling-stroke;
-      stroke-dasharray: 1;
-      stroke-dashoffset: calc(1 - var(--arc-progress));
     }
 
     /* ==========================================================================
