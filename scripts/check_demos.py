@@ -29,7 +29,7 @@ def main():
                 # Contact CTA: tap-to-call, or Messenger/Facebook booking link
                 # for demos where the person declined a public phone number
                 # (e.g. glory-glassforge).
-                ("contact-cta", r'href="(?:tel:\+?\d|https://facebook\.com/[^"]+)"'),
+                ("contact-cta", r'href="(?:tel:\+?[\d\-() ]+|https://(?:www\.)?facebook\.com/[^"]+)"'),
             ]:
                 if not re.search(pat, html, re.I):
                     failures.append(f"{slug}: missing {label}")
