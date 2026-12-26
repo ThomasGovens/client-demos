@@ -1,115 +1,212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Cottage Sweets — Pingree Grove, IL</title>
-<meta name="description" content="Small-batch bakery in Pingree Grove, IL. Infused cheesecakes, cookies, cake pops, muffins, chocolate bars and seasonal sweets, baked fresh from our cottage kitchen.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cottage Sweets — Chocolates, Treats, Cakes &amp; Cookies in Pingree Grove, IL</title>
+<meta name="description" content="Concept sample for The Cottage Sweets in Pingree Grove, IL: small-batch chocolates, treats, cakes and cookies, with a fresh weekly menu. Thu–Fri 12–6, Sat–Sun 12–5.">
+<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://thomasgovens.github.io/client-demos/cottage-sweets/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Cottage Sweets — Pingree Grove, IL">
-<meta property="og:description" content="Small-batch bakery in Pingree Grove, IL. Infused cheesecakes, cookies, cake pops and seasonal sweets, baked fresh from our cottage kitchen.">
+<meta property="og:description" content="Cases are full, sweet friends! Weekly menu drops, Dubai treats, infused cheesecakes and cookies.">
 <meta property="og:url" content="https://thomasgovens.github.io/client-demos/cottage-sweets/">
-<meta name="twitter:card" content="summary">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Bakery","name":"The Cottage Sweets","description":"Small-batch bakery in Pingree Grove, IL making infused cheesecakes, cookies, cake pops, muffins, chocolate bars and seasonal sweets.","url":"https://thomasgovens.github.io/client-demos/cottage-sweets/","telephone":"+1-630-433-0401","address":{"@type":"PostalAddress","streetAddress":"40W885 Railroad St","addressLocality":"Pingree Grove","addressRegion":"IL","postalCode":"60140","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Thursday","Friday"],"opens":"12:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"12:00","closes":"17:00"}],"sameAs":["https://www.instagram.com/the_cottagesweets"]}
+{"@context":"https://schema.org","@type":"Bakery","name":"The Cottage Sweets","url":"https://thomasgovens.github.io/client-demos/cottage-sweets/","telephone":"+1-630-433-0401","address":{"@type":"PostalAddress","streetAddress":"40W885 Railroad St","addressLocality":"Pingree Grove","addressRegion":"IL","postalCode":"60140","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Thursday","Friday"],"opens":"12:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"12:00","closes":"17:00"}]}
 </script>
 <style>
-  :root{--pink:#e86a92;--pink-dark:#c94f78;--blue:#7fb3c8;--cream:#fff8f0;--ink:#3d2c35;--muted:#7a6470}
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.6}
-  .sprinkles{height:10px;background:repeating-linear-gradient(90deg,var(--pink) 0 18px,var(--blue) 18px 36px,#f2c14e 36px 54px,#9bc53d 54px 72px)}
-  header{text-align:center;padding:3rem 1.25rem 2rem;background:linear-gradient(180deg,#fdeef3,var(--cream))}
-  .eyebrow{letter-spacing:.25em;text-transform:uppercase;font-size:.75rem;color:var(--pink-dark);font-family:Helvetica,Arial,sans-serif;font-weight:700}
-  h1{font-size:clamp(2.4rem,8vw,4rem);line-height:1.1;margin:.5rem 0}
-  .tagline{font-style:italic;color:var(--muted);font-size:1.15rem;max-width:34rem;margin:0 auto}
-  .cta-row{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap;margin-top:1.75rem}
-  .btn{display:inline-block;padding:.8rem 1.6rem;border-radius:999px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:700;font-size:.95rem}
-  .btn-primary{background:var(--pink);color:#fff}
-  .btn-primary:active{background:var(--pink-dark)}
-  .btn-ghost{border:2px solid var(--pink);color:var(--pink-dark);background:#fff}
-  section{max-width:56rem;margin:0 auto;padding:2.5rem 1.25rem}
-  h2{text-align:center;font-size:1.9rem;margin-bottom:.5rem}
-  .sub{text-align:center;color:var(--muted);font-style:italic;margin-bottom:2rem}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
-  .card{background:#fff;border-radius:16px;padding:1.4rem;box-shadow:0 2px 10px rgba(61,44,53,.08);border-top:5px solid var(--pink)}
-  .card:nth-child(2n){border-top-color:var(--blue)}
-  .card h3{font-size:1.2rem;margin-bottom:.4rem}
-  .card p{color:var(--muted);font-size:.97rem}
-  .fav{display:inline-block;background:#fdeef3;color:var(--pink-dark);font-family:Helvetica,Arial,sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .6rem;border-radius:999px;margin-bottom:.6rem}
-  .visit{background:#fff;border-radius:20px;box-shadow:0 2px 14px rgba(61,44,53,.1);padding:2rem 1.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.75rem}
-  .visit h3{font-family:Helvetica,Arial,sans-serif;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-dark);margin-bottom:.6rem}
-  .visit a{color:var(--pink-dark);font-weight:700;text-decoration:none}
-  .hours{list-style:none}
-  .hours li{display:flex;justify-content:space-between;max-width:16rem;padding:.15rem 0;border-bottom:1px dotted #ead9e0}
-  .custom{text-align:center;background:linear-gradient(135deg,#fdeef3,#e8f3f8);border-radius:20px;padding:2.5rem 1.5rem}
-  footer{text-align:center;padding:2rem 1.25rem 3rem;color:var(--muted);font-size:.9rem}
-  footer .sample{margin-top:1rem;font-size:.78rem;font-family:Helvetica,Arial,sans-serif}
+:root{--turq:#19b8c9;--deep:#0b7f96;--ink:#173a42;--cream:#fffaf0;--pink:#ff7fae;--pinkdeep:#e7548c;--blue:#bfeef5;--choc:#5b3a29}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}
+body{margin:0;font-family:ui-rounded,"Trebuchet MS","Comic Sans MS",system-ui,sans-serif;color:var(--ink);background:var(--turq);overflow-x:hidden}
+a{color:inherit}
+.scallop{height:26px;background:radial-gradient(circle at 13px -4px,transparent 15px,var(--cream) 16px);background-size:26px 26px}
+.scallop.flip{transform:rotate(180deg)}
+.hero{position:relative;text-align:center;padding:2.6rem 1.1rem 3.4rem;background:
+ radial-gradient(circle at 12% 22%,rgba(255,255,255,.35) 0 3px,transparent 4px),
+ radial-gradient(circle at 86% 16%,rgba(255,127,174,.65) 0 4px,transparent 5px),
+ radial-gradient(circle at 78% 72%,rgba(255,255,255,.4) 0 3px,transparent 4px),
+ radial-gradient(circle at 18% 80%,rgba(255,228,94,.8) 0 4px,transparent 5px),
+ linear-gradient(180deg,#25c6d8,var(--turq) 55%,#12a3b8)}
+#sprinkles{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}.hero>*:not(#sprinkles){position:relative;z-index:1}
+.sprinkle{position:absolute;top:-4%;width:7px;height:20px;border-radius:99px;animation:drop linear forwards}
+@keyframes drop{to{transform:translateY(115vh) rotate(560deg)}}
+.house{width:min(210px,52vw);margin:0 auto;filter:drop-shadow(0 10px 0 rgba(11,127,150,.35))}
+h1{margin:.2rem 0 0;font-size:clamp(2.7rem,11vw,5.6rem);line-height:1.02;color:#fff;text-shadow:0 4px 0 var(--deep);letter-spacing:.01em}
+h1 .pink{color:#ffd3e4;text-shadow:0 4px 0 var(--pinkdeep)}
+.tag{font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:#eaffff;font-size:.8rem;margin:1rem 0}
+.hello{background:var(--cream);max-width:36rem;margin:0 auto;padding:1.5rem 1.6rem;border-radius:2rem;box-shadow:0 10px 0 rgba(11,127,150,.4);font-size:1.13rem;line-height:1.6}
+.hello strong{color:var(--pinkdeep)}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin:1.6rem 0 .4rem}
+.btn{display:inline-block;padding:.95rem 1.5rem;border-radius:999px;font-weight:800;text-decoration:none;border:3px solid #fff;cursor:pointer;font:inherit}
+.btn.solid{background:var(--pink);color:#fff;box-shadow:0 6px 0 var(--pinkdeep)}
+.btn.ghost{background:rgba(255,255,255,.16);color:#fff;box-shadow:0 6px 0 rgba(11,127,150,.55)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--pinkdeep)}
+.hours-pill{display:inline-block;background:#fff;color:var(--deep);font-weight:800;border-radius:999px;padding:.5rem 1.1rem;margin-top:1rem}
+section{padding:4rem 1.1rem}.wrap{max-width:68rem;margin:0 auto}
+.cream-sec{background:var(--cream)}
+.kicker{text-transform:uppercase;letter-spacing:.28em;font-weight:800;color:var(--pinkdeep);font-size:.78rem;text-align:center}
+h2{font-size:clamp(2rem,7vw,3.4rem);line-height:1.08;text-align:center;margin:.4rem 0 1rem;color:var(--deep)}
+.lede{text-align:center;max-width:38rem;margin:0 auto 2rem;font-size:1.12rem;line-height:1.65}
+.drop-board{background:#fff;border:4px dashed var(--pink);border-radius:2.2rem;padding:clamp(1.3rem,4vw,2.4rem);box-shadow:0 14px 0 var(--blue)}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:.8rem;margin:1.4rem 0}
+.day{border-radius:1.4rem;padding:1rem;text-align:center;background:var(--blue)}
+.day b{display:block;font-size:1.25rem;color:var(--deep)}.day span{font-weight:700}
+.day.weekend{background:#ffd3e4}.day.closed{background:#eee;color:#888}
+.cats{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1.4rem 0}
+.cat{background:#fff;border:3px solid var(--turq);color:var(--deep);border-radius:999px;padding:.65rem 1.15rem;font:inherit;font-weight:800;cursor:pointer}
+.cat[aria-selected="true"]{background:var(--turq);color:#fff}
+.treats{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.treat{background:var(--cream);border-radius:1.6rem;padding:1.3rem;border-top:10px solid var(--pink)}
+.treat:nth-child(2){border-top-color:var(--turq)}.treat:nth-child(3){border-top-color:#ffd93d}
+.treat h3{margin:.1rem 0 .5rem;font-size:1.3rem;color:var(--deep)}
+.treat p{line-height:1.6;margin:0}
+.note{text-align:center;line-height:1.65;max-width:40rem;margin:1.6rem auto 0}
+.story{background:linear-gradient(180deg,#12a3b8,var(--turq));color:#fff}
+.story h2{color:#fff}.story .kicker{color:#ffd3e4}
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.bubble{background:rgba(255,255,255,.96);color:var(--ink);border-radius:2rem;padding:1.5rem;line-height:1.65}
+.bubble h3{margin:.1rem 0 .5rem;color:var(--pinkdeep);font-size:1.3rem}
+.bubble .quote{font-size:1.35rem;font-weight:800;color:var(--deep)}
+.visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.card{background:#fff;border-radius:2rem;padding:1.5rem;box-shadow:0 10px 0 var(--blue);line-height:1.65}
+.card h3{margin:.1rem 0 .6rem;color:var(--deep);font-size:1.35rem}
+.card ul{margin:0;padding-left:1.1rem}
+footer{background:var(--deep);color:#eaffff;text-align:center;padding:2.6rem 1.1rem;line-height:1.65}
+footer .name{font-size:1.9rem;font-weight:800;color:#fff}
+.disclaimer{border:2px dashed rgba(255,255,255,.6);border-radius:1rem;padding:.7rem 1rem;max-width:38rem;margin:1rem auto 0}
+:focus-visible{outline:4px solid var(--pink);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.sprinkle{display:none}}
 </style>
-<meta name="robots" content="noindex, nofollow"></head>
+</head>
 <body>
-<div class="sprinkles"></div>
-<header>
-  <p class="eyebrow">Pingree Grove, Illinois</p>
-  <h1>The Cottage Sweets</h1>
-  <p class="tagline">A small-batch sweets shop bringing homemade comfort to Pingree Grove — baked fresh from our cottage kitchen.</p>
-  <div class="cta-row">
-    <a class="btn btn-primary" href="tel:+16304330401">Call (630) 433-0401</a>
-    <a class="btn btn-ghost" href="https://www.instagram.com/the_cottagesweets">See today's case on Instagram</a>
+<header class="hero">
+  <div id="sprinkles" aria-hidden="true"></div>
+  <svg class="house" viewBox="0 0 220 170" role="img" aria-label="A little white cottage with a pink door">
+    <path d="M20 88 L110 18 L200 88 L186 88 L110 32 L34 88 Z" fill="#0b7f96"/>
+    <rect x="42" y="86" width="136" height="72" rx="8" fill="#fffaf0"/>
+    <rect x="96" y="112" width="28" height="46" rx="13" fill="#ff7fae"/>
+    <circle cx="118" cy="136" r="3.5" fill="#fff"/>
+    <rect x="56" y="102" width="26" height="26" rx="6" fill="#bfeef5"/>
+    <rect x="138" y="102" width="26" height="26" rx="6" fill="#bfeef5"/>
+    <path d="M42 92 q11 12 22 0 q11 12 22 0 q11 12 22 0 q11 12 22 0 q11 12 22 0 q13 12 26 0" fill="none" stroke="#ff7fae" stroke-width="5" stroke-linecap="round"/>
+    <g stroke-linecap="round" stroke-width="5">
+      <line x1="62" y1="58" x2="70" y2="50" stroke="#ffd93d"/><line x1="150" y1="52" x2="158" y2="60" stroke="#ff7fae"/>
+      <line x1="104" y1="44" x2="112" y2="36" stroke="#19b8c9"/>
+    </g>
+  </svg>
+  <h1>The Cottage <span class="pink">Sweets</span></h1>
+  <p class="tag">Chocolates · Treats · Cakes · Cookies</p>
+  <p class="hello"><strong>Cases are full, sweet friends!</strong><br>
+  A little white cottage in Pingree Grove, baking small-batch sweets for our neighbors — and a fresh weekly menu that loves to sell out.</p>
+  <div class="cta">
+    <a class="btn solid" href="tel:+16304330401">Call (630) 433-0401</a>
+    <a class="btn ghost" href="#week">This week’s drop</a>
+    <button class="btn ghost" type="button" id="sprinkleBtn">Sprinkle drop ✦</button>
   </div>
+  <p><span class="hours-pill">Thu–Fri 12–6 · Sat–Sun 12–5</span></p>
 </header>
+<div class="scallop" aria-hidden="true"></div>
 
-<section>
-  <h2>Fresh from the case</h2>
-  <p class="sub">The menu rotates with the seasons — here's what neighbors keep coming back for.</p>
-  <div class="grid">
-    <div class="card"><span class="fav">Small batch</span><h3>Infused Cheesecakes</h3><p>Banana pudding, Biscoff cups and rotating flavors, made in small batches.</p></div>
-    <div class="card"><span class="fav">Rotating case</span><h3>Cookies</h3><p>Chocolate chip, monster cookies and s'mores cookies, rotating with the weekly menu.</p></div>
-    <div class="card"><h3>Cake Pops &amp; Cakes</h3><p>Cake pops, mini cakes and vanilla bean cups from the grab-and-go case.</p></div>
-    <div class="card"><span class="fav">Recurring line</span><h3>Dubai Chocolate</h3><p>Dubai chocolate bars, plus limited-run Dubai cookies and danishes.</p></div>
-    <div class="card"><h3>Muffins &amp; Treats</h3><p>Muffins, rice krispie treats, whoopie pies and grab-and-go sweets.</p></div>
-    <div class="card"><h3>Seasonal Sweets</h3><p>Holiday specials and limited bakes — follow along so you don't miss them. Rotating gluten-free items too.</p></div>
+<section class="cream-sec" id="week"><div class="wrap">
+  <p class="kicker">The weekly ritual</p>
+  <h2>This week’s goodies</h2>
+  <p class="lede">Every week brings a new menu drop on Facebook — cases packed, limited runs, and sellouts when y’all really show up. Here’s how the week pours out:</p>
+  <div class="drop-board">
+    <div class="days">
+      <div class="day"><b>Thu–Fri</b><span>12–6 PM</span></div>
+      <div class="day weekend"><b>Sat–Sun</b><span>12–5 PM</span></div>
+      <div class="day closed"><b>Mon–Wed</b><span>Closed — baking &amp; dreaming</span></div>
+    </div>
+    <div class="cats" role="tablist" aria-label="Treat categories">
+      <button class="cat" role="tab" aria-selected="true" data-panel="dubai">The Dubai line</button>
+      <button class="cat" role="tab" aria-selected="false" data-panel="cheese">Cheesecakes &amp; cups</button>
+      <button class="cat" role="tab" aria-selected="false" data-panel="cookies">Cookies &amp; more</button>
+    </div>
+    <div class="treats" id="panel-dubai">
+      <div class="treat"><h3>Dubai chocolate bars</h3><p>There since grand-opening week — the bar that started the line.</p></div>
+      <div class="treat"><h3>Dubai chocolate chip cookies</h3><p>A limited run that keeps finding its way back into the case.</p></div>
+      <div class="treat"><h3>Dubai danishes</h3><p>The line, folded into pastry. Watch the weekly menu for them.</p></div>
+    </div>
+    <div class="treats" id="panel-cheese" hidden>
+      <div class="treat"><h3>Infused cheesecakes</h3><p>Rotating flavors like classic, Biscoff, Samoa and banana pudding.</p></div>
+      <div class="treat"><h3>Mini cakes &amp; cake pops</h3><p>Individually wrapped, grab-n-go ready from the case.</p></div>
+      <div class="treat"><h3>Whoopie pies &amp; brownies</h3><p>Homemade comfort, cottage-kitchen style.</p></div>
+    </div>
+    <div class="treats" id="panel-cookies" hidden>
+      <div class="treat"><h3>S’mores treats</h3><p>S’mores cookies, stuffed s’mores, even a s’mores chocolate bar.</p></div>
+      <div class="treat"><h3>Monster cookies &amp; krispie treats</h3><p>Plus muffins, danishes and tres leches cakes in rotation.</p></div>
+      <div class="treat"><h3>Gluten-free, sometimes</h3><p>GF cookies and treats appear in the case — rotating, not a full GF menu.</p></div>
+    </div>
+    <p class="note">Flavors and prices live on the chalkboard labels in the case and change with the week — the current menu and preorders happen in the Facebook comments. No online ordering (yet!): call or message to ask about a preorder.</p>
   </div>
-</section>
+</div></section>
 
-<section>
-  <div class="custom">
-    <h2>Preorders</h2>
-    <p class="sub" style="margin-bottom:1.25rem">Holiday preorders pop up through the year — call to ask what's available and how pickup works.</p>
-    <a class="btn btn-primary" href="tel:+16304330401">Call to ask about preorders</a>
+<section class="story"><div class="wrap">
+  <p class="kicker">Our first year</p>
+  <h2>Baking for our neighbors</h2>
+  <div class="story-grid">
+    <div class="bubble"><h3>A cottage in the Heritage District</h3>
+      <p>We opened our doors in January 2026 in a white cottage house on Railroad St — long-time Pingree Grove neighbors, now baking on site every day we’re open.</p></div>
+    <div class="bubble"><h3>Susan in the kitchen</h3>
+      <p>Owner Susan Sirrieh is in the kitchen daily — the heart behind Cottage Sweets, and the hand behind the weekly menu.</p></div>
+    <div class="bubble"><p class="quote">“Life is WHAT YOU Bake it.”</p>
+      <p>— the chalkboard in the shop. Before we even officially opened, 125 cookies went out the door as a donation to a local youth organization. That’s the neighborhood we bake for.</p></div>
   </div>
-</section>
+</div></section>
+<div class="scallop flip" aria-hidden="true" style="background-color:var(--turq)"></div>
 
-<section>
-  <h2>Visit us</h2>
-  <p class="sub">Long-time Pingree Grove residents, baking for our neighbors.</p>
-  <div class="visit">
-    <div>
-      <h3>Find us</h3>
-      <p>40W885 Railroad St<br>Pingree Grove, IL 60140</p>
-      <p style="margin-top:.5rem"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Cottage+Sweets+40W885+Railroad+St+Pingree+Grove+IL">Get directions</a></p>
-    </div>
-    <div>
-      <h3>Hours</h3>
-      <ul class="hours">
-        <li><span>Thu – Fri</span><span>12 – 6 PM</span></li>
-        <li><span>Sat – Sun</span><span>12 – 5 PM</span></li>
-        <li><span>Mon – Wed</span><span>Closed</span></li>
-      </ul>
-      <p style="margin-top:.5rem;font-size:.9rem">Fall &amp; winter hours — hours change with the season, so check Facebook for holiday hours.</p>
-    </div>
-    <div>
-      <h3>Say hello</h3>
-      <p><a href="tel:+16304330401">(630) 433-0401</a></p>
-      <p><a href="https://www.instagram.com/the_cottagesweets">@the_cottagesweets</a></p>
-    </div>
+<section class="cream-sec" id="visit"><div class="wrap">
+  <p class="kicker">Come say hi</p>
+  <h2>Find the cottage</h2>
+  <div class="visit-grid">
+    <div class="card"><h3>Hours</h3><ul>
+      <li>Thursday–Friday: 12–6 PM</li><li>Saturday–Sunday: 12–5 PM</li><li>Monday–Wednesday: closed</li>
+      <li>Hours change with the seasons — check Facebook for holiday hours.</li></ul></div>
+    <div class="card"><h3>Where</h3><p>40W885 Railroad St<br>Pingree Grove, IL 60140</p>
+      <p>Look for the light-blue sign with the sprinkles.</p></div>
+    <div class="card"><h3>Preorders</h3>
+      <p><a href="tel:+16304330401"><strong>(630) 433-0401</strong></a></p>
+      <p>Holiday preorders and weekly-menu questions happen on Facebook and by phone — ask us what’s possible this week.</p></div>
   </div>
-</section>
+</div></section>
 
 <footer>
-  <p>The Cottage Sweets · 40W885 Railroad St, Pingree Grove, IL · (630) 433-0401</p>
-  <p class="sample">Sample homepage concept prepared for The Cottage Sweets — details to be confirmed by the owner.</p>
+  <p class="name">The Cottage Sweets</p>
+  <p>40W885 Railroad St, Pingree Grove, IL 60140 · <a href="tel:+16304330401">(630) 433-0401</a><br>
+  Weekly menu &amp; preorders on Facebook — search “The Cottage Sweets.”</p>
+  <p class="disclaimer">Concept sample, not a client site. Preview prepared by Thomas Govens.</p>
 </footer>
-<div class="sprinkles"></div>
-<footer style="text-align:center;padding:16px;font-size:13px;opacity:.75">Concept sample, not a client site. Preview prepared by Thomas Govens.</footer></body>
+<script>
+(function(){
+  var colors=['#ff7fae','#ffd93d','#ffffff','#7ee08a','#5ec8e6'];
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function sprinkleDrop(n){
+    if(reduced) return;
+    var box=document.getElementById('sprinkles');
+    for(var i=0;i<n;i++){
+      var s=document.createElement('span'); s.className='sprinkle';
+      s.style.left=(Math.random()*100)+'%';
+      s.style.background=colors[i%colors.length];
+      s.style.animationDuration=(1.6+Math.random()*1.8)+'s';
+      s.style.animationDelay=(Math.random()*0.7)+'s';
+      s.style.transform='rotate('+(Math.random()*180)+'deg)';
+      box.appendChild(s);
+      (function(el){setTimeout(function(){el.remove();},4600);})(s);
+    }
+  }
+  document.getElementById('sprinkleBtn').addEventListener('click',function(){sprinkleDrop(70);});
+  sprinkleDrop(46);
+  var cats=document.querySelectorAll('.cat');
+  cats.forEach(function(cat){
+    cat.addEventListener('click',function(){
+      cats.forEach(function(c){c.setAttribute('aria-selected','false');
+        document.getElementById('panel-'+c.dataset.panel).hidden=true;});
+      cat.setAttribute('aria-selected','true');
+      document.getElementById('panel-'+cat.dataset.panel).hidden=false;
+      sprinkleDrop(18);
+    });
+  });
+})();
+</script>
+</body>
 </html>
