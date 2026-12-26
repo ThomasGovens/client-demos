@@ -27,9 +27,7 @@ a{color:inherit}
  radial-gradient(circle at 78% 72%,rgba(255,255,255,.4) 0 3px,transparent 4px),
  radial-gradient(circle at 18% 80%,rgba(255,228,94,.8) 0 4px,transparent 5px),
  linear-gradient(180deg,#25c6d8,var(--turq) 55%,#12a3b8)}
-#sprinkles{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}.hero>*:not(#sprinkles){position:relative;z-index:1}
-.sprinkle{position:absolute;top:-4%;width:7px;height:20px;border-radius:99px;animation:drop linear forwards}
-@keyframes drop{to{transform:translateY(115vh) rotate(560deg)}}
+#sprinkles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}.hero>*:not(#sprinkles){position:relative;z-index:1}
 .house{width:min(210px,52vw);margin:0 auto;filter:drop-shadow(0 10px 0 rgba(11,127,150,.35))}
 h1{margin:.2rem 0 0;font-size:clamp(2.7rem,11vw,5.6rem);line-height:1.02;color:#fff;text-shadow:0 4px 0 var(--deep);letter-spacing:.01em}
 h1 .pink{color:#ffd3e4;text-shadow:0 4px 0 var(--pinkdeep)}
@@ -75,12 +73,12 @@ footer{background:var(--deep);color:#eaffff;text-align:center;padding:2.6rem 1.1
 footer .name{font-size:1.9rem;font-weight:800;color:#fff}
 .disclaimer{border:2px dashed rgba(255,255,255,.6);border-radius:1rem;padding:.7rem 1rem;max-width:38rem;margin:1rem auto 0}
 :focus-visible{outline:4px solid var(--pink);outline-offset:3px}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.sprinkle{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header class="hero">
-  <div id="sprinkles" aria-hidden="true"></div>
+  <canvas id="sprinkles" aria-hidden="true"></canvas>
   <svg class="house" viewBox="0 0 220 170" role="img" aria-label="A little white cottage with a pink door">
     <path d="M20 88 L110 18 L200 88 L186 88 L110 32 L34 88 Z" fill="#0b7f96"/>
     <rect x="42" y="86" width="136" height="72" rx="8" fill="#fffaf0"/>
@@ -178,24 +176,299 @@ footer .name{font-size:1.9rem;font-weight:800;color:#fff}
 </footer>
 <script>
 (function(){
+  /* Sprinkle physics: gravity + bounce, collisions with the house roof
+     (slope segments from the SVG geometry) and the headline letters
+     (per-character boxes measured with Range), then a persistent pile
+     along the bottom of the header, tracked as a heightmap. */
+  var hero=document.querySelector('.hero');
+  var canvas=document.getElementById('sprinkles');
+  var ctx=canvas.getContext('2d');
   var colors=['#ff7fae','#ffd93d','#ffffff','#7ee08a','#5ec8e6'];
   var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function sprinkleDrop(n){
-    if(reduced) return;
-    var box=document.getElementById('sprinkles');
-    for(var i=0;i<n;i++){
-      var s=document.createElement('span'); s.className='sprinkle';
-      s.style.left=(Math.random()*100)+'%';
-      s.style.background=colors[i%colors.length];
-      s.style.animationDuration=(1.6+Math.random()*1.8)+'s';
-      s.style.animationDelay=(Math.random()*0.7)+'s';
-      s.style.transform='rotate('+(Math.random()*180)+'deg)';
-      box.appendChild(s);
-      (function(el){setTimeout(function(){el.remove();},4600);})(s);
+  var GRAV=980, RADIUS=4.5, COL_W=9, PILE_MAX=30, MAX_PARTICLES=540;
+  var W=0,H=0,segments=[],letters=[],particles=[],pileCols=[];
+  var running=false,lastTs=0,onScreen=true,seeded=false;
+
+  function pileHeightAt(x){
+    var c=Math.max(0,Math.min(pileCols.length-1,Math.floor(x/COL_W)));
+    return pileCols[c]||0;
+  }
+  function computeColliders(){
+    var hr=hero.getBoundingClientRect();
+    segments=[];letters=[];
+    var house=hero.querySelector('.house');
+    if(house){
+      var r=house.getBoundingClientRect();
+      var sx=r.width/220, sy=r.height/170, ox=r.left-hr.left, oy=r.top-hr.top;
+      function pt(x,y){return{x:ox+x*sx,y:oy+y*sy};}
+      /* Outer roof slopes of the cottage SVG (viewBox coords). */
+      segments.push({a:pt(14,90),b:pt(110,14)});
+      segments.push({a:pt(110,14),b:pt(206,90)});
+    }
+    var h1=hero.querySelector('h1');
+    if(h1){
+      var fontSize=parseFloat(window.getComputedStyle(h1).fontSize)||48;
+      var walker=document.createTreeWalker(h1,NodeFilter.SHOW_TEXT);
+      var node;
+      while((node=walker.nextNode())){
+        for(var i=0;i<node.textContent.length;i++){
+          var ch=node.textContent[i];
+          if(ch===' '||ch==='\n') continue;
+          var range=document.createRange();
+          range.setStart(node,i);range.setEnd(node,i+1);
+          var rect=range.getBoundingClientRect();
+          if(!rect.width) continue;
+          /* Range boxes share one line height; inset the top for
+             x-height letters so sprinkles rest on the glyph, not the line. */
+          var inset=fontSize*0.30;
+          if('aceimnorsuvwxz'.indexOf(ch)>-1) inset=fontSize*0.52;
+          else if(ch==='t') inset=fontSize*0.38;
+          letters.push({x1:rect.left-hr.left,x2:rect.right-hr.left,
+                        top:rect.top-hr.top+inset});
+        }
+      }
     }
   }
+  function rebuildPile(){
+    var old=pileCols, oldW=old.length*COL_W;
+    pileCols=[];
+    var n=Math.max(1,Math.ceil(W/COL_W));
+    for(var i=0;i<n;i++){
+      pileCols.push(oldW? (old[Math.min(old.length-1,Math.floor(i*COL_W/oldW*old.length))]||0) : 0);
+    }
+  }
+  function resize(){
+    var hr=hero.getBoundingClientRect();
+    var oldW=W;
+    W=hr.width;H=hr.height;
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    computeColliders();
+    rebuildPile();
+    if(oldW&&oldW!==W){
+      particles.forEach(function(p){
+        p.x=p.x*(W/oldW);
+        if(p.state==='piled') p.y=H-pileHeightAt(p.x)-RADIUS+2;
+      });
+    }
+    draw();
+  }
+  function makeSprinkle(x,y){
+    return{x:x,y:y,vx:(Math.random()-0.5)*46,vy:Math.random()*60,
+      angle:Math.random()*Math.PI,va:(Math.random()-0.5)*7,
+      len:13+Math.random()*7,color:colors[Math.floor(Math.random()*colors.length)],
+      state:'fall',delay:Math.random()*0.9,rest:0,seg:null,t:0,sVel:0,dir:1,top:0};
+  }
+  function trimParticles(){
+    while(particles.length>MAX_PARTICLES){
+      var idx=particles.findIndex(function(p){return p.state==='piled';});
+      if(idx===-1) idx=0;
+      particles.splice(idx,1); /* pile heightmap stays: the border persists */
+    }
+  }
+  function sprinkleDrop(n){
+    if(reduced){seedStaticPile(Math.round(n/2));draw();return;}
+    for(var i=0;i<n;i++){
+      particles.push(makeSprinkle(8+Math.random()*(W-16),-16-Math.random()*30));
+    }
+    trimParticles();
+    start();
+  }
+  function seedStaticPile(n){
+    for(var i=0;i<n;i++){
+      var p=makeSprinkle(8+Math.random()*(W-16),0);
+      p.angle=(Math.random()-0.5)*0.9;
+      landInPile(p);
+      particles.push(p);
+    }
+    trimParticles();
+  }
+  function landInPile(p){
+    /* If this column is full, shuffle to the lowest nearby column. */
+    if(pileHeightAt(p.x)>=PILE_MAX){
+      var bestX=p.x,bestH=pileHeightAt(p.x);
+      for(var dx=-63;dx<=63;dx+=COL_W){
+        var cx=p.x+dx;
+        if(cx<6||cx>W-6) continue;
+        if(pileHeightAt(cx)<bestH){bestH=pileHeightAt(cx);bestX=cx;}
+      }
+      p.x=bestX;
+    }
+    p.state='piled';p.vx=0;p.vy=0;p.va=0;
+    p.y=H-pileHeightAt(p.x)-RADIUS+2;
+    var half=Math.abs(Math.cos(p.angle))*p.len/2;
+    var c1=Math.max(0,Math.floor((p.x-half)/COL_W));
+    var c2=Math.min(pileCols.length-1,Math.floor((p.x+half)/COL_W));
+    for(var c=c1;c<=c2;c++){
+      pileCols[c]=Math.min(PILE_MAX,(pileCols[c]||0)+3.6);
+    }
+  }
+  function closestOnSegment(p,s){
+    var dx=s.b.x-s.a.x,dy=s.b.y-s.a.y;
+    var len2=dx*dx+dy*dy;
+    var t=len2?((p.x-s.a.x)*dx+(p.y-s.a.y)*dy)/len2:0;
+    t=Math.max(0,Math.min(1,t));
+    return{t:t,x:s.a.x+dx*t,y:s.a.y+dy*t};
+  }
+  function stepFall(p,dt){
+    var prevY=p.y;
+    p.vy+=GRAV*dt;
+    p.x+=p.vx*dt;p.y+=p.vy*dt;p.angle+=p.va*dt;
+    if(p.x<RADIUS+2){p.x=RADIUS+2;p.vx=Math.abs(p.vx)*0.5;}
+    if(p.x>W-RADIUS-2){p.x=W-RADIUS-2;p.vx=-Math.abs(p.vx)*0.5;}
+    /* House roof slopes */
+    for(var i=0;i<segments.length;i++){
+      var s=segments[i],c=closestOnSegment(p,s);
+      var nx=p.x-c.x,ny=p.y-c.y,dist=Math.hypot(nx,ny);
+      if(dist<RADIUS+1&&dist>0.001&&ny<2){
+        nx/=dist;ny/=dist;
+        if(ny>-0.25) continue; /* only land on top of the roof */
+        var vn=p.vx*nx+p.vy*ny;
+        if(vn<0){
+          if(-vn>250){ /* bounce */
+            p.vx-=(1.38)*vn*nx;p.vy-=(1.38)*vn*ny;
+            p.vx*=0.82;p.va+=(Math.random()-0.5)*6;
+            p.x=c.x+nx*(RADIUS+1);p.y=c.y+ny*(RADIUS+1);
+          }else{ /* settle onto the slope and slide down it */
+            p.state='slide';p.seg=s;p.t=c.t;
+            var tx=s.b.x-s.a.x,ty=s.b.y-s.a.y,tl=Math.hypot(tx,ty);
+            p.sVel=(p.vx*tx+p.vy*ty)/tl;
+            p.x=c.x+nx*RADIUS;p.y=c.y+ny*RADIUS;
+          }
+          return;
+        }
+      }
+    }
+    /* Headline letters */
+    if(p.vy>0){
+      for(var j=0;j<letters.length;j++){
+        var L=letters[j];
+        if(p.x>=L.x1-2&&p.x<=L.x2+2&&prevY+RADIUS<=L.top+3&&p.y+RADIUS>=L.top){
+          if(p.vy>300){
+            p.y=L.top-RADIUS;p.vy*=-0.34;p.vx+=(Math.random()-0.5)*36;
+            p.va+=(Math.random()-0.5)*8;
+          }else{
+            p.state='rest';p.top=L.top;p.y=L.top-RADIUS;p.vy=0;p.vx=0;
+            p.rest=Math.random()<0.2?2.5+Math.random()*2:0.5+Math.random()*0.7;
+            if(particles.filter(function(q){return q.state==='rest';}).length>14)p.rest=0.4;
+            p.dir=Math.random()<0.5?-1:1;
+            p.letter=L;
+          }
+          return;
+        }
+      }
+    }
+    /* Pile / header floor */
+    if(p.y+RADIUS>=H-pileHeightAt(p.x)){
+      landInPile(p);
+    }
+  }
+  function stepSlide(p,dt){
+    var s=p.seg,tx=s.b.x-s.a.x,ty=s.b.y-s.a.y,tl=Math.hypot(tx,ty);
+    tx/=tl;ty/=tl;
+    /* Gravity component along the slope, minus a little friction. */
+    p.sVel+=(GRAV*ty-Math.sign(p.sVel)*90)*dt;
+    p.t+=(p.sVel*dt)/tl;
+    p.angle+=p.va*dt;p.va*=0.98;
+    if(p.t<=0.005||p.t>=0.995){
+      var c=closestOnSegment(p,s);
+      p.state='fall';
+      p.vx=tx*p.sVel+(p.t>=0.995?36:-36);
+      p.vy=Math.max(30,ty*p.sVel);
+      p.x=c.x;p.y=c.y+2;
+      return;
+    }
+    var px=s.a.x+(s.b.x-s.a.x)*p.t,py=s.a.y+(s.b.y-s.a.y)*p.t;
+    var nx=-ty,ny=tx;
+    if(ny>0){nx=-nx;ny=-ny;}
+    p.x=px+nx*RADIUS;p.y=py+ny*RADIUS;
+  }
+  function stepRest(p,dt){
+    p.rest-=dt;
+    var target=Math.round(p.angle/Math.PI)*Math.PI;
+    p.angle+=(target-p.angle)*Math.min(1,dt*7);
+    if(p.rest<=0){p.state='letterSlide';}
+  }
+  function stepLetterSlide(p,dt){
+    p.x+=p.dir*120*dt;
+    p.angle+=p.dir*dt*2.4;
+    var L=p.letter;
+    if(!L||p.x<L.x1-4||p.x>L.x2+4){
+      p.state='fall';p.vx=p.dir*46;p.vy=10;
+    }
+  }
+  function update(dt){
+    var steps=2,sdt=dt/steps;
+    for(var k=0;k<steps;k++){
+      particles.forEach(function(p){
+        if(p.delay>0){p.delay-=sdt;return;}
+        if(p.state==='fall')stepFall(p,sdt);
+        else if(p.state==='slide')stepSlide(p,sdt);
+        else if(p.state==='rest')stepRest(p,sdt);
+        else if(p.state==='letterSlide')stepLetterSlide(p,sdt);
+      });
+    }
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    ctx.lineCap='round';
+    particles.forEach(function(p){
+      if(p.delay>0)return;
+      var dx=Math.cos(p.angle)*p.len/2,dy=Math.sin(p.angle)*p.len/2;
+      ctx.strokeStyle=p.color;ctx.lineWidth=6.5;
+      ctx.beginPath();
+      ctx.moveTo(p.x-dx,p.y-dy);
+      ctx.lineTo(p.x+dx,p.y+dy);
+      ctx.stroke();
+    });
+  }
+  function anyMoving(){
+    return particles.some(function(p){return p.state!=='piled';});
+  }
+  function loop(ts){
+    if(!running)return;
+    var dt=Math.min(0.033,(ts-lastTs)/1000||0.016);
+    lastTs=ts;
+    update(dt);draw();
+    if(anyMoving()&&onScreen&&!document.hidden){
+      requestAnimationFrame(loop);
+    }else{
+      running=false;draw();
+    }
+  }
+  function start(){
+    if(reduced||running||!onScreen||document.hidden)return;
+    running=true;lastTs=performance.now();
+    requestAnimationFrame(loop);
+  }
+  document.addEventListener('visibilitychange',function(){
+    if(document.hidden){running=false;}else{start();}
+  });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(entries){
+      onScreen=entries[0].isIntersecting;
+      if(onScreen)start();else running=false;
+    }).observe(hero);
+  }
+  var resizeTimer;
+  window.addEventListener('resize',function(){
+    clearTimeout(resizeTimer);
+    resizeTimer=setTimeout(resize,120);
+  });
+  resize();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(resize);
+  if(reduced){
+    /* Static sprinkle pile/border, no falling animation. */
+    seedStaticPile(Math.round(Math.max(90,Math.min(240,W/5.5))));
+    draw();
+  }else if(!seeded){
+    seeded=true;
+    var initial=Math.round(Math.max(90,Math.min(240,W/5.5)));
+    seedStaticPile(Math.round(initial*0.45)); /* base pile border */
+    sprinkleDrop(initial);
+  }
   document.getElementById('sprinkleBtn').addEventListener('click',function(){sprinkleDrop(70);});
-  sprinkleDrop(46);
   var cats=document.querySelectorAll('.cat');
   cats.forEach(function(cat){
     cat.addEventListener('click',function(){
