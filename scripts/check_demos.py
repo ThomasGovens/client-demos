@@ -1,12 +1,37 @@
 #!/usr/bin/env python3
 """CI check: every demo must load clean, carry disclaimer/noindex/canonical/contact-CTA,
-and every visible button must click without a JS error. Screenshots heroes."""
+link every social platform its copy mentions, and every visible button must click
+without a JS error. Screenshots heroes.
+
+Social rule (added after Cottage Sweets mentioned Facebook 5x, linked 0x):
+if visible copy mentions Facebook/Instagram/TikTok, the page must contain a
+real href to that platform. Schema sameAs alone does not count. A demo that
+only name-drops a platform without an account to link (e.g. review
+attribution for a business with no verified page) can opt out per platform
+with an HTML comment: <!-- social-check: exempt facebook -->"""
 import functools, http.server, pathlib, re, sys, threading
 from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHOTS = ROOT / "screenshots"
 DISCLAIMER = "Concept sample, not a client site. Preview prepared by Thomas Govens."
+SOCIALS = {"facebook": "facebook.com", "instagram": "instagram.com", "tiktok": "tiktok.com"}
+
+def social_failures(slug, html):
+    """Copy mentioning a platform must link it (the Cottage Sweets miss)."""
+    exempt = {m.lower() for m in re.findall(r"social-check:\s*exempt\s+(\w+)", html, re.I)}
+    text = re.sub(r"<(script|style)\b[^>]*>.*?</\1>", " ", html, flags=re.S | re.I)
+    text = re.sub(r"<!--.*?-->", " ", text, flags=re.S)
+    text = re.sub(r"<[^>]+>", " ", text)
+    out = []
+    for name, domain in SOCIALS.items():
+        if name in exempt:
+            continue
+        if re.search(rf"\b{name}\b", text, re.I) and not re.search(
+            rf'href="https://(?:www\.)?{re.escape(domain)}/', html, re.I
+        ):
+            out.append(f"{slug}: copy mentions {name} but no {domain} link")
+    return out
 
 def main():
     demos = sorted(p.parent.name for p in ROOT.glob("*/index.html"))
@@ -33,6 +58,7 @@ def main():
             ]:
                 if not re.search(pat, html, re.I):
                     failures.append(f"{slug}: missing {label}")
+            failures.extend(social_failures(slug, html))
             page = browser.new_page(viewport={"width": 390, "height": 844})
             errors = []
             page.on("pageerror", lambda e: errors.append(str(e)))
