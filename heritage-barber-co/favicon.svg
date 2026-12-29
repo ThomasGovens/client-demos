@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Heritage Barber Co. favicon">
+  <rect width="64" height="64" rx="14" fill="#1d2c26"/>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="none" stroke="#b88a44" stroke-width="2"/>
+  <clipPath id="stripeCorner">
+    <rect x="4" y="4" width="56" height="56" rx="10"/>
+  </clipPath>
+  <g clip-path="url(#stripeCorner)" opacity="0.9">
+    <polygon points="0,48 16,64 26,64 0,38" fill="#9e322b"/>
+    <polygon points="0,38 26,64 34,64 0,30" fill="#f4efe4"/>
+    <polygon points="0,30 34,64 44,64 0,20" fill="#243b55"/>
+  </g>
+  <text x="36" y="41" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#f4efe4">H</text>
+</svg>
