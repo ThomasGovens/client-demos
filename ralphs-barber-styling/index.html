@@ -3,30 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ralph&rsquo;s Barber &amp; Styling | Elgin, IL — Classic Neighborhood Barbershop</title>
-  <meta name="description" content="Ralph's Barber &amp; Styling at 746 W Chicago St, Elgin, IL. Rated 4.9/5 across 51 Google reviews. Experienced traditional barbering with Steve. Appointment required—call (847) 695-2228 to reserve your chair.">
   <meta name="robots" content="noindex, nofollow">
+  <title>Ralph's Barber &amp; Styling | Classic Barbershop in Elgin, IL</title>
+  <meta name="description" content="Ralph's Barber & Styling at 746 W Chicago St, Elgin, IL 60123 (Big Oak Shopping Center). Traditional barber Steve. Appointment required. Call (847) 695-2228.">
   <link rel="canonical" href="https://thomasgovens.github.io/client-demos/ralphs-barber-styling/">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ralph's Barber &amp; Styling — Elgin, IL">
-  <meta property="og:description" content="4.9 stars across 51 Google reviews. Traditional neighborhood barbershop at 746 W Chicago St, Elgin. Call (847) 695-2228 for an appointment with Steve.">
+  <meta property="og:title" content="Ralph's Barber &amp; Styling | Elgin, IL">
+  <meta property="og:description" content="Classic neighborhood barbershop in Elgin, IL. Traditional barber Steve, 4.9 stars (51 Google reviews). Appointment required: (847) 695-2228.">
   <meta property="og:url" content="https://thomasgovens.github.io/client-demos/ralphs-barber-styling/">
-  <meta property="og:locale" content="en_US">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Ralph's Barber &amp; Styling | Elgin, IL">
-  <meta name="twitter:description" content="4.9/5 (51 Google reviews). Classic cuts, lively conversation, and reasonable prices. Appointment required—call (847) 695-2228.">
+  <!--
+    Design direction note: Winter-appropriate Sanzo Wada-inspired heritage palette
+    (warm ivory #F4EFE4, deep evergreen slate #1D2C26, carmine red #9E322B, winter navy #243B55,
+    and warm ochre #B88A44). Chosen as concept art direction, not claimed official branding.
+  -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "additionalType": "https://schema.org/BarberShop",
+    "@type": "BarberShop",
     "name": "Ralph's Barber & Styling",
-    "description": "Classic neighborhood barbershop at 746 W Chicago St in Elgin, IL. Experienced traditional barbering with Steve. Appointment required; wheelchair-accessible entrance, parking lot, and restroom; good for kids.",
     "url": "https://thomasgovens.github.io/client-demos/ralphs-barber-styling/",
-    "sameAs": [
-      "https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f051a935146b3:0xa91ac9e8385df862"
-    ],
     "telephone": "+1-847-695-2228",
     "address": {
       "@type": "PostalAddress",
@@ -54,128 +50,163 @@
       "@type": "AggregateRating",
       "ratingValue": "4.9",
       "reviewCount": "51"
-    }
+    },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Wheelchair accessible entrance", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Wheelchair accessible parking lot", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Wheelchair accessible restroom", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Good for kids", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Parking lot", "value": true }
+    ]
   }
   </script>
   <style>
-    /* DESIGN DIRECTION PALETTE (NOT claimed business branding):
-       Classic Barber Navy #1C3557, Heritage Crimson #A62C2B, Soft Linen Cream #F6F5F0,
-       Crisp White #FFFFFF, Brushed Brass #B68D40, Deep Navy Ink #182230 */
     :root {
-      --serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
-      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      --navy: #1C3557;
-      --navy-deep: #12233B;
-      --crimson: #A62C2B;
-      --crimson-dark: #872120;
-      --brass: #B68D40;
-      --linen: #F6F5F0;
-      --white: #FFFFFF;
-      --ink: #182230;
-      --muted: #4D5B6E;
-      --rule: #D7D4C8;
-      --radius: 8px;
-      --shadow: 0 10px 26px rgba(18, 35, 59, 0.08);
+      /* Sanzo Wada-inspired winter heritage barbershop palette */
+      --paper: #f4efe4;
+      --paper-card: #fbf8f2;
+      --paper-deep: #e8e0cf;
+      --ink: #1d2c26;
+      --ink-soft: #43524b;
+      --carmine: #9e322b;
+      --carmine-dark: #7d2520;
+      --navy: #243b55;
+      --ochre: #b88a44;
+      --rule: rgba(29, 44, 38, 0.16);
+      --rule-strong: rgba(29, 44, 38, 0.32);
+      --serif: Georgia, "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+      --sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      --max: 1080px;
     }
 
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--paper);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
     body {
       margin: 0;
       font-family: var(--sans);
-      background: var(--linen);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(184, 138, 68, 0.11), transparent 36%),
+        radial-gradient(circle at 88% 42%, rgba(36, 59, 85, 0.06), transparent 40%),
+        var(--paper);
       color: var(--ink);
-      line-height: 1.62;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
-      padding-bottom: 80px;
     }
-    .skip-link {
-      position: absolute; left: -9999px; top: 0;
-      background: var(--navy); color: #FFFFFF;
-      padding: 0.75rem 1.25rem; z-index: 200; text-decoration: none; font-weight: 700;
-    }
-    .skip-link:focus { left: 0.5rem; top: 0.5rem; }
-    .container { width: min(1020px, 92%); margin: 0 auto; }
 
-    /* Classic Barber Pole Accent Trim */
-    .barber-trim {
-      height: 6px;
-      background: repeating-linear-gradient(
-        -45deg,
-        var(--crimson) 0 14px,
-        #FFFFFF 14px 24px,
-        var(--navy) 24px 38px,
-        #FFFFFF 38px 48px
-      );
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Top scroll reading progress bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      z-index: 80;
+      background: rgba(29, 44, 38, 0.08);
+      pointer-events: none;
+    }
+
+    .scroll-progress-bar {
+      height: 100%;
+      width: 100%;
+      transform-origin: left center;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, var(--navy) 0%, var(--carmine) 55%, var(--ochre) 100%);
+      will-change: transform;
+    }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 22px;
     }
 
     /* Header */
-    header {
-      background: var(--white);
-      border-bottom: 2px solid var(--navy);
-      padding: 1rem 0;
-    }
-    .header-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.85rem;
-    }
-    .wordmark {
-      text-decoration: none;
-      color: var(--navy-deep);
-    }
-    .wordmark-main {
-      display: block;
-      font-family: var(--serif);
-      font-size: clamp(1.3rem, 2.7vw, 1.75rem);
-      font-weight: 700;
-      line-height: 1.1;
-    }
-    .wordmark-sub {
-      display: block;
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--crimson);
-      margin-top: 0.18rem;
-    }
-
-    /* Sticky Section Rail */
-    .progress-rail {
+    .topbar {
       position: sticky;
-      top: 0;
-      z-index: 40;
-      background: rgba(246, 245, 240, 0.96);
-      backdrop-filter: blur(8px);
+      top: 4px;
+      z-index: 50;
+      background: rgba(244, 239, 228, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--rule);
     }
-    .progress-track { height: 3px; background: rgba(28, 53, 87, 0.12); }
-    .progress-fill { height: 100%; width: 0%; background: var(--crimson); transition: width 0.1s linear; }
-    .rail-steps {
+
+    .topbar-inner {
       display: flex;
-      gap: 0.45rem;
-      overflow-x: auto;
-      padding: 0.45rem 0;
-      scrollbar-width: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 62px;
     }
-    .rail-steps::-webkit-scrollbar { display: none; }
-    .rail-link {
-      flex: 0 0 auto;
-      font-size: 0.74rem;
-      font-weight: 800;
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-title {
+      font-family: var(--serif);
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+    }
+
+    .brand-loc {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      text-decoration: none;
-      color: var(--muted);
-      padding: 0.28rem 0.68rem;
-      border-radius: 999px;
+      color: var(--carmine);
+      margin-top: 2px;
     }
-    .rail-link.is-active {
-      background: var(--navy);
-      color: #FFFFFF;
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-links a.nav-text {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      transition: color 0.18s ease;
+    }
+
+    .nav-links a.nav-text:hover,
+    .nav-links a.nav-text:focus-visible {
+      color: var(--carmine);
     }
 
     /* Buttons */
@@ -183,678 +214,1051 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 0.78rem 1.38rem;
-      border-radius: var(--radius);
-      font-weight: 800;
-      font-size: 0.92rem;
-      text-decoration: none;
-      border: 2px solid transparent;
-      cursor: pointer;
-      transition: background 0.2s ease, transform 0.15s ease;
-    }
-    .btn:hover { transform: translateY(-1px); }
-    .btn-crimson { background: var(--crimson); color: #FFFFFF; }
-    .btn-crimson:hover { background: var(--crimson-dark); }
-    .btn-outline-light { border-color: rgba(255, 255, 255, 0.6); color: #FFFFFF; background: transparent; }
-    .btn-outline-navy { border-color: var(--navy); color: var(--navy); background: transparent; }
-
-    /* Hero */
-    .hero {
-      background: linear-gradient(155deg, var(--navy-deep) 0%, var(--navy) 100%);
-      color: #FFFFFF;
-      padding: clamp(3rem, 6.8vw, 5rem) 0;
-      position: relative;
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 2rem;
-      align-items: center;
-    }
-    .rating-badge {
-      display: inline-block;
-      background: rgba(182, 141, 64, 0.2);
-      border: 1px solid rgba(182, 141, 64, 0.55);
-      color: #F3DCAC;
-      font-size: 0.76rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 0.34rem 0.8rem;
-      border-radius: 999px;
-      text-decoration: none;
-      margin-bottom: 1rem;
-    }
-    .hero h1 {
-      margin: 0 0 0.9rem;
-      font-family: var(--serif);
-      font-size: clamp(2.05rem, 4.6vw, 3.2rem);
-      line-height: 1.12;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 6px;
+      border: 1.5px solid transparent;
+      font-size: 0.86rem;
       font-weight: 700;
-    }
-    .hero-lead {
-      margin: 0 0 1.55rem;
-      font-size: 1.05rem;
-      color: #DCE5F0;
-      max-width: 55ch;
-    }
-    .btn-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
-    .hero-card {
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: var(--radius);
-      padding: 1.35rem 1.45rem;
-    }
-    .hero-card h2 {
-      margin: 0 0 0.7rem;
-      font-size: 0.72rem;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
-      color: #F3DCAC;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.14s ease, background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
     }
-    .fact-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      font-size: 0.9rem;
-      color: #EAF0F7;
-    }
-    .fact-list li {
-      padding: 0.44rem 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-    .fact-list li:last-child { border-bottom: 0; }
 
-    /* Story Beats */
-    section.beat {
-      padding: clamp(2.6rem, 5.8vw, 4.2rem) 0;
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--carmine);
+      color: #fffdf9;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background: var(--carmine-dark);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--rule-strong);
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:focus-visible {
+      border-color: var(--navy);
+      color: var(--navy);
+      background: rgba(36, 59, 85, 0.05);
+    }
+
+    .btn-sm {
+      min-height: 38px;
+      padding: 0 14px;
+      font-size: 0.76rem;
+    }
+
+    /* Hero - Vintage Neighborhood Signboard */
+    .hero {
+      padding: 46px 0 58px;
       border-bottom: 1px solid var(--rule);
     }
-    section.beat.alt { background: var(--white); }
+
+    .hero-frame {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 32px;
+      align-items: center;
+      background: var(--paper-card);
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+      padding: 42px 38px;
+      box-shadow: 8px 8px 0 var(--paper-deep);
+    }
+
+    .hero-frame::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(184, 138, 68, 0.52);
+      border-radius: 5px;
+      pointer-events: none;
+    }
+
     .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       font-size: 0.74rem;
-      font-weight: 800;
-      letter-spacing: 0.15em;
+      font-weight: 700;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--crimson);
-      margin: 0 0 0.4rem;
-    }
-    h2.sec-title {
-      margin: 0 0 0.75rem;
-      font-family: var(--serif);
-      font-size: clamp(1.6rem, 3.2vw, 2.2rem);
-      color: var(--navy-deep);
-      line-height: 1.2;
-    }
-    .sec-intro {
-      margin: 0 0 1.8rem;
-      max-width: 60ch;
-      color: var(--muted);
+      color: var(--navy);
+      background: rgba(36, 59, 85, 0.08);
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 0 0 16px;
     }
 
-    /* Verified Stat Strip */
-    .stat-strip {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
-      margin-bottom: 1.9rem;
-    }
-    .stat-box {
-      background: var(--white);
-      border: 1px solid var(--rule);
-      border-top: 3px solid var(--navy);
-      border-radius: var(--radius);
-      padding: 1.15rem 1rem;
-      text-align: center;
-    }
-    .stat-num {
-      display: block;
+    .hero h1 {
       font-family: var(--serif);
-      font-size: clamp(1.75rem, 3.4vw, 2.3rem);
-      font-weight: 700;
-      color: var(--navy-deep);
-      line-height: 1.1;
-    }
-    .stat-label {
-      display: block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-top: 0.35rem;
+      font-size: clamp(2.35rem, 6.2vw, 4.3rem);
+      line-height: 1.02;
+      margin: 0;
+      color: var(--ink);
+      letter-spacing: -0.015em;
     }
 
-    /* Clickable Google Review Cards */
-    .reviews-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.2rem;
+    .hero h1 em {
+      display: block;
+      font-style: italic;
+      font-weight: 400;
+      color: var(--carmine);
+      font-size: clamp(1.75rem, 4.2vw, 2.85rem);
+      margin-top: 6px;
     }
-    .review-card {
+
+    .hero-lead {
+      margin: 18px 0 22px;
+      font-size: 1.02rem;
+      color: var(--ink-soft);
+      max-width: 520px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 0 0 22px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--rule-strong);
+      background: var(--paper);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--ochre);
+      flex-shrink: 0;
+    }
+
+    .status-dot.open {
+      background: #2b7a4b;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Right hero emblem medallion (scroll-reactive SVG rotation) */
+    .hero-seal {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      background: var(--white);
-      border: 1px solid var(--rule);
-      border-radius: var(--radius);
-      padding: 1.4rem;
-      text-decoration: none;
-      color: inherit;
-      box-shadow: var(--shadow);
-      transition: transform 0.2s ease, border-color 0.2s ease;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px 12px;
+      border-left: 1px dashed var(--rule-strong);
     }
-    .review-card:hover {
-      transform: translateY(-2px);
-      border-color: var(--crimson);
+
+    .seal-ring {
+      width: 168px;
+      height: 168px;
+      border-radius: 50%;
+      border: 2px solid var(--ink);
+      background:
+        radial-gradient(circle, #fbf8f2 58%, #e8e0cf 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      margin-bottom: 16px;
     }
-    .review-stars {
-      font-size: 0.76rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--crimson);
-      margin-bottom: 0.55rem;
+
+    .seal-ring::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border-radius: 50%;
+      border: 1px dashed var(--ochre);
     }
-    .review-quote {
-      margin: 0 0 0.9rem;
+
+    .seal-emblem {
+      width: 92px;
+      height: 92px;
+      will-change: transform;
+      transform: rotate(0deg);
+    }
+
+    .seal-rating {
       font-family: var(--serif);
-      font-size: 1rem;
+      font-size: 1.9rem;
+      font-weight: 700;
+      line-height: 1;
       color: var(--ink);
     }
-    .review-meta {
-      font-size: 0.78rem;
+
+    .seal-sub {
+      font-size: 0.76rem;
       font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
       color: var(--navy);
-      display: flex;
-      justify-content: space-between;
-      gap: 0.5rem;
+      margin-top: 6px;
     }
 
-    /* Interactive Call-Ahead Window Planner */
-    .planner {
-      background: var(--linen);
-      border: 2px solid var(--navy);
-      border-radius: var(--radius);
-      padding: clamp(1.3rem, 3vw, 1.9rem);
-    }
-    .day-chips {
+    /* Classic tri-color notch strip inside hero base */
+    .ticket-stripe {
       display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin: 0.8rem 0 1.1rem;
+      height: 8px;
+      width: 100%;
+      border-radius: 4px;
+      overflow: hidden;
+      margin-top: 26px;
     }
-    .day-btn {
-      border: 1px solid var(--rule);
-      background: var(--white);
-      color: var(--navy-deep);
-      font-family: var(--sans);
-      font-weight: 800;
-      font-size: 0.82rem;
-      padding: 0.52rem 0.95rem;
-      border-radius: 999px;
-      cursor: pointer;
-    }
-    .day-btn[aria-pressed="true"] {
-      background: var(--navy);
-      border-color: var(--navy);
-      color: #FFFFFF;
-    }
-    .planner-box {
-      background: var(--white);
-      border-left: 4px solid var(--crimson);
-      border-radius: 0 var(--radius) var(--radius) 0;
-      padding: 1.1rem 1.25rem;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .planner-box p { margin: 0; font-size: 0.94rem; font-weight: 700; max-width: 52ch; }
 
-    /* Services Menu */
-    .menu-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
+    .ticket-stripe span:nth-child(1) { flex: 1; background: var(--navy); }
+    .ticket-stripe span:nth-child(2) { flex: 0.35; background: var(--paper); }
+    .ticket-stripe span:nth-child(3) { flex: 1; background: var(--carmine); }
+    .ticket-stripe span:nth-child(4) { flex: 0.35; background: var(--paper); }
+    .ticket-stripe span:nth-child(5) { flex: 1; background: var(--ink); }
+
+    /* Scrollytelling Section Chrome */
+    .section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--rule);
     }
-    .menu-item {
-      background: var(--white);
-      border: 1px solid var(--rule);
-      border-radius: var(--radius);
-      padding: 1.2rem 1.3rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 1rem;
+
+    .section-eyebrow {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--carmine);
+      margin: 0 0 8px;
     }
-    .menu-item h3 {
-      margin: 0 0 0.25rem;
+
+    .section h2 {
       font-family: var(--serif);
-      font-size: 1.1rem;
-      color: var(--navy-deep);
+      font-size: clamp(1.85rem, 4.2vw, 2.75rem);
+      line-height: 1.08;
+      margin: 0 0 12px;
+      color: var(--ink);
     }
-    .menu-item p { margin: 0; font-size: 0.88rem; color: var(--muted); }
-    .price-tag {
-      flex: 0 0 auto;
-      background: #EAE8DF;
-      color: var(--navy-deep);
-      font-weight: 800;
-      font-size: 0.78rem;
-      padding: 0.3rem 0.65rem;
-      border-radius: 6px;
+
+    .section-intro {
+      max-width: 580px;
+      font-size: 0.98rem;
+      color: var(--ink-soft);
+      margin: 0 0 36px;
+    }
+
+    /* Living Scrollytelling Chapter Spine */
+    .story-grid {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      padding-left: 34px;
+    }
+
+    .story-grid::before {
+      content: "";
+      position: absolute;
+      left: 11px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--navy) 0%, var(--carmine) 55%, var(--ochre) 100%);
+    }
+
+    .chapter {
+      position: relative;
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 8px;
+      padding: 24px 26px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: center;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease, box-shadow 0.25s ease;
+    }
+
+    .chapter::before {
+      content: "";
+      position: absolute;
+      left: -30px;
+      top: 28px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--paper-card);
+      border: 3px solid var(--carmine);
+      box-shadow: 0 0 0 3px var(--paper);
+    }
+
+    .chapter.is-navy::before { border-color: var(--navy); }
+    .chapter.is-ochre::before { border-color: var(--ochre); }
+    .chapter.is-ink::before { border-color: var(--ink); }
+
+    /* Progressive-enhancement reveal (only hides when JS adds .js-reveal) */
+    .js-reveal .chapter {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .js-reveal .chapter.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .chapter-num {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin: 0 0 6px;
+    }
+
+    .chapter h3 {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      margin: 0 0 6px;
+      color: var(--ink);
+    }
+
+    .chapter p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      max-width: 580px;
+    }
+
+    .chapter-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--carmine);
+      background: rgba(158, 50, 43, 0.08);
+      border: 1px solid rgba(158, 50, 43, 0.24);
+      padding: 8px 12px;
+      border-radius: 4px;
       white-space: nowrap;
     }
 
-    /* Visit & Native Details */
-    .visit-grid {
+    /* Interactive Hours Ticket Switcher */
+    .hours-layout {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.25rem;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: start;
     }
-    .visit-card {
-      background: var(--linen);
-      border: 1px solid var(--rule);
-      border-radius: var(--radius);
-      padding: 1.4rem;
-    }
-    .visit-card h3 { margin: 0 0 0.75rem; font-family: var(--serif); color: var(--navy-deep); }
-    .hours-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.92rem;
-    }
-    .hours-table td {
-      padding: 0.42rem 0;
-      border-bottom: 1px solid var(--rule);
-    }
-    .hours-table td:last-child { text-align: right; font-weight: 700; color: var(--navy-deep); }
-    .hours-table tr:last-child td { border-bottom: 0; }
 
-    .details-stack { display: grid; gap: 0.85rem; margin-top: 1.35rem; }
-    details.shop-detail {
-      background: var(--linen);
-      border: 1px solid var(--rule);
-      border-radius: var(--radius);
+    .ticket-card {
+      background: var(--paper-card);
+      border: 2px solid var(--ink);
+      border-radius: 10px;
       overflow: hidden;
     }
-    summary.detail-summary {
-      list-style: none;
+
+    .ticket-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-bottom: 1px solid var(--ink);
+      background: var(--paper-deep);
+    }
+
+    .ticket-tab {
+      min-height: 48px;
+      border: none;
+      border-right: 1px solid var(--rule-strong);
+      background: transparent;
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
       cursor: pointer;
-      padding: 1.05rem 1.25rem;
-      font-weight: 800;
-      color: var(--navy-deep);
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .ticket-tab:last-child {
+      border-right: none;
+    }
+
+    .ticket-tab[aria-selected="true"] {
+      background: var(--navy);
+      color: #fffdf9;
+    }
+
+    .ticket-panel {
+      padding: 28px 26px;
+    }
+
+    .ticket-panel[hidden] {
+      display: none;
+    }
+
+    .hours-big {
+      font-family: var(--serif);
+      font-size: clamp(1.7rem, 3.6vw, 2.3rem);
+      color: var(--ink);
+      margin: 0 0 8px;
+      line-height: 1.1;
+    }
+
+    .hours-detail {
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    .address-card {
+      background: var(--ink);
+      color: var(--paper);
+      border-radius: 10px;
+      padding: 28px 26px;
+    }
+
+    .address-card .section-eyebrow {
+      color: #e6c687;
+    }
+
+    .address-card h3 {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      margin: 0 0 10px;
+      color: #fffdf9;
+    }
+
+    .address-lines {
+      margin: 0 0 18px;
+      font-size: 0.98rem;
+      color: #ded6c6;
+    }
+
+    .address-phone {
+      display: inline-block;
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      color: #fffdf9;
+      margin-bottom: 20px;
+      border-bottom: 1px solid rgba(184, 138, 68, 0.7);
+      padding-bottom: 2px;
+    }
+
+    .address-actions {
       display: flex;
-      justify-content: space-between;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .address-actions .btn-secondary {
+      color: var(--paper);
+      border-color: rgba(244, 239, 228, 0.35);
+    }
+
+    .address-actions .btn-secondary:hover,
+    .address-actions .btn-secondary:focus-visible {
+      background: rgba(244, 239, 228, 0.1);
+      color: #fffdf9;
+      border-color: #e6c687;
+    }
+
+    /* Reputation Stamp + Amenities */
+    .proof-split {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .stamp-card {
+      background: var(--paper-card);
+      border: 2px dashed var(--carmine);
+      border-radius: 10px;
+      padding: 32px 24px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
       align-items: center;
     }
-    summary.detail-summary::-webkit-details-marker { display: none; }
-    summary.detail-summary::after { content: "+"; color: var(--crimson); font-size: 1.2rem; }
-    details[open] summary.detail-summary::after { content: "2"; }
-    .detail-body {
-      padding: 0.9rem 1.25rem 1.15rem;
-      background: var(--white);
-      border-top: 1px solid var(--rule);
+
+    .stars {
+      display: inline-flex;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+
+    .stars svg {
+      width: 22px;
+      height: 22px;
+      fill: var(--ochre);
+    }
+
+    .stamp-score {
+      font-family: var(--serif);
+      font-size: 3rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .stamp-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--carmine);
+      margin-top: 8px;
+    }
+
+    .stamp-note {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      margin: 10px 0 0;
+      max-width: 280px;
+    }
+
+    .amenities-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .amenity-item {
+      background: var(--paper-card);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 18px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .amenity-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 6px;
+      background: rgba(29, 44, 38, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--navy);
+    }
+
+    .amenity-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .amenity-item strong {
+      display: block;
       font-size: 0.92rem;
-      color: var(--muted);
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .amenity-item span {
+      font-size: 0.82rem;
+      color: var(--ink-soft);
     }
 
     /* Footer */
-    footer {
-      background: var(--navy-deep);
-      color: #D0D9E4;
-      padding: 1.85rem 0;
+    .site-footer {
+      padding: 36px 0 96px;
       text-align: center;
       font-size: 0.82rem;
+      color: var(--ink-soft);
     }
-    .footer-disclaimer { font-weight: 800; color: #FFFFFF; margin-bottom: 0.4rem; }
 
-    /* Sticky Tap-to-Call Bar (Visible by default for Zero-JS Drive preview) */
-    .sticky-call {
+    .site-footer p {
+      margin: 0;
+    }
+
+    /* Mobile Sticky Action Bar */
+    .mobile-cta {
+      display: none;
       position: fixed;
-      left: 0; right: 0; bottom: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
       z-index: 60;
-      background: var(--navy-deep);
-      color: #FFFFFF;
-      border-top: 3px solid var(--crimson);
-      padding: 0.65rem 1rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      transform: translateY(0);
-    }
-    .js-motion .sticky-call {
-      transform: translateY(110%);
-      transition: transform 0.3s ease;
-    }
-    .js-motion .sticky-call.is-visible { transform: translateY(0); }
-    .sticky-info { font-size: 0.8rem; line-height: 1.25; }
-    .sticky-info strong { display: block; font-size: 0.88rem; }
-    .sticky-call a {
-      background: var(--crimson);
-      color: #FFFFFF;
-      font-weight: 800;
-      font-size: 0.85rem;
-      text-decoration: none;
-      padding: 0.6rem 1.05rem;
-      border-radius: var(--radius);
-      white-space: nowrap;
+      background: rgba(244, 239, 228, 0.97);
+      border-top: 1px solid var(--rule-strong);
+      padding: 10px 14px 12px;
+      gap: 8px;
     }
 
-    /* Progressive-Enhancement Reveals */
-    .reveal { opacity: 1; transform: none; }
-    .js-motion .reveal {
-      opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.5s ease, transform 0.5s ease;
+    .mobile-cta .btn-primary {
+      flex: 1.4;
+      min-height: 46px;
+      padding: 0 12px;
+      font-size: 0.8rem;
     }
-    .js-motion .reveal.is-revealed { opacity: 1; transform: translateY(0); }
 
-    @media (max-width: 800px) {
-      .hero-grid, .reviews-grid, .menu-grid, .visit-grid, .stat-strip { grid-template-columns: 1fr; }
+    .mobile-cta .btn-secondary {
+      flex: 0.8;
+      min-height: 46px;
+      padding: 0 10px;
+      font-size: 0.78rem;
     }
+
+    @media (max-width: 820px) {
+      .hero-frame,
+      .hours-layout,
+      .proof-split {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-seal {
+        border-left: none;
+        border-top: 1px dashed var(--rule-strong);
+        padding: 24px 0 4px;
+      }
+
+      .chapter {
+        grid-template-columns: 1fr;
+      }
+
+      .chapter-badge {
+        justify-self: start;
+      }
+    }
+
+    @media (max-width: 639px) {
+      .nav-links a.nav-text {
+        display: none;
+      }
+
+      .hero {
+        padding: 26px 0 40px;
+      }
+
+      .hero-frame {
+        padding: 28px 20px;
+        box-shadow: 5px 5px 0 var(--paper-deep);
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .section {
+        padding: 46px 0;
+      }
+
+      .amenities-list {
+        grid-template-columns: 1fr;
+      }
+
+      .ticket-tab {
+        font-size: 0.72rem;
+        padding: 0 4px;
+      }
+
+      .mobile-cta {
+        display: flex;
+      }
+    }
+
+    @media (min-width: 640px) {
+      .site-footer {
+        padding-bottom: 40px;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .js-motion .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
-      .js-motion .sticky-call { transition: none !important; }
-      .progress-fill, .btn, .review-card { transition: none !important; }
+      html {
+        scroll-behavior: auto;
+      }
+
+      .js-reveal .chapter {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+
+      .seal-emblem {
+        transform: none !important;
+      }
     }
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="barber-trim" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="progressBar"></div>
+  </div>
 
-  <header>
-    <div class="container header-row">
-      <a href="#top" class="wordmark">
-        <span class="wordmark-main">Ralph&rsquo;s Barber &amp; Styling</span>
-        <span class="wordmark-sub">746 W Chicago St &middot; Elgin, Illinois</span>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="./favicon.svg" alt="" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-title">Ralph&rsquo;s Barber &amp; Styling</span>
+          <span class="brand-loc">Elgin, Illinois</span>
+        </span>
       </a>
-      <a class="btn btn-crimson" href="tel:+18476952228">Call (847) 695-2228</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-text" href="#visit-story">The Visit</a>
+        <a class="nav-text" href="#hours">Hours</a>
+        <a class="nav-text" href="#details">Details</a>
+        <a class="btn btn-primary btn-sm" href="tel:+18476952228">Call Shop</a>
+      </nav>
     </div>
   </header>
 
-  <nav class="progress-rail" aria-label="Page sections">
-    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-    <div class="container rail-steps">
-      <a class="rail-link is-active" href="#top" data-beat="top">01 Shop</a>
-      <a class="rail-link" href="#reviews" data-beat="reviews">02 Reviews</a>
-      <a class="rail-link" href="#book" data-beat="book">03 Call Ahead</a>
-      <a class="rail-link" href="#services" data-beat="services">04 Services</a>
-      <a class="rail-link" href="#visit" data-beat="visit">05 Visit</a>
-    </div>
-  </nav>
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-frame">
+          <div>
+            <p class="kicker">Classic Neighborhood Barbershop &middot; Elgin, IL</p>
+            <h1>
+              Ralph&rsquo;s
+              <em>Barber &amp; Styling</em>
+            </h1>
+            <p class="hero-lead">
+              Traditional barbering by Steve in the Big Oak Shopping Center. Appointments are required and fill up fast, so call ahead to reserve your spot.
+            </p>
+            <p class="status-pill" id="liveStatus">
+              <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+              <span id="statusText">Tue&ndash;Fri 8:00 AM&ndash;5:00 PM &middot; Sat 7:30 AM&ndash;3:00 PM</span>
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:+18476952228">Call (847) 695-2228</a>
+              <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&query=746+W+Chicago+St+Elgin+IL+60123" target="_blank" rel="noopener noreferrer">Big Oak Directions</a>
+            </div>
+            <div class="ticket-stripe" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
 
-  <main id="main">
-    <section id="top" class="hero">
-      <div class="container hero-grid">
-        <div>
-          <a class="rating-badge" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f051a935146b3:0xa91ac9e8385df862" target="_blank" rel="noopener noreferrer">
-            4.9 / 5 Rating &middot; 51 Google Reviews
-          </a>
-          <h1>Traditional Barbering, Lively Conversation &amp; a Great Cut.</h1>
-          <p class="hero-lead">Ralph&rsquo;s Barber &amp; Styling is an authentic neighborhood barbershop on West Chicago Street in Elgin. Regulars count on Steve for experienced, consistent cuts at a reasonable price&mdash;call ahead to get on his schedule.</p>
-          <div class="btn-row">
-            <a class="btn btn-crimson" href="tel:+18476952228">Call (847) 695-2228 to Book</a>
-            <a class="btn btn-outline-light" href="#reviews">Read Google Reviews</a>
+          <div class="hero-seal">
+            <div class="seal-ring" aria-hidden="true">
+              <!-- Minimal decorative vintage scissors emblem rotated smoothly on scroll -->
+              <svg class="seal-emblem" id="sealEmblem" viewBox="0 0 96 96" fill="none" stroke="#1d2c26" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="29" cy="67" r="10" stroke="#9e322b" stroke-width="3.5"/>
+                <circle cx="67" cy="67" r="10" stroke="#243b55" stroke-width="3.5"/>
+                <line x1="36" y1="60" x2="64" y2="20"/>
+                <line x1="60" y1="60" x2="32" y2="20"/>
+                <circle cx="48" cy="43" r="3.2" fill="#b88a44" stroke="none"/>
+                <line x1="48" y1="10" x2="48" y2="18" stroke="#b88a44" stroke-width="2.5"/>
+                <line x1="48" y1="78" x2="48" y2="86" stroke="#b88a44" stroke-width="2.5"/>
+              </svg>
+            </div>
+            <div class="seal-rating">4.9 / 5</div>
+            <div class="seal-sub">51 Google Reviews</div>
           </div>
         </div>
-        <aside class="hero-card" aria-label="Shop details">
-          <h2>At a Glance</h2>
-          <ul class="fact-list">
-            <li><strong>Barber:</strong> Steve (Experienced Traditional Barber)</li>
-            <li><strong>Booking:</strong> Appointment Required (Books Up Fast)</li>
-            <li><strong>Hours:</strong> Tue&ndash;Fri 8 AM &ndash; 5 PM &middot; Sat 7:30 AM &ndash; 3 PM</li>
-            <li><strong>Address:</strong> 746 W Chicago St, Elgin, IL 60123</li>
+      </div>
+    </section>
+
+    <section class="section" id="visit-story">
+      <div class="container">
+        <p class="section-eyebrow">What to Expect</p>
+        <h2>Four Steps to Steve&rsquo;s Chair</h2>
+        <p class="section-intro">
+          A straightforward, traditional neighborhood shop focused on good haircuts, easy access, and appointments that respect your time.
+        </p>
+
+        <div class="story-grid">
+          <article class="chapter">
+            <div>
+              <p class="chapter-num">Step 01 &middot; Reserve Ahead</p>
+              <h3>Call to Book Your Appointment</h3>
+              <p>Appointments are required and the calendar books up fast. Call Ralph&rsquo;s directly during shop hours to grab an open time with Steve.</p>
+            </div>
+            <a class="chapter-badge" href="tel:+18476952228">(847) 695-2228</a>
+          </article>
+
+          <article class="chapter is-navy">
+            <div>
+              <p class="chapter-num">Step 02 &middot; Easy Arrival</p>
+              <h3>Big Oak Shopping Center</h3>
+              <p>Located at 746 W Chicago St, Elgin, IL 60123 with a parking lot right outside plus a wheelchair-accessible entrance, parking, and restroom.</p>
+            </div>
+            <span class="chapter-badge">Elgin, IL 60123</span>
+          </article>
+
+          <article class="chapter is-ochre">
+            <div>
+              <p class="chapter-num">Step 03 &middot; Traditional Craft</p>
+              <h3>In the Chair with Steve</h3>
+              <p>Experienced traditional barbering in a classic neighborhood setting that welcomes both regulars and kids.</p>
+            </div>
+            <span class="chapter-badge">Good for Kids</span>
+          </article>
+
+          <article class="chapter is-ink">
+            <div>
+              <p class="chapter-num">Step 04 &middot; Current Rates</p>
+              <h3>Pricing TBD &mdash; Call for Rates</h3>
+              <p>Service prices are not published online here. Call the shop at (847) 695-2228 for current rates and availability before your visit.</p>
+            </div>
+            <span class="chapter-badge">Call for Rates</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="hours">
+      <div class="container">
+        <p class="section-eyebrow">Plan Your Visit</p>
+        <h2>Shop Hours &amp; Location</h2>
+        <p class="section-intro">
+          Tap a schedule tab below to check hours. Today&rsquo;s schedule is selected automatically.
+        </p>
+
+        <div class="hours-layout">
+          <div class="ticket-card">
+            <div class="ticket-tabs" role="tablist" aria-label="Shop schedule">
+              <button class="ticket-tab" type="button" role="tab" id="tab-weekday" aria-controls="panel-weekday" aria-selected="true" data-group="weekday">Tue&ndash;Fri</button>
+              <button class="ticket-tab" type="button" role="tab" id="tab-saturday" aria-controls="panel-saturday" aria-selected="false" data-group="saturday">Saturday</button>
+              <button class="ticket-tab" type="button" role="tab" id="tab-closed" aria-controls="panel-closed" aria-selected="false" data-group="closed">Sun&ndash;Mon</button>
+            </div>
+            <div class="ticket-panel" id="panel-weekday" role="tabpanel" aria-labelledby="tab-weekday">
+              <p class="hours-big">8:00 AM &ndash; 5:00 PM</p>
+              <p class="hours-detail">Tuesday through Friday. Appointment required; call early if you need a specific afternoon window.</p>
+            </div>
+            <div class="ticket-panel" id="panel-saturday" role="tabpanel" aria-labelledby="tab-saturday" hidden>
+              <p class="hours-big">7:30 AM &ndash; 3:00 PM</p>
+              <p class="hours-detail">Early Saturday start. Weekend appointments fill up quickly, so calling ahead is recommended.</p>
+            </div>
+            <div class="ticket-panel" id="panel-closed" role="tabpanel" aria-labelledby="tab-closed" hidden>
+              <p class="hours-big">Closed</p>
+              <p class="hours-detail">Closed Sunday and Monday. Reopens Tuesday morning at 8:00 AM.</p>
+            </div>
+          </div>
+
+          <aside class="address-card">
+            <p class="section-eyebrow">Big Oak Shopping Center</p>
+            <h3>Ralph&rsquo;s Barber &amp; Styling</h3>
+            <p class="address-lines">
+              746 W Chicago St<br>
+              Elgin, IL 60123
+            </p>
+            <a class="address-phone" href="tel:+18476952228">(847) 695-2228</a>
+            <div class="address-actions">
+              <a class="btn btn-primary" href="tel:+18476952228">Call for Appointment</a>
+              <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&query=746+W+Chicago+St+Elgin+IL+60123" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="details">
+      <div class="container">
+        <p class="section-eyebrow">Neighborhood Proof &amp; Comfort</p>
+        <h2>Reputation &amp; Shop Details</h2>
+        <p class="section-intro">
+          Verified rating and accessibility details from the shop&rsquo;s public Google listing.
+        </p>
+
+        <div class="proof-split">
+          <div class="stamp-card">
+            <div class="stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9 5.9 20.4l1.5-6.8L2.2 9l6.9-.7L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9 5.9 20.4l1.5-6.8L2.2 9l6.9-.7L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9 5.9 20.4l1.5-6.8L2.2 9l6.9-.7L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9 5.9 20.4l1.5-6.8L2.2 9l6.9-.7L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 16.9 5.9 20.4l1.5-6.8L2.2 9l6.9-.7L12 2z"/></svg>
+            </div>
+            <div class="stamp-score">4.9</div>
+            <div class="stamp-label">51 Google Reviews</div>
+            <p class="stamp-note">Rated 4.9 stars on Google in Elgin, Illinois.</p>
+          </div>
+
+          <ul class="amenities-list">
+            <li class="amenity-item">
+              <div class="amenity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <div>
+                <strong>Appointment Required</strong>
+                <span>Books up fast. Call ahead to schedule with Steve.</span>
+              </div>
+            </li>
+            <li class="amenity-item">
+              <div class="amenity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="2"/><path d="M12 6v6h5"/><path d="M9 12a5 5 0 1 0 5 5"/></svg>
+              </div>
+              <div>
+                <strong>Wheelchair Accessible</strong>
+                <span>Accessible entrance, parking lot, and restroom.</span>
+              </div>
+            </li>
+            <li class="amenity-item">
+              <div class="amenity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
+              </div>
+              <div>
+                <strong>Parking Lot On Site</strong>
+                <span>Convenient parking in Big Oak Shopping Center.</span>
+              </div>
+            </li>
+            <li class="amenity-item">
+              <div class="amenity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 14s1.2 1.5 3 1.5 3-1.5 3-1.5"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+              </div>
+              <div>
+                <strong>Good for Kids</strong>
+                <span>Welcoming neighborhood spot for family haircuts.</span>
+              </div>
+            </li>
           </ul>
-        </aside>
-      </div>
-    </section>
-
-    <section id="reviews" class="beat">
-      <div class="container">
-        <p class="kicker">Trusted by Elgin Regulars</p>
-        <h2 class="sec-title">4.9 Stars Across 51 Google Reviews.</h2>
-        <p class="sec-intro">Honest craftsmanship and a classic chair experience keep neighbors coming back. Click either card to view Ralph&rsquo;s Barber &amp; Styling on Google Maps.</p>
-
-        <div class="stat-strip reveal">
-          <div class="stat-box">
-            <span class="stat-num">4.9 / 5</span>
-            <span class="stat-label">Google Maps Rating</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-num" data-count-to="51">51</span>
-            <span class="stat-label">Google Reviews</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-num">7:30 AM</span>
-            <span class="stat-label">Saturday Opening</span>
-          </div>
-        </div>
-
-        <div class="reviews-grid">
-          <a class="review-card reveal" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f051a935146b3:0xa91ac9e8385df862" target="_blank" rel="noopener noreferrer">
-            <div>
-              <div class="review-stars">5.0 / 5 &middot; Google Review</div>
-              <p class="review-quote">&ldquo;Always can count on Steve for a great hair cut and to have a lively conversation while you&rsquo;re in the chair. Be sure to call and get on the schedule he books up so fast.&rdquo;</p>
-            </div>
-            <div class="review-meta">
-              <span>Ted Bethke</span>
-              <span>4 months ago &rarr;</span>
-            </div>
-          </a>
-
-          <a class="review-card reveal" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f051a935146b3:0xa91ac9e8385df862" target="_blank" rel="noopener noreferrer">
-            <div>
-              <div class="review-stars">5.0 / 5 &middot; Google Review</div>
-              <p class="review-quote">&ldquo;Steve is an experienced, actual barber and all around great guy. Great cut at a very reasonable price. Definitely give him a try.&rdquo;</p>
-            </div>
-            <div class="review-meta">
-              <span>Verified Google Reviewer</span>
-              <span>a year ago &rarr;</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section id="book" class="beat alt">
-      <div class="container">
-        <p class="kicker">Appointment Required</p>
-        <h2 class="sec-title">Call Ahead to Grab Your Spot.</h2>
-        <p class="sec-intro">Steve&rsquo;s chair fills up quickly, especially heading into Saturday mornings. Pick a day below to see open hours and tap to call.</p>
-
-        <div class="planner reveal">
-          <strong>Check open hours by day:</strong>
-          <div class="day-chips" role="group" aria-label="Select day of week">
-            <button type="button" class="day-btn" data-day="tue-fri" aria-pressed="true">Tue &ndash; Fri</button>
-            <button type="button" class="day-btn" data-day="sat" aria-pressed="false">Saturday</button>
-            <button type="button" class="day-btn" data-day="sun-mon" aria-pressed="false">Sun &ndash; Mon</button>
-          </div>
-          <div class="planner-box">
-            <p id="dayMessage">Tuesday through Friday: Open 8:00 AM &ndash; 5:00 PM. Call (847) 695-2228 to reserve a chair with Steve.</p>
-            <a class="btn btn-crimson" href="tel:+18476952228">Call (847) 695-2228</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="services" class="beat">
-      <div class="container">
-        <p class="kicker">Classic Barber Services</p>
-        <h2 class="sec-title">Straightforward Cuts &amp; Reasonable Prices.</h2>
-        <p class="sec-intro">Exact current rates are confirmed directly in the shop or by phone (listed as TBD here until verified).</p>
-
-        <div class="menu-grid">
-          <article class="menu-item reveal">
-            <div>
-              <h3>Classic Men&rsquo;s Haircut</h3>
-              <p>Traditional clipper and scissor barbering with careful attention to detail.</p>
-            </div>
-            <span class="price-tag">TBD</span>
-          </article>
-
-          <article class="menu-item reveal">
-            <div>
-              <h3>Styling &amp; Trim</h3>
-              <p>Consistent, clean shaping tailored to how you wear your hair every day.</p>
-            </div>
-            <span class="price-tag">TBD</span>
-          </article>
-
-          <article class="menu-item reveal">
-            <div>
-              <h3>Kids&rsquo; Haircuts</h3>
-              <p>Listed as good for kids in a friendly, welcoming neighborhood shop.</p>
-            </div>
-            <span class="price-tag">TBD</span>
-          </article>
-
-          <article class="menu-item reveal">
-            <div>
-              <h3>Scheduled Appointments</h3>
-              <p>Appointment required&mdash;call ahead to lock in your preferred weekday or Saturday slot.</p>
-            </div>
-            <span class="price-tag">Call</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="visit" class="beat alt">
-      <div class="container">
-        <p class="kicker">Hours &amp; Location</p>
-        <h2 class="sec-title">Visit Us on West Chicago Street.</h2>
-
-        <div class="visit-grid">
-          <div class="visit-card reveal">
-            <h3>Shop Hours</h3>
-            <table class="hours-table">
-              <tr><td>Monday</td><td>Closed</td></tr>
-              <tr><td>Tuesday &ndash; Friday</td><td>8:00 AM &ndash; 5:00 PM</td></tr>
-              <tr><td>Saturday</td><td>7:30 AM &ndash; 3:00 PM</td></tr>
-              <tr><td>Sunday</td><td>Closed</td></tr>
-            </table>
-          </div>
-
-          <div class="visit-card reveal">
-            <h3>Directions &amp; Contact</h3>
-            <p style="margin:0 0 0.8rem;"><strong>746 W Chicago St</strong><br>Elgin, IL 60123<br>Phone: <a href="tel:+18476952228" style="color:var(--crimson);font-weight:700;">(847) 695-2228</a></p>
-            <div class="btn-row">
-              <a class="btn btn-outline-navy" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x880f051a935146b3:0xa91ac9e8385df862" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="details-stack">
-          <details class="shop-detail reveal">
-            <summary class="detail-summary">Accessibility &amp; Parking</summary>
-            <div class="detail-body">
-              Wheelchair-accessible entrance, wheelchair-accessible parking lot, and wheelchair-accessible restroom available on site at 746 W Chicago St.
-            </div>
-          </details>
-          <details class="shop-detail reveal">
-            <summary class="detail-summary">Planning Your Visit</summary>
-            <div class="detail-body">
-              Appointments are required and Steve books up fast. Good for kids, restroom on site, and early 7:30 AM Saturday openings for weekend errands.
-            </div>
-          </details>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-disclaimer">Concept sample, not a client site. Preview prepared by Thomas Govens.</div>
-      <div>Ralph&rsquo;s Barber &amp; Styling &middot; 746 W Chicago St, Elgin, IL 60123 &middot; (847) 695-2228</div>
+      <p>Concept sample, not a client site. Preview prepared by Thomas Govens.</p>
     </div>
   </footer>
 
-  <div class="sticky-call" id="stickyCall">
-    <div class="sticky-info">
-      <strong>Ralph&rsquo;s Barber &amp; Styling</strong>
-      Appointment Required &middot; Elgin, IL
-    </div>
-    <a href="tel:+18476952228">Call (847) 695-2228</a>
+  <div class="mobile-cta" role="region" aria-label="Quick actions">
+    <a class="btn btn-primary" href="tel:+18476952228">Call (847) 695-2228</a>
+    <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&query=746+W+Chicago+St+Elgin+IL+60123" target="_blank" rel="noopener noreferrer">Directions</a>
   </div>
 
   <script>
-    const DAY_INFO = {
-      "tue-fri": "Tuesday through Friday: Open 8:00 AM – 5:00 PM. Call (847) 695-2228 to reserve a chair with Steve.",
-      "sat": "Saturday: Early 7:30 AM – 3:00 PM hours. Call earlier in the week—Saturday spots fill up fast.",
-      "sun-mon": "Sunday & Monday: Closed. Call Tuesday starting at 8:00 AM to get on the schedule."
-    };
-    const dayMsg = document.getElementById("dayMessage");
-    document.querySelectorAll(".day-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".day-btn").forEach(b => b.setAttribute("aria-pressed", "false"));
-        btn.setAttribute("aria-pressed", "true");
-        dayMsg.textContent = DAY_INFO[btn.dataset.day];
-      });
-    });
+    (function () {
+      // 1. Interactive Day-Group Ticket Tabs + Auto-select Today
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.ticket-tab'));
+      var panels = {
+        weekday: document.getElementById('panel-weekday'),
+        saturday: document.getElementById('panel-saturday'),
+        closed: document.getElementById('panel-closed')
+      };
 
-    const htmlEl = document.documentElement;
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const reveals = document.querySelectorAll(".reveal");
-
-    if (!reducedMotion && "IntersectionObserver" in window) {
-      htmlEl.classList.add("js-motion");
-      const obs = new IntersectionObserver(entries => {
-        entries.forEach(e => {
-          if (e.isIntersecting) { e.target.classList.add("is-revealed"); obs.unobserve(e.target); }
+      function selectGroup(group) {
+        tabs.forEach(function (tab) {
+          var active = tab.getAttribute('data-group') === group;
+          tab.setAttribute('aria-selected', active ? 'true' : 'false');
         });
-      }, { threshold: 0.14 });
-      reveals.forEach(el => obs.observe(el));
-      setTimeout(() => reveals.forEach(el => el.classList.add("is-revealed")), 1400);
+        Object.keys(panels).forEach(function (key) {
+          if (panels[key]) {
+            panels[key].hidden = key !== group;
+          }
+        });
+      }
 
-      document.querySelectorAll("[data-count-to]").forEach(el => {
-        const target = Number(el.dataset.countTo);
-        const cObs = new IntersectionObserver(entries => {
-          entries.forEach(e => {
-            if (e.isIntersecting) {
-              const start = performance.now();
-              const dur = 800;
-              function step(now) {
-                const t = Math.min(1, (now - start) / dur);
-                el.textContent = Math.round((1 - Math.pow(1 - t, 3)) * target);
-                if (t < 1) requestAnimationFrame(step);
-              }
-              requestAnimationFrame(step);
-              cObs.unobserve(el);
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          selectGroup(tab.getAttribute('data-group'));
+        });
+      });
+
+      var now = new Date();
+      var day = now.getDay(); // 0=Sun .. 6=Sat
+      var mins = now.getHours() * 60 + now.getMinutes();
+      var dot = document.getElementById('statusDot');
+      var statusText = document.getElementById('statusText');
+
+      if (day >= 2 && day <= 5) {
+        selectGroup('weekday');
+        if (mins >= 480 && mins < 1020) {
+          if (dot) dot.classList.add('open');
+          if (statusText) statusText.textContent = 'Open Today until 5:00 PM · Appointment required';
+        } else {
+          if (statusText) statusText.textContent = 'Closed Now · Tue-Fri 8:00 AM-5:00 PM';
+        }
+      } else if (day === 6) {
+        selectGroup('saturday');
+        if (mins >= 450 && mins < 900) {
+          if (dot) dot.classList.add('open');
+          if (statusText) statusText.textContent = 'Open Today until 3:00 PM · Appointment required';
+        } else {
+          if (statusText) statusText.textContent = 'Closed Now · Sat 7:30 AM-3:00 PM';
+        }
+      } else {
+        selectGroup('closed');
+        if (statusText) statusText.textContent = 'Closed Sun-Mon · Reopens Tuesday at 8:00 AM';
+      }
+
+      // 2. Respect prefers-reduced-motion for scroll effects
+      var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var progressBar = document.getElementById('progressBar');
+      var sealEmblem = document.getElementById('sealEmblem');
+
+      if (reduced) {
+        return;
+      }
+
+      // 3. Progressive-enhancement scroll reveal for story chapters
+      if ('IntersectionObserver' in window) {
+        document.documentElement.classList.add('js-reveal');
+        var chapters = document.querySelectorAll('.chapter');
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.4 });
-        cObs.observe(el);
-      });
-    } else {
-      reveals.forEach(el => el.classList.add("is-revealed"));
-    }
-
-    const fill = document.getElementById("progressFill");
-    const stickyCall = document.getElementById("stickyCall");
-    const reviewsSec = document.getElementById("reviews");
-    const railLinks = document.querySelectorAll(".rail-link");
-    const sections = Array.from(document.querySelectorAll("main > section"));
-    let ticking = false;
-    function onScroll() {
-      const y = window.scrollY;
-      const docH = document.documentElement.scrollHeight - window.innerHeight;
-      if (fill && docH > 0) fill.style.width = Math.min(100, Math.max(0, (y / docH) * 100)) + "%";
-      if (htmlEl.classList.contains("js-motion") && stickyCall && reviewsSec) {
-        const show = reviewsSec.getBoundingClientRect().top < window.innerHeight * 0.65;
-        stickyCall.classList.toggle("is-visible", show);
+        }, { threshold: 0.14 });
+        chapters.forEach(function (ch) { io.observe(ch); });
       }
-      let activeId = sections[0].id;
-      for (const s of sections) { if (s.getBoundingClientRect().top <= 160) activeId = s.id; }
-      railLinks.forEach(l => l.classList.toggle("is-active", l.dataset.beat === activeId));
-      ticking = false;
-    }
-    window.addEventListener("scroll", () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
-    onScroll();
+
+      // 4. Smooth scroll-linked progress hairline + gentle scissors emblem rotation
+      var rafId = null;
+      var currentP = 0;
+      var targetP = 0;
+
+      function updateScroll() {
+        var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        targetP = Math.min(1, Math.max(0, (window.scrollY || window.pageYOffset || 0) / maxScroll));
+        if (!rafId) {
+          rafId = window.requestAnimationFrame(tick);
+        }
+      }
+
+      function tick() {
+        var diff = targetP - currentP;
+        currentP += diff * 0.18;
+        if (Math.abs(diff) < 0.001) {
+          currentP = targetP;
+        }
+        if (progressBar) {
+          progressBar.style.transform = 'scaleX(' + currentP.toFixed(4) + ')';
+        }
+        if (sealEmblem) {
+          sealEmblem.style.transform = 'rotate(' + (currentP * 140).toFixed(2) + 'deg)';
+        }
+        if (Math.abs(targetP - currentP) >= 0.001) {
+          rafId = window.requestAnimationFrame(tick);
+        } else {
+          rafId = null;
+        }
+      }
+
+      window.addEventListener('scroll', updateScroll, { passive: true });
+      window.addEventListener('resize', updateScroll, { passive: true });
+      updateScroll();
+    })();
   </script>
 </body>
 </html>
