@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drone Operations Co. — Concept Preview</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Concept preview of a static business website for a new drone operations company: commercial real estate, municipal utilities, and residential real estate aerial services.">
+<link rel="canonical" href="https://thomasgovens.github.io/client-demos/drone-ops-concept/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1526'/%3E%3Cg stroke='%237dd3fc' stroke-width='4' fill='none'%3E%3Ccircle cx='18' cy='18' r='6'/%3E%3Ccircle cx='46' cy='18' r='6'/%3E%3Ccircle cx='18' cy='46' r='6'/%3E%3Ccircle cx='46' cy='46' r='6'/%3E%3C/g%3E%3Crect x='26' y='26' width='12' height='12' rx='3' fill='%23f59e0b'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0b1526; --ink2:#101f38; --sky:#7dd3fc; --sky2:#38bdf8; --amber:#f59e0b;
+    --paper:#f4f7fb; --card:#ffffff; --muted:#5b6b82; --line:#dbe5f0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+  .disclaimer{background:var(--amber);color:#231a00;text-align:center;font-size:.82rem;font-weight:600;padding:.5rem 1rem}
+  header{background:linear-gradient(160deg,var(--ink) 0%,var(--ink2) 70%);color:#eaf2fb;position:relative;overflow:hidden}
+  .grid-overlay{position:absolute;inset:0;background-image:linear-gradient(rgba(125,211,252,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(125,211,252,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem;position:relative}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 0}
+  .brand{display:flex;align-items:center;gap:.65rem;font-weight:800;letter-spacing:.14em;font-size:.95rem}
+  .brand .dot{width:34px;height:34px;border-radius:9px;background:var(--ink);border:2px solid var(--sky2);display:grid;place-items:center;color:var(--amber);font-size:1rem}
+  nav .links{display:flex;gap:1.4rem;font-size:.9rem}
+  nav .links a{color:#c9d9ec;text-decoration:none}
+  nav .links a:hover{color:var(--sky)}
+  .hero{padding:3.2rem 0 3.8rem;max-width:720px}
+  .kicker{color:var(--amber);font-weight:700;letter-spacing:.22em;font-size:.75rem;text-transform:uppercase}
+  .hero h1{font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.08;margin:.7rem 0 1rem;font-weight:800}
+  .hero h1 span{color:var(--sky)}
+  .hero p{color:#b9cadd;font-size:1.08rem;max-width:56ch}
+  .hero .cta{display:inline-block;margin-top:1.6rem;background:var(--amber);color:#231a00;font-weight:700;padding:.8rem 1.5rem;border-radius:10px;text-decoration:none}
+  .hero .cta:hover{background:#fbbf24}
+  main{padding:2.6rem 0 1rem}
+  h2{font-size:1.5rem;margin-bottom:.4rem}
+  .sub{color:var(--muted);max-width:62ch;margin-bottom:1.6rem}
+  .tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .tab{border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;font-size:.95rem;padding:.65rem 1.15rem;border-radius:999px;cursor:pointer}
+  .tab:hover{border-color:var(--sky2)}
+  .tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .tab.active .ticon{color:var(--amber)}
+  .panel{display:none;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.8rem;box-shadow:0 10px 30px rgba(11,21,38,.06)}
+  .panel.active{display:block}
+  .panel h3{font-size:1.25rem;margin-bottom:.5rem}
+  .panel p.lede{color:var(--muted);max-width:64ch}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1.3rem}
+  .card{border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;background:#fbfdff}
+  .card b{display:block;margin-bottom:.3rem}
+  .card p{color:var(--muted);font-size:.93rem}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin:1.2rem 0 2.6rem}
+  .step{background:var(--ink);color:#dbe7f5;border-radius:16px;padding:1.3rem}
+  .step .n{color:var(--amber);font-weight:800;font-size:1.3rem}
+  .step b{display:block;color:#fff;margin:.35rem 0 .25rem}
+  .step p{font-size:.92rem;color:#aebfd6}
+  .band{background:linear-gradient(150deg,var(--ink2),var(--ink));color:#eaf2fb;border-radius:20px;padding:2rem;margin-bottom:2.6rem}
+  .band h2{color:#fff}
+  .band p{color:#b9cadd;max-width:64ch}
+  .band .tag{display:inline-block;border:1px solid var(--sky2);color:var(--sky);border-radius:999px;padding:.25rem .8rem;font-size:.8rem;font-weight:700;letter-spacing:.08em;margin-bottom:.9rem}
+  footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted);font-size:.88rem}
+  footer .fine{margin-top:.6rem;font-size:.8rem}
+  @media (max-width:560px){ nav .links{display:none} .panel{padding:1.3rem} }
+</style>
+</head>
+<body>
+<div class="disclaimer">Concept sample, not a client site. Preview prepared by Thomas Govens for Mike Carr &amp; Ben — company name and details are placeholders from the Dec 29, 2026 planning call.</div>
+<header>
+  <div class="grid-overlay"></div>
+  <div class="wrap">
+    <nav>
+      <div class="brand"><span class="dot">✦</span> DRONE OPERATIONS CO.</div>
+      <div class="links"><a href="#services">Services</a><a href="#how">How it works</a><a href="#maps">Festival maps</a></div>
+    </nav>
+    <div class="hero">
+      <div class="kicker">Aerial imagery &amp; data — concept preview</div>
+      <h1>See the site from <span>above.</span><br>Decide on the ground.</h1>
+      <p>A new drone operations company for the work drones do best: documenting properties, infrastructure, and places from the air, and delivering the files in a form people can actually use.</p>
+      <a class="cta" href="#services">Explore services</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="services">
+    <h2>Services by industry</h2>
+    <p class="sub">Three launch markets, one static page each — the shape agreed in the planning call. Tap a tab to preview how each industry page would read.</p>
+    <div class="tabs" role="tablist" aria-label="Industries">
+      <button class="tab active" role="tab" aria-selected="true" data-tab="commercial"><span class="ticon">▣</span> Commercial Real Estate</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="municipal"><span class="ticon">⚡</span> Municipal Utilities</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="residential"><span class="ticon">⌂</span> Residential Real Estate</button>
+    </div>
+
+    <div class="panel active" id="panel-commercial" role="tabpanel">
+      <h3>Commercial Real Estate</h3>
+      <p class="lede">Aerial context a ground photo cannot give: the parcel, the roof, the access roads, the neighboring tenants — one flight, documented before anyone schedules a site visit.</p>
+      <div class="cards">
+        <div class="card"><b>Property overviews</b><p>Full-parcel aerial imagery and video for listings, investor packets, and site selection.</p></div>
+        <div class="card"><b>Roof &amp; structure documentation</b><p>High-resolution roof and exterior imagery for condition records and maintenance planning.</p></div>
+        <div class="card"><b>Progress flights</b><p>Repeat flights over a build or renovation, delivered as a dated visual record.</p></div>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-municipal" role="tabpanel">
+      <h3>Municipal Utilities</h3>
+      <p class="lede">Infrastructure is hard to inspect from a bucket truck schedule. Aerial documentation puts eyes on assets that are spread out, elevated, or expensive to reach.</p>
+      <div class="cards">
+        <div class="card"><b>Asset documentation</b><p>Aerial imagery of utility assets and corridors for records, planning, and condition review.</p></div>
+        <div class="card"><b>Corridor &amp; site surveys</b><p>Repeatable flight paths over the same ground, so change over time is visible, not guessed.</p></div>
+        <div class="card"><b>Post-storm records</b><p>Fast aerial documentation after weather events, while conditions are still fresh.</p></div>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-residential" role="tabpanel">
+      <h3>Residential Real Estate</h3>
+      <p class="lede">Listings already have systems — this service feeds them. Flights produce the imagery and tours, delivered as files ready for the agent's existing listing platform.</p>
+      <div class="cards">
+        <div class="card"><b>Listing imagery</b><p>Aerial photos and video of the home, lot, and neighborhood, delivered ready to upload.</p></div>
+        <div class="card"><b>Hosted tour window</b><p>Optional: a virtual tour hosted for about a month during a sale, shared by QR code or short link.</p></div>
+        <div class="card"><b>Land &amp; acreage</b><p>Boundaries, terrain, and access shown from the air — the view a buyer actually wants for land.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <p class="sub">Deliberately simple at launch: known workflows, revenue first, advanced features later.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><b>Book the flight</b><p>Tell us the property or asset and what the imagery needs to show.</p></div>
+      <div class="step"><div class="n">2</div><b>We fly &amp; process</b><p>Flight, imaging, and file preparation handled end to end.</p></div>
+      <div class="step"><div class="n">3</div><b>Files delivered</b><p>Imagery and tours delivered for your listing system, records, or a hosted QR / short-link window.</p></div>
+      <div class="step"><div class="n">4</div><b>Simple invoicing</b><p>Business-to-business billing through QuickBooks. No store, no checkout maze.</p></div>
+    </div>
+  </section>
+
+  <section class="band" id="maps">
+    <span class="tag">ON THE ROADMAP</span>
+    <h2>Festival &amp; event maps</h2>
+    <p>The same flight and file-delivery workflow extends to events: drone scans turned into walkable 3D maps with QR location markers and linked storefronts, so visitors can find a booth, a stage, first aid — and vendors can be found. That collaboration is in planning with the festival community now.</p>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><strong>Drone Operations Co.</strong> — working name only. Contact details, service area, and pricing are set by the founders and intentionally not shown on a concept preview.</div>
+    <div class="fine">Concept sample, not a client site. Preview prepared by Thomas Govens. Design direction (name, palette, layout) is illustrative; no client facts, reviews, or results are claimed.</div>
+  </div>
+</footer>
+<script>
+  var tabs = document.querySelectorAll('.tab');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      document.querySelectorAll('.panel').forEach(function(p){ p.classList.remove('active'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      document.getElementById('panel-' + tab.getAttribute('data-tab')).classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
