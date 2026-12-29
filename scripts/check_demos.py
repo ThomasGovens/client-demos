@@ -72,7 +72,7 @@ def main():
         browser = pw.chromium.launch()
         for slug in demos:
             html = (ROOT / slug / "index.html").read_text(errors="replace")
-            for label, pat in [
+            patterns = [
                 ("disclaimer", re.escape(DISCLAIMER)),
                 ("noindex", r'name="robots"[^>]*noindex'),
                 ("canonical", rf'rel="canonical"[^>]*client-demos/{re.escape(slug)}/'),
@@ -80,7 +80,14 @@ def main():
                 # for demos where the person declined a public phone number
                 # (e.g. glory-glassforge).
                 ("contact-cta", r'href="(?:tel:\+?[\d\-() ]+|https://(?:www\.)?facebook\.com/[^"]+)"'),
-            ]:
+            ]
+            # Contact exemption: a concept for a business with no public
+            # contact yet (unnamed, nothing verified to link) can opt out
+            # with an HTML comment: <!-- contact-check: exempt ... -->
+            # Inventing a phone/Facebook to satisfy this check is worse.
+            if re.search(r"contact-check:\s*exempt", html, re.I):
+                patterns = [p for p in patterns if p[0] != "contact-cta"]
+            for label, pat in patterns:
                 if not re.search(pat, html, re.I):
                     failures.append(f"{slug}: missing {label}")
             failures.extend(social_failures(slug, html))
